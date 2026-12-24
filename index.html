@@ -50,6 +50,17 @@ main{margin-top:-40px;position:relative;z-index:2;padding-bottom:40px}
 .note{margin:0;color:var(--ink-3);font-size:13.5px}
 .upcoming{margin:0;padding:0;list-style:none;color:var(--ink-3);font-size:14px;display:grid;gap:6px}
 .upcoming li::before{content:"• ";color:var(--sky)}
+.combos{display:grid;gap:8px}
+.combo{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 12px;border:1px solid var(--line);border-radius:13px;background:#f8fafc;font-size:13.5px}
+.combo b{color:#0c4a6e;margin-right:4px;font-size:13.5px}
+.combo a{display:inline-flex;align-items:center;min-height:34px;padding:4px 11px;border-radius:999px;background:#e0f2fe;border:1px solid #bae6fd;color:#075985;font-weight:700;font-size:12.5px;text-decoration:none}
+.kits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+.kit-item{border:1px solid var(--line);border-radius:14px;background:#f8fafc;padding:12px 14px}
+.kit-item .tag{display:inline-block;font-size:11px;font-weight:800;color:#065f46;background:#d1fae5;border:1px solid #a7f3d0;border-radius:999px;padding:2px 8px;margin-bottom:6px}
+.kit-item b{display:block;font-size:14.5px;color:#0c4a6e;line-height:1.4;margin-bottom:4px}
+.kit-item .desc{display:block;font-size:12.5px;color:var(--ink-3);line-height:1.55}
+.kit-cta{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 18px;border-radius:12px;background:linear-gradient(135deg,#059669,#0d9488);color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+@media (max-width:560px){.kits{grid-template-columns:1fr}}
 footer{padding:24px 0 40px;color:var(--ink-3);font-size:13px;text-align:center}
 footer a{color:var(--ink-2)}
 footer .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:6px}
@@ -170,6 +181,30 @@ footer .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-b
         <a class="btn" href="salary-calc.html">계산기 열기 →</a>
       </div>
     </div>
+  </section>
+
+  <section class="card" aria-labelledby="comboTitle">
+    <h2 id="comboTitle">🔗 상황별 추천 조합</h2>
+    <p class="note" style="margin-bottom:10px">하나만 쓰기 아까운 도구들을 상황별로 묶었어요. 필요한 것부터 눌러 바로 이동하세요.</p>
+    <div class="combos">
+      <div class="combo"><b>이직·퇴사 준비</b><a href="salary-calc.html">4대보험·실수령액 계산기</a><a href="labor-calc.html">퇴직금·실업급여 계산기</a></div>
+      <div class="combo"><b>집 구하기·이사</b><a href="jeonse-rent-check.html">전월세 계약 안전 점검</a><a href="loan-calc.html">대출 이자·DSR 계산기</a></div>
+      <div class="combo"><b>프리랜서·1인 사업 시작</b><a href="salary-calc.html">프리랜서 원천징수 계산기</a><a href="#kits">프리랜서 세금 장부 키트</a></div>
+      <div class="combo"><b>해외여행 출발 전</b><a href="travel-checklist.html">해외여행 준비물 체크리스트</a></div>
+    </div>
+  </section>
+
+  <section class="card" id="kits" aria-labelledby="kitsTitle">
+    <h2 id="kitsTitle">🧾 데일리픽 스튜디오 디지털 키트</h2>
+    <p class="note" style="margin-bottom:10px">무료 계산기와 함께 쓰기 좋은 엑셀 템플릿·PDF 가이드를 크몽에 순차 공개하고 있어요. 아래 키트는 모두 심사 승인을 기다리는 출시 준비 중 상품입니다.</p>
+    <div class="kits">
+      <div class="kit-item"><span class="tag">출시 준비 중</span><b>프리랜서·1인 사업자 종합소득세·부가세·경비처리 장부 키트</b><span class="desc">엑셀 8시트(자동 수식 260개) + 14쪽 PDF 가이드북</span></div>
+      <div class="kit-item"><span class="tag">출시 준비 중</span><b>2027 연말정산 환급금 계산기 엑셀 + PDF 가이드</b><span class="desc">엑셀 8시트(자동 수식 125개) + 15쪽 PDF 가이드북</span></div>
+      <div class="kit-item"><span class="tag">출시 준비 중</span><b>경조사비 평생 장부</b><span class="desc">축의금·조의금 자동 상계 엑셀 + 14쪽 PDF 가이드북</span></div>
+      <div class="kit-item"><span class="tag">출시 준비 중</span><b>배달 실마진 계산기</b><span class="desc">배민·쿠팡이츠·요기요 정산 대조 엑셀 + 15쪽 PDF 가이드북</span></div>
+      <div class="kit-item"><span class="tag">출시 준비 중</span><b>공구 셀러 운영 키트</b><span class="desc">인스타 공동구매 7단계 매뉴얼 + 정산 엑셀</span></div>
+    </div>
+    <a class="kit-cta" href="https://kmong.com/@%EB%A7%8C%EB%AC%BC%EB%B0%95%EC%82%AC%EC%A0%9C%EC%9E%90" target="_blank" rel="noopener noreferrer">크몽 프로필에서 출시 확인하기 →</a>
   </section>
 
   <section class="card" aria-labelledby="soonTitle">
