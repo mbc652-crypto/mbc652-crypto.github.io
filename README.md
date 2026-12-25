@@ -4,6 +4,8 @@
 
 ## 페이지
 - `index.html` — 메인 허브 (도구 소개, 준비 중인 도구, 이용 안내)
+- `car-cost-calc.html` — 자동차세 연납·취득세·10년 유지비 계산기 (2027년 1월 연납 약 4.58%·전기차 취득세 감면 140만원·차령 경감 5%→50%)
+- `gift-tax-calc.html` — 증여세·주택 취득세 계산기 (10년 합산 공제·혼인출산 1억·세대생략 할증·신고세액공제 3%·주택 매매 1~3%/8%/12%·증여 3.5%/12%)
 - `loan-calc.html` — 대출 이자·DSR 한도·중도상환수수료·갈아타기 계산기 (스트레스 DSR 3단계·은행 DSR 40%·중도상환수수료 3년 면제)
 - `salary-calc.html` — 2027 4대보험·실수령액·프리랜서 원천징수 계산기 (국민연금 10%·프리랜서 3.3%→2.2% 반영)
 - `labor-calc.html` — 퇴직금·실업급여·연차수당 3종 계산기 (2027 최저임금 10,700원 반영)
@@ -14,6 +16,8 @@
 
 ## 주소
 - https://mbc652-crypto.github.io/
+- https://mbc652-crypto.github.io/car-cost-calc.html
+- https://mbc652-crypto.github.io/gift-tax-calc.html
 - https://mbc652-crypto.github.io/loan-calc.html
 - https://mbc652-crypto.github.io/salary-calc.html
 - https://mbc652-crypto.github.io/labor-calc.html
