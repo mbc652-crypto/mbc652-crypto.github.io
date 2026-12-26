@@ -1,0 +1,12 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>copy</title><body><h1 id="s">준비</h1>
+<script>
+(async()=>{
+  const f = new URLSearchParams(location.search).get('f');
+  try {
+    const r = await fetch(f, {cache:'no-store'});
+    const t = await r.text();
+    await navigator.clipboard.writeText(t);
+    document.getElementById('s').textContent = 'copied ' + t.length;
+  } catch(e) { document.getElementById('s').textContent = 'ERR ' + e.name + ' ' + e.message; }
+})();
+</script></body></html>
