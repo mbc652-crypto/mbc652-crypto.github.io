@@ -213,7 +213,7 @@ footer a{color:var(--ink-2)}
         <div class="row"><span>적용 공제율 (지방소득세 포함)</span><b id="pen_rate">-</b></div>
         <div class="row"><span>연금저축 인정액 (연 600만원 한도)</span><b id="pen_pension_rec">-</b></div>
         <div class="row"><span>공제 대상 납입액</span><b id="pen_recognized">-</b></div>
-        <div class="row"><span>국제 세액공제 (소득세 15% 또는 12%)</span><b id="pen_national">-</b></div>
+        <div class="row"><span>국세 세액공제 (소득세 15% 또는 12%)</span><b id="pen_national">-</b></div>
         <div class="row"><span>내가 낸 연금계좌 납입액 합계</span><b id="pen_paid">-</b></div>
         <div class="row"><span>공제 대상 총 한도 (900만 + ISA 추가)</span><b id="pen_total_cap">-</b></div>
         <div class="row"><span>남은 공제 한도</span><b id="pen_remaining">-</b></div>
@@ -560,8 +560,8 @@ footer a{color:var(--ink-2)}
     var myPaid = Math.round(annual * years);
     var cumCredit = Math.round(credit * years);
     var gain = fv - principal;
-    var pensionTax = Math.round(fv * 0.055);
-    var earlyTax = Math.round(fv * 0.165);
+    var pensionTax = Math.floor(fv * 0.055 / 10) * 10;
+    var earlyTax = Math.floor(fv * 0.165 / 10) * 10;
     return {
       valid: years > 0, years: years, fv: fv, principal: principal, myPaid: myPaid,
       gain: gain, cumCredit: cumCredit, pensionTax: pensionTax,
@@ -581,8 +581,8 @@ footer a{color:var(--ink-2)}
     var amt = Math.max(0, o.amount || 0);
     var rate = pensionRate(o.ageKey, o.life);
     var over = amt > 15000000;
-    var baseTax = Math.round(amt * rate);
-    var sepTax = Math.round(amt * 0.165);
+    var baseTax = Math.floor(amt * rate / 10) * 10;
+    var sepTax = Math.floor(amt * 0.165 / 10) * 10;
     var tax = over ? sepTax : baseTax;
     return {amount: amt, rate: rate, over: over, baseTax: baseTax, sepTax: sepTax, tax: tax, after: amt - tax};
   }
@@ -652,7 +652,7 @@ footer a{color:var(--ink-2)}
   function renderExit(){
     var r = calcPensionIncome({amount: num("exit_amount"), ageKey: val("exit_age"), life: $("exit_life").checked});
     $("exit_after").innerHTML = won(r.after) + "<small>원</small>";
-    $("exit_rate").textContent = pct(r.rate * 100) + (r.over ? " → 16.5% (1,500만원 초과)" : ($("exit_life").checked ? " (종신계약)" : ""));
+    $("exit_rate").textContent = pct(r.rate) + (r.over ? " → 16.5% (1,500만원 초과)" : ($("exit_life").checked ? " (종신계약)" : ""));
     $("exit_tax").textContent = won(r.tax) + "원";
     $("exit_sep").textContent = won(r.sepTax) + "원 (세후 " + won(r.amount - r.sepTax) + "원)";
     var notes = "<ul>";
