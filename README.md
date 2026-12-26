@@ -4,6 +4,8 @@
 
 ## 페이지
 - `index.html` — 메인 허브 (도구 소개, 준비 중인 도구, 이용 안내)
+- `cheongyak-score-calc.html` — 청약 가점 계산기 84점 (무주택기간 32·부양가족 35·청약통장 가입기간 17, 미성년 5년 제한·배우자 최대 3점, 2026.11.24 개정 규칙 반영)
+- `pension-tax-calc.html` — 연금저축·IRP 세액공제 계산기 (900만원 한도·16.5%/13.2%, ISA 전환 +300만원, 노후자금 시뮬레이션, 연금소득세 3.3~5.5%)
 - `car-cost-calc.html` — 자동차세 연납·취득세·10년 유지비 계산기 (2027년 1월 연납 약 4.58%·전기차 취득세 감면 140만원·차령 경감 5%→50%)
 - `gift-tax-calc.html` — 증여세·주택 취득세 계산기 (10년 합산 공제·혼인출산 1억·세대생략 할증·신고세액공제 3%·주택 매매 1~3%/8%/12%·증여 3.5%/12%)
 - `loan-calc.html` — 대출 이자·DSR 한도·중도상환수수료·갈아타기 계산기 (스트레스 DSR 3단계·은행 DSR 40%·중도상환수수료 3년 면제)
@@ -16,6 +18,8 @@
 
 ## 주소
 - https://mbc652-crypto.github.io/
+- https://mbc652-crypto.github.io/cheongyak-score-calc.html
+- https://mbc652-crypto.github.io/pension-tax-calc.html
 - https://mbc652-crypto.github.io/car-cost-calc.html
 - https://mbc652-crypto.github.io/gift-tax-calc.html
 - https://mbc652-crypto.github.io/loan-calc.html
