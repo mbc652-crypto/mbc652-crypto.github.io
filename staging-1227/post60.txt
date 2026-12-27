@@ -1,0 +1,46 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>시행</strong>: 2027년 1월 1일부터 여객선에 리튬배터리 반입 기준이 적용돼요.</div><div>• <strong>국제여객선</strong>: 100Wh 이하 <strong>1인 5개</strong>, 100~160Wh <strong>1인 2개</strong>까지 휴대 반입, <strong>160Wh 초과 반입 금지</strong>.</div><div>• <strong>국내(연안)여객선</strong>: 160Wh 이하는 휴대 가능, 160Wh 초과는 <strong>사전 신고·선장 허가</strong> 후 별도 구역 보관.</div><div>• <strong>공통</strong>: 선내 전원을 꽂아 배터리 자체를 충전하는 행위는 금지돼요.</div></blockquote>
+<p>2027년 1월 1일부터 여객선에 보조배터리 같은 리튬배터리를 들고 탈 때 용량과 수량 기준이 적용돼요. 국제여객선은 100Wh 이하 5개, 100~160Wh 2개까지예요.</p>
+<p>기준은 mAh가 아니라 Wh(와트시)예요. 보조배터리 용량을 확인하는 방법과 교통수단별 기준을 정리해 드릴게요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 왜 여객선 기준이 새로 생겼나</h2>
+<p>해양수산부는 2026년 8월 31일 여객선 내 리튬배터리 안전관리 강화 방안을 마련하고 9월부터 12월까지 홍보·계도 기간을 거쳐 2027년 1월 1일부터 현장에 시행해요.</p>
+<p>공정거래위원회와 한국소비자원도 2026년 12월 16일 소비자안전주의보를 내고, 항공기(2026년 4월 20일부터)와 열차(2026년 7월 1일부터)에 이어 여객선에도 기준이 시행된다고 안내했어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 국제여객선과 국내(연안)여객선 기준</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>국제여객선</th><th>국내(연안)여객선</th></tr></thead><tbody><tr><td>100Wh 이하(약 27,000mAh)</td><td>1인 최대 5개, 휴대수하물</td><td>160Wh 이하에 포함되어 휴대 반입 가능</td></tr>
+<tr><td>100~160Wh(약 27,000~43,000mAh)</td><td>1인 최대 2개, 휴대수하물</td><td>160Wh 이하에 포함되어 휴대 반입 가능</td></tr>
+<tr><td>160Wh 초과(약 43,000mAh 초과)</td><td>반입 금지</td><td>사전 신고·선장 허가 후 소화·방화시설 갖춘 별도 구역 보관</td></tr>
+<tr><td>개인형 이동장치(전동킥보드·전기자전거)</td><td>반입 불가(교통약자용 제외)</td><td>사전 신고·선장 허가 필요, 여객 전용선 일체형 불가</td></tr>
+<tr><td>선내 전원으로 배터리 자체 충전</td><td>금지</td><td>금지</td></tr>
+<tr><td>휴대폰 등 기기에 연결한 충전</td><td>가능</td><td>160Wh 이하 제품은 가능</td></tr>
+</tbody></table>
+<p>교통약자 이동용 전동휠체어와 의료용 스쿠터 등은 국제·연안 모두 반입할 수 있어요. 국제여객선에서는 전기자전거나 전동킥보드처럼 배터리가 붙은 개인형 이동장치는 반입할 수 없어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. Wh 계산법 — 내 보조배터리는 몇 개까지</h2>
+<p>용량은 Wh = (mAh ÷ 1,000) × 정격 전압(V)으로 바꿔 계산해요. 보조배터리 셀은 보통 3.7V여서 20,000mAh면 74Wh, 27,000mAh면 약 100Wh, 43,000mAh면 약 160Wh예요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>표시 용량(3.7V 기준)</th><th>Wh 환산</th><th>국제여객선</th><th>국내 연안여객선</th></tr></thead><tbody><tr><td>10,000mAh</td><td>37Wh</td><td>100Wh 이하, 최대 5개</td><td>휴대 가능</td></tr>
+<tr><td>20,000mAh</td><td>74Wh</td><td>100Wh 이하, 최대 5개</td><td>휴대 가능</td></tr>
+<tr><td>30,000mAh</td><td>111Wh</td><td>100~160Wh, 최대 2개</td><td>휴대 가능</td></tr>
+<tr><td>50,000mAh</td><td>185Wh</td><td>반입 금지</td><td>사전 신고·선장 허가 후 별도 보관</td></tr>
+</tbody></table>
+<p>제품에 Wh가 적혀 있으면 그 값을 우선 보고, mAh만 있으면 정격 전압을 확인해야 해요. 같은 20,000mAh라도 정격 전압이 5V면 100Wh가 돼요. 용량 표시가 훼손된 제품은 운영사가 반입을 거절할 수 있어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 항공기·열차 기준도 함께 확인</h2>
+<ul><li>항공기: 2026년 4월 20일부터 보조배터리 1인 2개까지 기내 반입, 기내 충전·사용 금지, 160Wh 초과 반입 금지.</li><li>열차: 2026년 7월 1일부터 160Wh 초과 리튬배터리 휴대 금지, 개인형 이동장치 반입 제한.</li><li>여객선: 2027년 1월 1일부터 100Wh·160Wh 기준과 별도 보관 기준 적용.</li><li>교통수단 운영사별 규정이 다를 수 있어 이용 전 반드시 반입·사용 기준을 확인해야 해요.</li></ul>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">5. 놓치기 쉬운 주의사항</h2>
+<ul><li>선내 콘센트에 보조배터리를 꽂아 배터리 자체를 충전하면 안 되고, 휴대폰에 연결해 충전하는 것은 가능해요.</li><li>국제여객선에서 160Wh를 넘는 파워뱅크와 캠핑용 배터리는 반입할 수 없어요.</li><li>국가별·운항사별 규정이 다를 수 있고, 기준을 위반하면 과태료가 부과될 수 있어요.</li><li>160Wh 초과 배터리의 사전 신고 방법은 운영사 안내를 확인해야 해요.</li></ul>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">6. 자주 묻는 질문 (FAQ)</h2>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 여객선에도 보조배터리 반입 제한이 있나요?</p>
+<p style="margin:0 0 12px;">네. 2027년 1월 1일부터 국제여객선은 100Wh 이하 5개, 100~160Wh 2개까지 휴대할 수 있고 160Wh 초과는 반입이 금지돼요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 20,000mAh 보조배터리는 몇 개까지 들고 탈 수 있나요?</p>
+<p style="margin:0 0 12px;">3.7V 기준 약 74Wh라 국제여객선에서는 100Wh 이하로 1인 최대 5개까지 들고 탈 수 있어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 국제여객선에 전동킥보드를 탈 수 있나요?</p>
+<p style="margin:0 0 12px;">아니요. 배터리가 장착된 개인형 이동장치는 국제여객선에 반입할 수 없어요. 교통약자용 전동휠체어는 예외예요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 배 안에서 보조배터리로 휴대폰을 충전할 수 있나요?</p>
+<p style="margin:0 0 12px;">네. 보조배터리를 휴대폰에 연결해 충전하는 것은 가능하지만, 선내 콘센트에 보조배터리를 꽂아 배터리 자체를 충전하는 것은 금지돼요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 연안여객선에서 160Wh가 넘으면 어떻게 되나요?</p>
+<p style="margin:0 0 12px;">사전에 신고해 선장의 허가를 받아야 하고, 소화·방화시설을 갖춘 별도 구역에 보관해야 해요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2026년 12월 27일 기준으로 해양수산부 보도자료(2026. 8. 31.)와 공정거래위원회·한국소비자원 보도자료(2026. 12. 16.)를 확인해 정리해 봤어요. 운항사별 기준이 다를 수 있어 탑승 전 선사 공지를 확인하세요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=48357" target="_blank" rel="noopener noreferrer">공정거래위원회 리튬배터리 소비자안전주의보</a> / <a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148971354" target="_blank" rel="noopener noreferrer">대한민국 정책브리핑 여객선 리튬배터리 안전관리</a></p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">💡 함께 챙겨 볼 만한 서비스</h2>
+<p>제주·울릉도 등 섬 여행을 준비한다면 렌터카까지 함께 비교해 보세요. <a href="https://poery.me/t8hh5vjod3" target="_blank" rel="sponsored noopener noreferrer">SK렌터카 제주(제주 여행 렌터카)</a></p>
+<p style="font-size:13px;color:#64748b;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p>여권 6개월·보조배터리 Wh·액체 100ml 규정을 자동으로 점검해 보려면 <a href="https://mbc652-crypto.github.io/travel-checklist.html" target="_blank" rel="noopener noreferrer">해외여행 준비물 체크리스트</a>를 이용해 보세요.</p>

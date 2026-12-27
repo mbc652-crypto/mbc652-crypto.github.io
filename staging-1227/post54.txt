@@ -1,0 +1,43 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>시행</strong>: 2027년 1월 1일부터 수도권 주택연금 가입자가 전월세 안심신탁으로 임대하고 비수도권으로 이주해도 <strong>주택연금을 계속</strong> 받아요.</div><div>• <strong>요건</strong>: ① 주택연금 먼저 가입(저당권 방식) ② 수도권 주택 2년 이상 실거주 ③ 부부 모두 비수도권 이주.</div><div>• <strong>수령 예시</strong>: 8.2억 원 수도권 아파트·예치금 5.2억 원이면 안심신탁 189만 원 + 주택연금 274만 원 = <strong>월 463만 원</strong>.</div><div>• <strong>신청</strong>: 2027년 1월 1일부터 전국 HUG 지사 또는 HUG 안심전세포털(khug.or.kr/jeonse).</div></blockquote>
+<p>2027년 1월 1일부터 수도권 주택연금 가입자가 집을 전월세 안심신탁으로 임대한 뒤 비수도권으로 이주해도 주택연금과 안심신탁 임대수익을 함께 받을 수 있어요.</p>
+<p>그동안 주택연금은 가입자나 배우자가 그 집에 실제로 거주해야 받을 수 있었는데, 이번 제도로 지방 이주를 택해도 노후 현금흐름을 유지할 수 있게 됐어요. 조건과 신청 절차를 정리해 드릴게요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 어떤 제도인가요 — 월세와 주택연금 동시 수령</h2>
+<p>국토교통부·금융위원회·HUG·주택금융공사가 2026년 12월 17일 세부 요건을 확정해 발표한 제도예요. 수도권 주택연금 가입자가 전월세 안심신탁 임대차계약을 체결해 주택을 임대로 공급하고 비수도권으로 이주하면, 해당 주택에 살지 않아도 주택연금을 계속 받을 수 있어요.</p>
+<p>안심신탁은 임차인이 맡긴 예치금(전세금)을 HUG가 보관·반환하고, 임대인은 그 예치금을 운용해 얻는 월수익을 받는 구조예요. 2026년 11월 공고 기준 약정수익률은 연 4.35%예요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 참여 요건 4가지</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>요건</th><th>내용</th></tr></thead><tbody><tr><td>① 가입 순서</td><td>주택연금에 먼저 가입한 뒤 안심신탁 임대차계약을 체결해야 해요. 기존·신규 주택연금 가입자 모두 참여할 수 있고, 안심신탁 계약을 먼저 맺으면 주택연금 가입이 어려워요.</td></tr>
+<tr><td>② 담보 방식</td><td>저당권 방식 주택연금이어야 해요. 신탁 방식 가입자는 저당권 방식으로 전환한 뒤 참여할 수 있어요.</td></tr>
+<tr><td>③ 주택 소재·실거주</td><td>담보주택이 수도권(서울·인천·경기)에 있고, 가입자 또는 배우자 중 1인이 2년 이상 실거주했어야 해요. 주택연금 가입 전 거주기간도 합산돼요.</td></tr>
+<tr><td>④ 이주 지역</td><td>가입자와 배우자 모두 비수도권으로 이주해야 해요. 1인이 질병치료 등 실거주 예외 사유에 해당하면 나머지 1인만 이주해도 인정돼요.</td></tr>
+</tbody></table>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. 임대수익과 연금 — 얼마나 받나요</h2>
+<p>수도권 아파트(주택가격 8.2억 원)를 보유한 76세·72세 부부가 예치금 5.2억 원으로 안심신탁 임대차계약을 맺고 비수도권으로 이주하면, 안심신탁 월수익 189만 원과 주택연금 274만 원을 합쳐 <strong>월 463만 원</strong>을 받을 수 있어요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>월 수령액</th><th>계산 기준</th></tr></thead><tbody><tr><td>안심신탁 수익</td><td>189만 원</td><td>예치금 5.2억 원 × 연 4.35% ÷ 12개월</td></tr>
+<tr><td>주택연금</td><td>274만 원</td><td>종신지급방식·정액형 기준(가입 시점 가격·연령에 따라 달라짐)</td></tr>
+<tr><td>합계</td><td><strong>463만 원</strong></td><td>이주 주거비용은 별도</td></tr>
+</tbody></table>
+<p>주택연금 수령액은 안심신탁 연계 여부와 관계없이 기존 수령액이 그대로 유지돼요. 안심신탁 임대차계약이 끝난 뒤 후속 임차인과 다시 계약하거나, 임대인이 그 집으로 돌아와 실거주해도 주택연금은 계속 받을 수 있어요.</p>
+<p>다만 부부 모두 담보주택 외 수도권 다른 곳으로 이주하면 주택연금 지급이 정지될 수 있어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 신청 절차</h2>
+<ol><li>주택연금에 저당권 방식으로 가입해요(기존 신탁 방식 가입자는 저당권 방식으로 전환).</li><li>전국 HUG 지사 또는 HUG 안심전세포털(khug.or.kr/jeonse)에서 안심신탁을 신청해요.</li><li>주택금융공사가 연계 사업 참여 가능 여부를 확인해요.</li><li>HUG가 임차인 매칭을 지원하고 안심신탁 임대차계약을 체결해요.</li><li>주택금융공사 최종 승인과 함께 비수도권 이주를 진행해요.</li></ol>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">5. 놓치기 쉬운 주의사항</h2>
+<ul><li>안심신탁 계약을 먼저 맺으면 주택연금에 가입하기 어려워요. 순서를 꼭 지켜야 해요.</li><li>주택연금은 2년 이상 실거주 요건을 주민등록초본 등으로 확인하고, 비수도권 이주는 임대차계약서와 전입 내역으로 사후 관리해요.</li><li>연계주택에는 선순위부채 80% 요건을 적용하지 않지만, 안심신탁 계약 전에 HUG에 채권 관계를 확인해야 해요.</li><li>전월세 안심신탁 신청은 2026년 12월 16일까지 998건이 접수됐고 12월 17일 첫 계약이 체결됐어요.</li></ul>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">6. 자주 묻는 질문 (FAQ)</h2>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 안심신탁과 연계하면 주택연금이 줄어드나요?</p>
+<p style="margin:0 0 12px;">아니요. 주택연금 수령액은 가입 시점의 주택가격·연령·지급방식으로 정해지며, 연계 여부와 무관하게 기존 수령액이 그대로 유지돼요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 신탁 방식으로 주택연금에 가입했는데 참여할 수 있나요?</p>
+<p style="margin:0 0 12px;">네. 저당권 방식으로 전환하면 안심신탁 사업에 참여할 수 있어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 부부 중 한 명만 비수도권으로 이주하면 되나요?</p>
+<p style="margin:0 0 12px;">원칙적으로 부부 모두 이주해야 해요. 다만 1인이 질병치료 등 실거주 예외 사유에 해당하면 나머지 1인만 이주해도 인정돼요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 언제부터, 어디서 신청하나요?</p>
+<p style="margin:0 0 12px;">2027년 1월 1일부터 전국 HUG 지사 또는 HUG 안심전세포털에서 신청할 수 있어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 임차인은 안전한가요?</p>
+<p style="margin:0 0 12px;">임차인 예치금은 HUG가 직접 보관·반환하고, 연계주택에는 선순위부채 80% 요건을 적용하지 않아도 근저당권과 무관하게 보호돼요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2026년 12월 27일 기준으로 국토교통부 보도자료 「안심신탁 월세도 받고 주택연금도 받으세요」(2026. 12. 17.)와 정책브리핑 카드뉴스, 주택도시보증공사·한국주택금융공사 안내를 확인해 정리해 봤어요. 실제 수령액은 가입 조건에 따라 달라질 수 있어요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794222" target="_blank" rel="noopener noreferrer">국토교통부 보도자료(2026. 12. 17.)</a> / <a href="https://www.khug.or.kr/jeonse" target="_blank" rel="noopener noreferrer">HUG 안심전세포털</a></p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">💡 함께 챙겨 볼 만한 서비스</h2>
+<p>수도권 집을 비우고 지방으로 옮길 계획이라면 이사 비용부터 비교해 보세요. <a href="https://poery.me/t8hh4bdm6h" target="_blank" rel="sponsored noopener noreferrer">모두이사 포장이사 비교견적</a></p>
+<p style="font-size:13px;color:#64748b;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p>전월세 계약의 보증금 반환보증과 중개보수 상한이 궁금하다면 <a href="https://mbc652-crypto.github.io/jeonse-rent-check.html" target="_blank" rel="noopener noreferrer">전월세 계약 안전 점검</a>을 확인해 보세요.</p>

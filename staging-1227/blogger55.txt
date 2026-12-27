@@ -1,0 +1,90 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 10월부터 돌봄 종사자가 매월 5만 원씩 저축하면 정부 지원금을 더해 3년 만기에 540만 원과 이자를 받는 돌봄이음통장이 도입됩니다. 대상은 돌봄 현장 종사자 약 3만 명입니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027 돌봄이음통장·사회복지시설 처우개선</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>돌봄이음통장</strong>: 2027년 10월 시행 예정, 월 5만 원 저축 → 정부 5·10·15만 원 추가 적립 → 3년 540만 원 + 이자</li>
+<li><strong>대상</strong>: 장기요양기관·재가방문형 바우처·사회복지시설 등 돌봄 종사자 약 3만 명</li>
+<li><strong>보수 인상</strong>: 사회복지사 1호봉 228만 → 244만 원, 조리직 1호봉 220만 → 238만 원 등</li>
+<li><strong>대체인력</strong>: 274명 → 511명, 국비 71억 → 104억 원</li>
+<li><strong>근거</strong>: 보건복지부 제2차 처우개선위원회(2026. 12. 16.)</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b55-1">돌봄이음통장 구조</a></li>
+<li><a href="#b55-2">2027년 보수 기준 인상</a></li>
+<li><a href="#b55-3">대체인력·청년인턴 확대</a></li>
+<li><a href="#b55-4">신청·확인 방법과 유의사항</a></li>
+<li><a href="#b55-5">자주 묻는 질문</a></li>
+</ul>
+<h2 id="b55-1" style="text-align:left;margin-top:28px;">① 돌봄이음통장 구조</h2>
+<p style="text-align:left;">돌봄이음통장은 돌봄 종사자의 저축액에 따라 정부가 지원금을 추가로 적립하는 자산형성 사업입니다. 종사자가 매월 5만 원씩 저축하면 정부가 1년 차 매월 5만 원, 2년 차 10만 원, 3년 차 15만 원을 더해 주는 방식입니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>본인 저축</th><th>정부 지원금</th><th>연간 합계</th></tr>
+</thead>
+<tbody>
+<tr><td>1년 차</td><td>월 5만 원</td><td>월 5만 원</td><td>120만 원</td></tr>
+<tr><td>2년 차</td><td>월 5만 원</td><td>월 10만 원</td><td>180만 원</td></tr>
+<tr><td>3년 차</td><td>월 5만 원</td><td>월 15만 원</td><td>240만 원</td></tr>
+<tr><td>3년 만기</td><td>180만 원</td><td>360만 원</td><td>540만 원 + 이자</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">지원 대상은 장기요양기관, 재가방문형 이용권(바우처)사업, 사회복지시설 등 돌봄 현장 종사자 3만 명가량입니다. 정부는 2027년 하반기에 구체적인 지원 대상과 조건, 자격요건을 확정해 안내하고 10월부터 사업을 시행할 계획입니다.</p>
+<h2 id="b55-2" style="text-align:left;margin-top:28px;">② 2027년 보수 기준 인상</h2>
+<p style="text-align:left;">보건복지부는 2026년 12월 16일 제2차 처우개선위원회에서 2027년 사회복지시설 종사자 보수에 관한 지침 개정안을 심의·의결했습니다. 공통 처우개선율 3.9%에 저연차 종사자 추가 인상률을 더해 최대 7%까지 인상합니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>직종</th><th>2026년</th><th>2027년</th><th>비고</th></tr>
+</thead>
+<tbody>
+<tr><td>사회복지사 1호봉</td><td>228만 원</td><td>244만 원</td><td>약 7% 인상</td></tr>
+<tr><td>조리직 1호봉</td><td>220만 원</td><td>238만 원</td><td>8.2% 인상(보수 기준 상향)</td></tr>
+<tr><td>청년인턴(돌봄보조)</td><td>215만 원</td><td>232만 4,000원</td><td>8.1% 인상, 9개월 근무</td></tr>
+<tr><td>대체인력 조리직 단가</td><td>221만 원</td><td>245만 원</td><td>돌봄직과 동일</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">2026년 7월 시행된 사회복지사 등의 처우 및 지위 향상을 위한 법률 개정에 따라 기존 인건비 가이드라인의 명칭이 보수에 관한 지침으로 바뀌었고, 국가도 지침 준수를 위해 노력하도록 했습니다.</p>
+<p style="text-align:left;">의료직에는 31호봉을 신설하고 사회복지사 기본급이 의료직 3급보다 높았던 기본급 역전 현상을 해소했습니다. 업무상 질병·부상 휴직 중 명절휴가비 지급, 가족돌봄휴직 최초 90일의 승급기간 포함도 새로 반영됩니다.</p>
+<h2 id="b55-3" style="text-align:left;margin-top:28px;">③ 대체인력·청년인턴 확대</h2>
+<p style="text-align:left;">종사자의 휴식권 보장을 위해 대체인력 지원 정원을 2019년 이후 동결됐던 274명에서 511명으로 86.5% 늘리고, 국비 예산도 71억 원에서 104억 원으로 46% 증액했습니다.</p>
+<ul style="text-align:left;">
+<li>대체인력 지원 정원 274명 → 511명, 국비 71억 → 104억 원.</li>
+<li>청년인턴(돌봄보조인력) 479명 → 1,000명, 근무기간 8개월 → 9개월.</li>
+<li>청년인턴 월 기본급 215만 원 → 232만 4,000원.</li>
+<li>장애인거주시설과 지역자활센터가 새 지원 대상에 포함.</li>
+</ul>
+<p style="text-align:left;">대체인력 중 조리직의 인건비 지원단가는 월 221만 원에서 돌봄직과 같은 245만 원으로 높였고, 지방정부와 사업 수행기관의 운영 자율성도 확대합니다.</p>
+<h2 id="b55-4" style="text-align:left;margin-top:28px;">④ 신청·확인 방법과 유의사항</h2>
+<ol style="text-align:left;">
+<li>돌봄이음통장은 2027년 하반기 대상·조건이 확정·안내되면 소속 기관을 통해 신청 여부를 확인합니다.</li>
+<li>사회복지시설 종사자는 소속 시설과 지자체가 적용하는 2027년 보수 지침을 확인합니다.</li>
+<li>대체인력·청년인턴 지원은 지자체와 사업 수행기관 공고를 확인해 신청합니다.</li>
+<li>세부 내용은 보건복지부와 복지로에서 확인할 수 있습니다.</li>
+</ol>
+<ul style="text-align:left;">
+<li>보수 지침은 권고기준이어서 지자체·시설별 적용이 다를 수 있습니다.</li>
+<li>돌봄이음통장의 세부 대상과 자격요건은 2027년 하반기에 확정됩니다.</li>
+<li>대체인력 지원은 사업 수행기관 공고와 신청 기간을 확인해야 합니다.</li>
+</ul>
+<h2 id="b55-5" style="text-align:left;margin-top:28px;">⑤ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 돌봄이음통장은 누가 가입할 수 있나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 장기요양기관, 재가방문형 바우처사업, 사회복지시설 등 돌봄 현장 종사자 약 3만 명이 대상이며 세부 조건은 2027년 하반기에 확정됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 3년 동안 얼마를 받게 되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 매월 5만 원씩 3년간 저축한 180만 원에 정부 지원금 360만 원과 이자를 더해 540만 원 이상을 받습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 사회복지사 보수는 얼마나 오르나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 사회복지사 1호봉 권고기준이 월 228만 원에서 244만 원으로 오르고, 조리직 1호봉은 220만 원에서 238만 원으로 오릅니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 청년인턴 지원은 어떻게 바뀌나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 지원 규모가 479명에서 1,000명으로 늘고 월 기본급은 232만 4,000원, 근무기간은 9개월로 확대됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 돌봄이음통장은 언제 신청하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2027년 10월 시행을 목표로 하며, 하반기에 신청 방법이 안내됩니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 27일 기준, 보건복지부 보도자료(2026. 12. 17.)와 정책브리핑 보도를 확인해 정리했습니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.korea.kr/news/policyNewsView.do?call_from=openData&newsId=148978218" rel="noopener noreferrer" target="_blank">정책브리핑 내년 사회복지시설 저연차 종사자 기본급 최대 7% 인상</a> / <a href="https://www.mohw.go.kr/" rel="noopener noreferrer" target="_blank">보건복지부</a></p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<h2 style="text-align:left;margin-top:28px;">💡 함께 챙겨 볼 만한 서비스</h2>
+<p style="text-align:left;">돌봄 일과 부모님 건강을 함께 챙긴다면 병원 동행 서비스도 확인해 보세요. <a href="https://poery.me/t8hh4beab1" rel="sponsored noopener noreferrer" target="_blank">메디케어 살펴보기</a></p>
+<p style="text-align:left;font-size:13px;color:#475569;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p style="text-align:left;">월급 실수령액과 4대보험료는 <a href="https://mbc652-crypto.github.io/salary-calc.html" target="_blank" rel="noopener noreferrer">4대보험·실수령액 계산기</a>에서 확인할 수 있습니다.</p>
+</div>

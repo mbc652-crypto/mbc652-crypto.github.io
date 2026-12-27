@@ -1,0 +1,83 @@
+<div style="text-align:left;">
+<p style="text-align:left;">새출발기금 신청기간이 2027년 12월 31일까지 1년 연장되고, 2025년 7월~2026년 6월 창업자까지 지원 대상이 넓어집니다. 대신 2027년 1월 1일 신청분부터 최소 6개월 영업 요건이 새로 붙습니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027 새출발기금 연장·확대</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>신청기간</strong>: 2022.10.4. ~ 2027.12.31. (2026년 말에서 1년 연장)</li>
+<li><strong>대상</strong>: 2020.4~2026.6 사업영위자(폐업 개인사업자 포함)</li>
+<li><strong>신설 요건</strong>: 2027.1.1. 신청분부터 최소 6개월 사업영위</li>
+<li><strong>채무 한도</strong>: 총 15억 원(담보 10억·무담보 5억 원 이하)</li>
+<li><strong>예산·목표</strong>: 7,000억 원, 7만 3,000명·6조 6,000억 원 추가 조정</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b54-1">제도 개편 개요</a></li>
+<li><a href="#b54-2">최소 6개월 영업 요건</a></li>
+<li><a href="#b54-3">채무조정 대상과 감면</a></li>
+<li><a href="#b54-4">신청 절차와 유의사항</a></li>
+<li><a href="#b54-5">자주 묻는 질문</a></li>
+</ul>
+<h2 id="b54-1" style="text-align:left;margin-top:28px;">① 제도 개편 개요</h2>
+<p style="text-align:left;">한국자산관리공사(캠코)는 2026년 12월 22일 정부의 3대 민생개혁 프로젝트 발표에 따른 후속 조치로 12월 23일 새출발기금 지원협약 개정을 마무리했습니다. 국회는 2026년 12월 2일 2027년 운영을 위한 7,000억 원 예산을 편성했습니다.</p>
+<p style="text-align:left;">금리 인상과 물가 상승으로 경영 어려움이 커진 소상공인·자영업자의 채무 부담을 덜고 재기를 지원하기 위해 신청기간을 1년 더 연장했습니다. 기존 지원 대상에 없던 2025년 7월~2026년 6월 신규 창업자도 포함됩니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>기존</th><th>2027년</th></tr>
+</thead>
+<tbody>
+<tr><td>신청기간</td><td>2022.10.4.~2026.12.31.</td><td>2022.10.4.~2027.12.31.</td></tr>
+<tr><td>지원 대상</td><td>2020.4~2025.6 사업영위자</td><td>2020.4~2026.6 사업영위자</td></tr>
+<tr><td>최소 영업기간</td><td>없음</td><td>6개월 이상(2027.1.1. 신청분부터)</td></tr>
+<tr><td>신청 전 6개월 내 신규대출</td><td>총대출의 30% 초과 시 심사 제외</td><td>동일</td></tr>
+<tr><td>채무 한도</td><td>총 15억 원(담보 10억·무담보 5억 원 이하)</td><td>동일</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">폐업한 개인사업자도 포함되지만 폐업한 법인은 신청할 수 없습니다. 부동산 임대업·금융업, 법무·회계·세무·의료 등 전문직종과 법인 소상공인 대표의 가계대출은 지원에서 제외됩니다.</p>
+<h2 id="b54-2" style="text-align:left;margin-top:28px;">② 최소 6개월 영업 요건</h2>
+<p style="text-align:left;">채무조정에 대한 기대감으로 무리하게 창업하거나 과도한 채무를 발생시키는 도덕적 해이를 막기 위해 최소 6개월 이상 사업을 영위해야 한다는 조건이 신설됐습니다. 기준은 신청일이며, 사업자등록증명원상 개업일부터 신청일까지로 산정합니다.</p>
+<ul style="text-align:left;">
+<li>휴·폐업 기간은 빼고 실제 영업한 기간만 인정합니다.</li>
+<li>사업장이 여러 곳이면 영업기간을 합산하되, 겹치는 기간은 한 번만 인정합니다.</li>
+<li>사업장 간 영업기간이 끊겼다면 합계 180일 이상이어야 합니다.</li>
+<li>2026년 6월 말 이후 개업한 사업장과 지원 제외 업종의 영업기간은 빠집니다.</li>
+<li>예외: 코로나19 직접 피해자, 2026년 말까지 중개형으로 접수했다가 미납으로 실효돼 매입형으로 전환된 경우.</li>
+</ul>
+<p style="text-align:left;">2026년 6월 30일에 개업해 쉬지 않고 영업했다면 2027년 1월 1일 시점에 이미 6개월을 넘겨 요건을 충족합니다. 반면 일찍 휴업하거나 폐업한 사업자는 실제 영업기간을 따져봐야 합니다.</p>
+<h2 id="b54-3" style="text-align:left;margin-top:28px;">③ 채무조정 대상과 감면</h2>
+<p style="text-align:left;">대상은 사업·영업 관련 대출이며 총채무액 기준 최대 15억 원까지 채무조정을 지원합니다. 3개월 이상 연체한 부실차주의 보증·신용채무는 캠코 매입형으로, 부실차주 담보채무와 부실우려차주 채무는 신용회복위원회 중개형으로 조정합니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>채무 종류</th><th>조정 내용</th></tr>
+</thead>
+<tbody>
+<tr><td>부실차주(3개월 이상 연체)</td><td>보증·신용채무</td><td>보유재산가액을 초과하는 순부채 원금의 30~80% 감면(저소득·사회취약계층 최대 90%)</td></tr>
+<tr><td>부실차주</td><td>담보채무</td><td>원금 감면 없이 이자·상환기간 조정</td></tr>
+<tr><td>부실우려차주</td><td>연체 3개월 미만·폐업자·6개월 이상 휴업자 등</td><td>연체 기간별 이자율 차등 조정</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">신청 즉시 추심이 중단됩니다. 정부는 2027년 새출발기금으로 7만 3,000명의 채무 6조 6,000억 원을 추가로 조정할 계획입니다.</p>
+<h2 id="b54-4" style="text-align:left;margin-top:28px;">④ 신청 절차와 유의사항</h2>
+<ol style="text-align:left;">
+<li>새출발기금 홈페이지에서 지원 대상과 제출 서류를 확인합니다.</li>
+<li>온라인 또는 캠코·신용회복위원회 지점에 신청합니다.</li>
+<li>사업자등록증명원으로 영업기간을 확인하고, 신청일 기준 6개월 내 신규 대출 비중을 점검합니다.</li>
+<li>심사를 거쳐 매입형 또는 중개형 채무조정 약정을 체결합니다.</li>
+</ol>
+<p style="text-align:left;">신청일 기준 6개월 이내 발생한 신규 대출이 전체 대출의 30%를 초과하면 심사를 거쳐 지원 대상에서 제외될 수 있으므로, 최근 대출 내역을 미리 확인하는 것이 좋습니다.</p>
+<h2 id="b54-5" style="text-align:left;margin-top:28px;">⑤ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 2027년에도 신청할 수 있나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 신청기간이 2027년 12월 31일까지 연장됐습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 2026년에 창업한 사업자도 대상인가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2025년 7월~2026년 6월 사이 사업을 시작한 경우 대상에 포함되며, 최소 6개월 영업 요건을 충족해야 합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 폐업한 개인사업자도 신청할 수 있나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 폐업한 개인사업자는 포함되지만 폐업한 법인은 신청할 수 없습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 원금 감면은 얼마나 되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 3개월 이상 연체한 부실차주의 신용대출은 보유재산가액을 초과하는 순부채 원금의 30~80%(저소득·사회취약계층 최대 90%)가 감면됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 신청하면 추심이 중단되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 신청 즉시 추심이 중단됩니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 27일 기준, 캠코 보도자료(2026. 12. 23.)와 금융위원회·정책브리핑 자료를 확인해 정리했습니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29612&mId=0701030000&ptIdx=282" rel="noopener noreferrer" target="_blank">캠코 새출발기금 보도자료(2026. 12. 23.)</a> / <a href="https://www.새출발기금.kr/" rel="noopener noreferrer" target="_blank">새출발기금 홈페이지</a></p>
+<p style="text-align:left;">대출 이자와 상환 계획은 <a href="https://mbc652-crypto.github.io/loan-calc.html" target="_blank" rel="noopener noreferrer">대출 이자·DSR·갈아타기 계산기</a>에서 계산해 볼 수 있습니다.</p>
+</div>

@@ -1,0 +1,79 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 1월 1일부터 생계비계좌에 한도 250만 원을 넘는 돈이 입금되면 초과분이 지정한 관리계좌로 자동 예치됩니다. 그동안 한도를 넘으면 입금액 전액이 입금 불능 처리되던 불편이 사라집니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027 생계비계좌 분리송금 제도</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>시행</strong>: 2027년 1월 1일 (민사집행법 시행령 제8조, 대통령령 제36748호)</li>
+<li><strong>생계비계좌</strong>: 1개월 생계비 250만 원까지 예치·전액 압류 금지, 1인 1개</li>
+<li><strong>관리계좌</strong>: 생계비계좌 개설 기관의 본인 명의 요구불예금 1개</li>
+<li><strong>분리송금</strong>: 한도까지 생계비계좌, 초과분 관리계좌 자동 예치</li>
+<li><strong>미지정 시</strong>: 예치를 위해 받은 금액 전액 반환</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b53-1">생계비계좌 기본 구조</a></li>
+<li><a href="#b53-2">분리송금 제도가 바뀌는 이유</a></li>
+<li><a href="#b53-3">관리계좌 지정과 이용 절차</a></li>
+<li><a href="#b53-4">주의사항과 예시</a></li>
+<li><a href="#b53-5">자주 묻는 질문</a></li>
+</ul>
+<h2 id="b53-1" style="text-align:left;margin-top:28px;">① 생계비계좌 기본 구조</h2>
+<p style="text-align:left;">생계비계좌는 1개월간 생계비에 해당하는 250만 원까지 예치할 수 있고 예치된 금액 전액의 압류가 금지되는 계좌입니다. 국내 은행, 저축은행, 상호금융(농협·수협·신협·산림조합·새마을금고), 우체국 등에서 1인당 1개를 개설할 수 있으며 중복 개설은 금지됩니다.</p>
+<p style="text-align:left;">2026년 6월 23일 기준으로 53만 1,174개가 개설됐습니다. 생계비계좌를 개설하거나 해지할 때는 예금자 동의를 받아 종합신용정보집중기관에 통보하며, 다른 금융기관에 생계비계좌가 있는지도 조회합니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>내용</th></tr>
+</thead>
+<tbody>
+<tr><td>예치 한도</td><td>예치 잔액과 1개월 누적 입금액이 각각 250만 원</td></tr>
+<tr><td>압류 금지</td><td>예치된 금액 전액(이자 포함)</td></tr>
+<tr><td>개설 한도</td><td>1인당 1개, 중복 개설 금지</td></tr>
+<tr><td>개설 기관</td><td>은행, 저축은행, 상호금융, 우체국 등</td></tr>
+<tr><td>이자</td><td>이자 지급으로 한도를 넘어도 이자는 지급 가능</td></tr>
+</tbody>
+</table>
+<h2 id="b53-2" style="text-align:left;margin-top:28px;">② 분리송금 제도가 바뀌는 이유</h2>
+<p style="text-align:left;">그동안 생계비계좌는 예치 잔액과 1개월 누적 입금액이 각각 250만 원을 넘지 못해, 이용자가 남은 한도를 수시로 확인해야 하고 한도를 초과하면 입금액 전액이 입금 불능 처리됐습니다. 월급이 250만 원을 넘는 사람은 급여 계좌로 쓰기 어려웠습니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>2026년까지</th><th>2027년 1월 1일부터</th></tr>
+</thead>
+<tbody>
+<tr><td>한도 초과 입금</td><td>전액 입금 불능</td><td>한도까지 생계비계좌, 초과분 관리계좌 자동 예치</td></tr>
+<tr><td>사전 준비</td><td>남은 한도 수시 확인</td><td>관리계좌 1개 사전 지정</td></tr>
+<tr><td>관리계좌 미지정</td><td>해당 없음</td><td>예치를 지시한 사람에게 전액 반환</td></tr>
+<tr><td>급여 수령</td><td>계좌를 나눠 받거나 쪼개 입금</td><td>한 번의 입금으로 처리 가능</td></tr>
+</tbody>
+</table>
+<h2 id="b53-3" style="text-align:left;margin-top:28px;">③ 관리계좌 지정과 이용 절차</h2>
+<ol style="text-align:left;">
+<li>생계비계좌가 개설된 금융기관에 본인 명의 요구불예금 1개를 관리계좌로 지정합니다.</li>
+<li>생계비계좌로 돈이 들어오면 금융기관이 한도까지는 생계비계좌에, 초과분은 관리계좌에 자동으로 나눠 예치합니다.</li>
+<li>관리계좌가 없거나 정상 거래가 불가능하면 초과분을 예치할 수 없어 전액 반환됩니다.</li>
+<li>기존 이용자는 시행 후 약관을 갱신하고 관리계좌를 지정하면 분리송금을 이용할 수 있습니다.</li>
+</ol>
+<p style="text-align:left;">예를 들어 월급 300만 원이 생계비계좌로 입금되면 250만 원은 압류가 금지된 생계비계좌에, 50만 원은 관리계좌에 자동으로 예치됩니다. 관리계좌에 들어간 금액은 일반 예금이므로 압류 금지 혜택이 적용되지 않습니다.</p>
+<h2 id="b53-4" style="text-align:left;margin-top:28px;">④ 주의사항과 예시</h2>
+<ul style="text-align:left;">
+<li>관리계좌는 생계비계좌를 개설한 금융기관의 본인 명의 요구불예금이어야 합니다.</li>
+<li>250만 원 한도는 예치 잔액과 1개월 누적 입금액에 각각 적용됩니다.</li>
+<li>생계비계좌는 1인 1개만 개설할 수 있습니다.</li>
+<li>압류 금지 혜택은 생계비계좌 250만 원까지에만 적용됩니다.</li>
+</ul>
+<h2 id="b53-5" style="text-align:left;margin-top:28px;">⑤ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 누구나 생계비계좌를 만들 수 있나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 누구든 국내 은행·저축은행·상호금융·우체국 등에서 1인당 1개를 개설할 수 있습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 관리계좌를 지정하지 않으면 어떻게 되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 한도 초과 금액이 입금될 때 예치를 위해 받은 금액 전액이 보낸 사람에게 반환됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 월급이 250만 원을 넘으면 어떻게 되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2027년 1월부터 한도까지는 생계비계좌에, 나머지는 관리계좌에 자동으로 나뉘어 예치됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 기존 생계비계좌도 이용할 수 있나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 시행 후 약관을 갱신하고 관리계좌를 지정하면 분리송금 제도를 쓸 수 있습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 관리계좌에 있는 돈도 압류가 안 되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 압류 금지 혜택은 생계비계좌에만 적용되고 관리계좌 초과분에는 적용되지 않습니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 27일 기준, 법무부 보도자료(2026. 10. 6.)와 민사집행법 시행령 제8조(대통령령 제36748호, 2027. 1. 1. 시행)를 확인해 정리했습니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&joNo=000800&lsNm=%EB%AF%BC%EC%82%AC%EC%A7%91%ED%96%89%EB%B2%95+%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11" rel="noopener noreferrer" target="_blank">국가법령정보센터 민사집행법 시행령 제8조</a> / <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148973152" rel="noopener noreferrer" target="_blank">정책브리핑 생계비계좌 관리계좌 보도</a></p>
+<p style="text-align:left;">대출 이자와 DSR 한도는 <a href="https://mbc652-crypto.github.io/loan-calc.html" target="_blank" rel="noopener noreferrer">대출 이자·DSR·갈아타기 계산기</a>에서 계산해 볼 수 있습니다.</p>
+</div>
