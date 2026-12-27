@@ -664,7 +664,7 @@ footer a{color:var(--ink-2)}
       voucher: $("baby_voucher").checked, care: $("baby_care").value
     });
     $("baby_total").innerHTML = won(r.total24) + "<small>원</small>";
-    $("baby_scheme").textContent = r.year + "년생 · " + (r.year === 2026 ? "첫만남이용권·부모급여·아동수당" : "아이맞이지원금·아동기본수당(개편)") + " · " + r.babies + "명(" + r.orders.join("·") + "째) · " + r.region;
+    $("baby_scheme").textContent = r.year + "년생 · " + (r.year === 2026 ? "첫만남이용권·부모급여·아동수당" : "아이맞이지원금·아동기본수당(개편)") + " · " + r.babies + "명(" + r.orders.map(function(k){ return k === 1 ? "첫째" : (k === 2 ? "둘째" : "셋째 이상"); }).join("·") + ") · " + r.region;
     $("baby_first").textContent = won(r.firstGrant) + "원";
     $("baby_parent").textContent = r.year === 2026 ? (won(r.parentBenefit) + "원" + (r.home ? "" : " (어린이집 차액)")) : "해당 없음 (아동기본수당으로 통합)";
     $("baby_allow").textContent = won(r.allowanceMonthly) + "원/월 → " + won(r.allowance24) + "원" + (r.year === 2027 ? " (아동기본수당)" : "");
