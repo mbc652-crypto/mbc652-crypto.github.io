@@ -1,0 +1,88 @@
+<div style="text-align:left;">
+<p style="text-align:left;">해외주식 양도소득세는 대주주 구분 없이 양도차익이 있으면 누구나 신고·납부 대상입니다. 같은 해 손익을 통산한 뒤 국내외 과세주식 합산 연 250만 원을 빼고 22%(지방소득세 포함)를 적용하며, 2026년 양도분은 2027년 5월 31일까지 확정신고합니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2026년 귀속 해외주식 양도소득세</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>과세 대상</strong>: 해외주식 양도차익이 있는 개인 누구나(대주주 구분 없음)</li>
+<li><strong>손익통산</strong>: 같은 해 해외주식·국내 과세주식 손익 합산, 이월 불가</li>
+<li><strong>공제</strong>: 국내외 합산 연 250만 원, 사람당 1년 1회</li>
+<li><strong>세율</strong>: 20% + 지방소득세 2% = 22%(중소기업 내국법인 주식 11%)</li>
+<li><strong>신고기한</strong>: 2027년 5월 31일(월) 확정신고, 지방소득세 2027년 8월 2일</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b57-1">과세 구조와 손익통산</a></li>
+<li><a href="#b57-2">공제·세율과 계산 예시</a></li>
+<li><a href="#b57-3">환율 적용과 연말 절세</a></li>
+<li><a href="#b57-4">신고 절차·분납·가산세</a></li>
+<li><a href="#b57-5">2027년 개정 내용과 주의사항</a></li>
+</ul>
+<h2 id="b57-1" style="text-align:left;margin-top:28px;">① 과세 구조와 손익통산</h2>
+<p style="text-align:left;">국내 상장주식은 대주주의 보유 지분율과 시가총액 기준에 따라 과세 여부가 달라지지만, 해외주식은 이런 구분 없이 양도차익이 발생하면 과세됩니다. 과세기간은 1월 1일부터 12월 31일까지이며, 이 기간에 판 해외주식의 양도차익과 양도차손을 모두 합산합니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>통산 여부</th><th>설명</th></tr>
+</thead>
+<tbody>
+<tr><td>같은 해 해외주식</td><td>가능</td><td>국가·증권사·종목이 달라도 이익·손실 합산</td></tr>
+<tr><td>국내 과세주식</td><td>가능</td><td>대주주 상장주식·비상장주식·소액주주 장외거래(2020.1.1 이후 양도분)</td></tr>
+<tr><td>국내 소액주주 장내주식</td><td>불가</td><td>과세 대상이 아니어서 손실 통산 불가</td></tr>
+<tr><td>배당·이자·부동산</td><td>불가</td><td>다른 세목·과세 체계로 별도 계산</td></tr>
+<tr><td>가족 명의 계좌</td><td>불가</td><td>사람별 합산, 기본공제도 각자 적용</td></tr>
+<tr><td>손실 이월</td><td>불가</td><td>해당 연도에 소멸</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">손실을 다음 해로 넘길 수 없다는 점이 중요합니다. 수익이 난 해에 손실 종목을 정리해 두지 않으면 손실은 그 해에 사라지므로, 연말에는 수익과 상쇄할 손실 종목을 미리 점검하는 것이 절세에 도움이 됩니다.</p>
+<h2 id="b57-2" style="text-align:left;margin-top:28px;">② 공제·세율과 계산 예시</h2>
+<p style="text-align:left;">양도소득금액에서 국내외 과세주식을 합산해 사람당 연 250만 원을 기본공제합니다. 여러 증권사에 계좌가 있어도 공제는 한 번만 적용되므로 모든 증권사의 해외주식 손익을 한곳에 모아 계산해야 합니다.</p>
+<p style="text-align:left;">해외주식의 세율은 20% 단일세율이고 지방소득세 2%를 더하면 22%입니다. 해외에 상장된 중소기업 내국법인 주식은 10%(지방세 포함 11%)가 적용되며, 해외주식에는 과세표준 3억 원 초과 구간의 25% 세율이 없습니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>양도소득금액</th><th>과세표준</th><th>예상 세액(22%)</th></tr>
+</thead>
+<tbody>
+<tr><td>500만 원</td><td>250만 원</td><td>550,000원</td></tr>
+<tr><td>1,000만 원</td><td>750만 원</td><td>1,650,000원</td></tr>
+<tr><td>3,000만 원</td><td>2,750만 원</td><td>6,050,000원</td></tr>
+<tr><td>5,000만 원</td><td>4,750만 원</td><td>10,450,000원</td></tr>
+<tr><td>1억 원</td><td>9,750만 원</td><td>21,450,000원</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">외국에 납부한 양도소득세는 세액공제나 필요경비 산입 중 유리한 방법 하나를 선택할 수 있습니다. 세액공제 한도는 산출세액에 국외 소득이 차지하는 비율을 곱해 산정합니다.</p>
+<h2 id="b57-3" style="text-align:left;margin-top:28px;">③ 환율 적용과 연말 절세</h2>
+<p style="text-align:left;">해외주식 양도차익은 외화 금액을 원화로 환산해 계산합니다. 양도가액은 매도 대금을 수령한 날(매도 결제일)의 기준환율 또는 재정환율을, 취득가액과 수수료는 지출한 날(매수 결제일)의 환율을 적용합니다. 같은 주가라도 환율에 따라 과세표준이 달라집니다.</p>
+<p style="text-align:left;">예를 들어 1만 달러를 1,300원에 매수해 1만 5,000달러를 1,400원에 매도하고 수수료로 5만 원을 냈다면 양도차익은 2,100만 원 − 1,300만 원 − 5만 원 = 795만 원입니다. 여기에 같은 해 다른 종목 손실 125만 원을 통산하면 670만 원, 250만 원 공제 후 과세표준은 420만 원으로 세금은 924,000원입니다.</p>
+<p style="text-align:left;">2026년 귀속 거래로 인정받으려면 국내 증권사의 결제일이 2026년 12월 31일까지여야 합니다. 미국장은 현지 12월 29일 매도분까지 2026년으로 잡히는 경우가 많으므로, 연말 손실 정리를 계획한다면 증권사 공지의 결제일 기준을 먼저 확인해야 합니다.</p>
+<h2 id="b57-4" style="text-align:left;margin-top:28px;">④ 신고 절차·분납·가산세</h2>
+<ol style="text-align:left;">
+<li>해외주식은 예정신고가 없으므로 다음 해 5월 1일부터 5월 31일까지 홈택스·손택스에서 확정신고를 진행합니다. 2026년 양도분은 2027년 5월 31일이 기한입니다.</li>
+<li>종목별 양도가액·취득가액·필요경비와 환율을 입력하고, 국내 과세주식 손익과 외국납부세액을 함께 반영합니다.</li>
+<li>과세표준이 0원이거나 손실이어도 신고 대상이므로 신고서를 제출합니다.</li>
+<li>국세 기준 납부세액이 1,000만 원을 넘으면 2개월 이내 분납을 신청할 수 있습니다. 2,000만 원 이하는 1,000만 원 초과분, 2,000만 원 초과는 세액의 50% 이하입니다.</li>
+<li>개인지방소득세는 양도소득세 기한에 2개월을 더한 날까지(2026년 양도분은 2027년 8월 2일) 위택스나 지자체에 신고·납부합니다.</li>
+</ol>
+<p style="text-align:left;">무신고 시 납부세액의 20%(부정무신고 40%) 가산세가 붙고, 납부지연 가산세는 하루 0.022%입니다. 증권사가 발급하는 주식양도소득금액 계산보조자료를 제출하면 일부 명세서와 증빙 제출을 생략할 수 있습니다.</p>
+<h2 id="b57-5" style="text-align:left;margin-top:28px;">⑤ 2027년 개정 내용과 주의사항</h2>
+<ul style="text-align:left;">
+<li>국외전출세 대상에 해외주식이 추가됩니다. 2027년 1월 1일 이후 출국분부터 적용되고 출국 당시 해외주식 양도가액 합계 5억 원 이하면 제외됩니다.</li>
+<li>배당가산율이 10%에서 11%로 오릅니다(2027년 1월 1일 이후 지급분).</li>
+<li>국내시장복귀계좌(RIA)는 2026년 12월 31일 종료되고, 가상자산 과세는 2029년 1월 1일로 유예됩니다.</li>
+<li>연말정산 부양가족 소득 요건이 2027년 소득분부터 300만 원(근로소득만 있으면 총급여 750만 원)으로 넓어지며, 해외주식 양도소득금액도 여기에 포함됩니다.</li>
+</ul>
+<h2 id="b57-6" style="text-align:left;margin-top:28px;">⑥ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 해외주식은 누구나 세금을 내나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 대주주 구분 없이 양도차익이 있으면 과세 대상입니다. 다만 손익통산 후 250만 원 공제를 빼고 남는 금액에만 22%가 적용됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 손실만 났는데 신고해야 하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 해외주식을 양도했다면 손실이어도 확정신고 대상이며 낼 세액은 0원입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 국내 주식 손실과 상계할 수 있나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 대주주 상장주식·비상장주식·소액주주 장외거래 손익은 통산할 수 있지만, 국내 소액주주 장내주식은 과세 대상이 아니라 통산할 수 없습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 지방소득세는 언제까지 내나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 양도소득세 신고기한에 2개월을 더한 날까지입니다. 2026년 양도분은 2027년 7월 31일이 토요일이어서 2027년 8월 2일이 기한입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 해외에서 낸 세금은 어떻게 하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 외국납부세액공제 또는 필요경비 산입 중 하나를 선택할 수 있고, 공제 한도는 산출세액에 국외 소득 비율을 곱해 계산합니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 28일 기준, 국세청 「2026년 신고안내 해외주식과 세금」과 소득세법(법률 제22151호, 2026. 12. 22. 공포)을 확인해 정리했습니다. 참고용 정보이며 실제 세액은 국세청 안내와 증권사 자료를 확인하세요.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.nts.go.kr/" rel="noopener noreferrer" target="_blank">국세청</a> / <a href="https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292829" rel="noopener noreferrer" target="_blank">국가법령정보센터 소득세법</a> / <a href="https://www.hometax.go.kr/" rel="noopener noreferrer" target="_blank">국세청 홈택스</a></p>
+<p style="text-align:left;">종목별 거래와 환율을 넣어 세액을 계산하려면 <a href="https://mbc652-crypto.github.io/overseas-stock-tax-calc.html" target="_blank" rel="noopener noreferrer">해외주식 양도소득세 계산기</a>를, 엑셀 정리표가 필요하면 <a href="https://kmong.com/@%EB%A7%8C%EB%AC%BC%EB%B0%95%EC%82%AC%EC%A0%9C%EC%9E%90" target="_blank" rel="noopener noreferrer">해외주식 양도소득세 신고·절세 키트</a>를 확인해 보세요.</p>
+</div>

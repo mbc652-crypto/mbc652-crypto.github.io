@@ -1,0 +1,75 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 1월 1일부터 전국 의무관리대상 공동주택에서 종이팩을 일반 종이류와 구분해 따로 배출해야 합니다. 종이팩은 내용물을 비우고 물로 헹군 뒤 말리지 않고 펼치거나 납작하게 눌러 전용 수거함이나 봉투에 내면 되고, 일반팩과 멸균팩은 구분하지 않습니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027 아파트 종이팩 분리배출</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>시행일</strong>: 2027년 1월 1일, 전국 의무관리대상 공동주택</li>
+<li><strong>대상</strong>: 300세대 이상, 150세대 이상+승강기·중앙집중식 난방, 주택 150세대 이상 주상복합</li>
+<li><strong>배출 방법</strong>: 비우고 → 헹구고 → 펼치거나 납작하게 눌러 전용 수거함·봉투에</li>
+<li><strong>달라진 점</strong>: 말리기 삭제, 일반팩·멸균팩 구분 없이 배출</li>
+<li><strong>운영</strong>: 초기에는 과태료보다 홍보·안내·계도 중심, 수거 권고 주기 2주 1회 이상</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b66-1">종이팩 분리배출 추진 배경</a></li>
+<li><a href="#b66-2">대상 단지 기준</a></li>
+<li><a href="#b66-3">배출 방법과 헷갈리는 품목</a></li>
+<li><a href="#b66-4">수거 체계와 계도 운영</a></li>
+<li><a href="#b66-5">자율시행 현황과 주민 안내</a></li>
+</ul>
+<h2 id="b66-1" style="text-align:left;margin-top:28px;">① 종이팩 분리배출 추진 배경</h2>
+<p style="text-align:left;">종이팩은 종이에 합성수지 등이 결합된 복합 재질 포장재로, 우유 등을 담는 일반팩과 두유·주스 등을 담는 멸균팩으로 나뉩니다. 수입에 의존하는 고품질 천연펄프로 만들어 따로 모으면 화장지·핸드타월 등으로 재활용할 수 있지만, 일반 종이류와 섞이면 대부분 소각됩니다.</p>
+<p style="text-align:left;">기후에너지환경부는 2026년 12월 27일 개정된 재활용가능자원의 분리수거 등에 관한 지침(기후에너지환경부훈령 제63호, 2026. 11. 17. 일부개정) 시행에 맞춰 2027년 1월 1일부터 의무관리대상 공동주택의 종이팩 분리배출을 시행한다고 밝혔습니다. 2024년 재활용률은 종이팩 14.1%, 멸균팩 2.6%였습니다.</p>
+<h2 id="b66-2" style="text-align:left;margin-top:28px;">② 대상 단지 기준</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>기준</th><th>해당 단지</th></tr>
+</thead>
+<tbody>
+<tr><td>세대 수</td><td>300세대 이상 공동주택</td></tr>
+<tr><td>승강기</td><td>150세대 이상이면서 승강기 설치</td></tr>
+<tr><td>중앙집중식 난방</td><td>150세대 이상이면서 중앙집중식 난방(지역난방 포함)</td></tr>
+<tr><td>주상복합 등</td><td>주택 150세대 이상인 주상복합 건축물</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">2026년 11월 기준 의무관리대상 공동주택은 2만 1,820개 단지, 1,239만 8,711호입니다. 시행 대상 규모는 공동주택 약 14만 4,000동이며, 아파트뿐 아니라 연립주택·빌라·기숙사 중 위 기준을 충족하는 단지도 포함됩니다.</p>
+<h2 id="b66-3" style="text-align:left;margin-top:28px;">③ 배출 방법과 헷갈리는 품목</h2>
+<p style="text-align:left;">종이팩은 내용물을 깨끗이 비운 뒤 물로 헹구고, 펼치거나 납작하게 눌러 다른 종이류와 섞지 않고 전용 수거함이나 봉투에 배출합니다. 기존에 요구하던 말리기 과정은 없어졌고, 일반팩과 멸균팩을 따로 구분하지 않습니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>품목</th><th>배출처</th></tr>
+</thead>
+<tbody>
+<tr><td>우유팩·두유팩·주스팩·소주팩 등 종이팩</td><td>종이팩 전용 수거함·전용 봉투</td></tr>
+<tr><td>종이컵·아이스크림 상자·종이컵라면 용기</td><td>종이류(종이컵 전용함이 있으면 그곳)</td></tr>
+<tr><td>뚜껑·빨대·비닐</td><td>플라스틱 또는 다른 재질 수거함(떼어내기)</td></tr>
+<tr><td>오염이 심한 팩</td><td>종량제 봉투(일반 쓰레기)</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">전용 수거함을 반드시 설치해야 하는 것은 아니고, 배출 장소가 좁은 단지는 봉투 등 별도 수거용품을 활용할 수 있습니다. 기후부는 전용 수거봉투 약 78만 장을 배포했고 2027년 3월 2차 배포를 예정하고 있습니다.</p>
+<h2 id="b66-4" style="text-align:left;margin-top:28px;">④ 수거 체계와 계도 운영</h2>
+<p style="text-align:left;">수거는 기존 공동주택 계약 수거업체가 담당하며 권고 주기는 2주 1회 이상입니다. 수거업체가 종이팩을 별도로 받지 않으면 한국순환자원유통지원센터 회원사 가운데 인근 공동주택 재활용품을 수거하는 업체나 지역 내 다른 수거업체, 종이팩 회수·선별업체가 대신 수거하도록 연계합니다.</p>
+<p style="text-align:left;">시행 초기에는 과태료 부과 등 단속·적발보다 홍보·안내와 계도 중심으로 운영합니다. 기후부는 2026년 12월 10일 지자체에 이 방침을 담은 공문을 보냈습니다. 2027년 1월 1일부터는 관리사무소가 순환자원정보센터에 종이팩 발생량을 입력하도록 배출실적 신고 항목도 11종에서 12종으로 늘어납니다.</p>
+<h2 id="b66-5" style="text-align:left;margin-top:28px;">⑤ 자율시행 현황과 주민 안내</h2>
+<p style="text-align:left;">기후부는 2026년 10월 1일부터 12월 31일까지 자율·선제 시행 기간을 운영했고, 2026년 11월 말 기준 조사를 마친 18,417개 단지 중 9,389개 단지(51%)가 분리배출을 시행하고 있었습니다. 나머지 단지는 현장지원단을 통해 준비를 돕습니다.</p>
+<ul style="text-align:left;">
+<li>주민센터에 종이팩을 가져가 화장지·종량제 봉투로 바꾸는 사업은 기존처럼 이용할 수 있습니다.</li>
+<li>아파트 단지 분리배출장에 내는 종이팩에는 별도 개별 보상이 없습니다.</li>
+<li>수거가 늦어지거나 거부되면 관리사무소·수거업체에 요청하고, 해결되지 않으면 현장지원단이나 지자체에 알립니다.</li>
+</ul>
+<h2 id="b66-6" style="text-align:left;margin-top:28px;">⑥ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 종이팩을 말려서 내야 하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 물로 헹군 뒤 말리지 않고 펼치거나 납작하게 눌러 배출하면 됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 우유팩과 두유팩을 구분해야 하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 일반팩과 멸균팩을 구분하지 않고 함께 배출합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 종이컵도 종이팩으로 내나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 종이컵, 아이스크림 상자, 종이컵라면 용기는 종이류로 배출합니다. 종이컵 전용 수거함이 있으면 그곳에 내면 됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 전용 수거함이 없으면 어떻게 하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 전용 수거함을 반드시 설치해야 하는 것은 아니며, 봉투 등 별도 수거용품을 활용할 수 있습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 과태료가 부과되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 시행 초기에는 과태료 부과보다 홍보·안내·계도 중심으로 운영합니다. 다만 지자체 조례와 분리배출 기준을 함께 확인하는 것이 좋습니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 28일 기준, 기후에너지환경부 보도자료(2026. 12. 27.)와 재활용가능자원의 분리수거 등에 관한 지침(기후에너지환경부훈령 제63호)을 확인해 정리했습니다. 단지별 배출 장소와 수거 일정은 관리사무소 안내를 확인하세요.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795422" rel="noopener noreferrer" target="_blank">정책브리핑 보도자료</a> / <a href="https://www.law.go.kr/" rel="noopener noreferrer" target="_blank">국가법령정보센터</a></p>
+</div>

@@ -1,0 +1,92 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 1월 1일부터 상시근로자 50인 이상(건설업 공사 금액 50억 원 이상) 사업장에 위험성평가 과태료가 부과됩니다. 위험성평가 미실시는 최대 1,000만 원, 근로자 참여 위반·결과 미공유는 최대 500만 원, 기록·보존 미이행은 최대 300만 원입니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027 위험성평가 과태료</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>시행일</strong>: 2027년 1월 1일, 50인 이상(건설 50억 원 이상) 사업장</li>
+<li><strong>유예</strong>: 50인 미만 사업장은 2028년 1월 1일까지, 1월 1일 이전 위반은 소급 부과 없음</li>
+<li><strong>과태료</strong>: 미실시 최대 1,000만 원, 참여·공유 위반 최대 500만 원, 기록·보존 최대 300만 원</li>
+<li><strong>특별지도기간</strong>: 2027년 1월 1일~3월 31일, 시정기간 먼저 부여</li>
+<li><strong>근거</strong>: 고용노동부 보도자료(2026. 12. 27.), 산업안전보건법 제36조·제175조</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b65-1">과태료 시행 대상과 시기</a></li>
+<li><a href="#b65-2">사업주의 위험성평가 의무</a></li>
+<li><a href="#b65-3">과태료 금액 기준</a></li>
+<li><a href="#b65-4">특별지도기간 운영 방식</a></li>
+<li><a href="#b65-5">사업장 준비 체크리스트</a></li>
+</ul>
+<h2 id="b65-1" style="text-align:left;margin-top:28px;">① 과태료 시행 대상과 시기</h2>
+<p style="text-align:left;">고용노동부는 2026년 12월 27일 2027년 1월 1일부터 상시근로자 50인 이상(건설업은 공사 금액 50억 원 이상) 사업장을 대상으로 위험성평가 과태료를 부과한다고 밝혔습니다. 근거는 산업안전보건법 제36조와 제175조이며, 2026년 2월 19일 개정된 법률이 2026년 6월 1일 시행된 뒤 과태료 규정은 2027년 1월 1일부터 적용됩니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>대상</th><th>시행일</th></tr>
+</thead>
+<tbody>
+<tr><td>1단계</td><td>상시근로자 50인 이상, 건설업 공사 금액 50억 원 이상</td><td>2027년 1월 1일</td></tr>
+<tr><td>2단계</td><td>상시근로자 50인 미만, 건설업 공사 금액 50억 원 미만</td><td>2028년 1월 1일</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">2027년 1월 1일 이전의 위반 행위에는 소급해 과태료를 부과하지 않습니다. 50인 미만 사업장에는 1년의 준비기간이 주어집니다. 모든 업종의 50인 이상 사업장 수는 2025년 12월 기준 56,390개소입니다.</p>
+<h2 id="b65-2" style="text-align:left;margin-top:28px;">② 사업주의 위험성평가 의무</h2>
+<p style="text-align:left;">위험성평가는 건설물·기계·기구·설비, 원재료, 가스, 증기, 분진, 근로자의 작업행동 또는 그 밖의 업무로 인한 유해·위험 요인을 찾아내어 사망·부상·질병으로 이어질 수 있는 위험성의 크기가 허용 가능한 수준인지 결정하고, 개선대책을 수립·이행하는 것입니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>조항</th><th>사업주 의무</th></tr>
+</thead>
+<tbody>
+<tr><td>제36조①</td><td>위험성평가 실시 및 개선대책 수립·이행</td></tr>
+<tr><td>제36조②</td><td>고용노동부령에 따라 근로자를 위험성평가에 참여</td></tr>
+<tr><td>제36조③</td><td>근로자대표가 요구하면 참여 보장(2026년 신설)</td></tr>
+<tr><td>제36조④</td><td>안전보건교육·설명회·게시·서면·전자적 방법으로 결과 알리기, 작업 전 안전점검회의 등 상시 주지 노력</td></tr>
+<tr><td>제36조⑤</td><td>위험성평가 결과 기록·보존</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">개정법은 근로자대표 참여 보장과 결과 공유 의무를 새로 넣었습니다. 기존에는 위험성평가 실시와 근로자 참여, 기록·보존이 중심이었는데, 이제는 결과를 근로자에게 알리고 근로자대표의 요구를 받아들이는 절차까지 점검합니다.</p>
+<h2 id="b65-3" style="text-align:left;margin-top:28px;">③ 과태료 금액 기준</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>위반 사항</th><th>법 조항</th><th>과태료 상한</th></tr>
+</thead>
+<tbody>
+<tr><td>위험성평가 미실시</td><td>제175조 제4항 제2호의2</td><td>1,000만 원 이하</td></tr>
+<tr><td>근로자 참여 의무 위반</td><td>제175조 제5항 제1호</td><td>500만 원 이하</td></tr>
+<tr><td>근로자대표 참여 보장 위반</td><td>제175조 제5항 제1호</td><td>500만 원 이하</td></tr>
+<tr><td>평가 결과 미공유</td><td>제175조 제5항 제1호</td><td>500만 원 이하</td></tr>
+<tr><td>결과 기록·보존 미이행</td><td>제175조 제6항 제2호의2</td><td>300만 원 이하</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">과태료는 위반 사항별로 부과되므로, 위험성평가는 했더라도 근로자를 참여시키지 않았거나 결과를 알리지 않았다면 별도로 과태료 대상이 될 수 있습니다.</p>
+<h2 id="b65-4" style="text-align:left;margin-top:28px;">④ 특별지도기간 운영 방식</h2>
+<p style="text-align:left;">고용노동부는 제도의 조속한 현장 안착을 위해 2027년 1월 1일부터 3월 31일까지 특별지도기간을 운영합니다. 이 기간에는 50인 이상 사업장 감독 시 위험성평가 의무 이행 상황을 집중 점검·지도하고, 전국 50인 이상 사업장 전체를 목표로 의무를 안내하고 이행을 독려합니다.</p>
+<p style="text-align:left;">특별지도기간에는 노동자 미참여 등 명백한 의무 불이행이 확인돼도 먼저 사업주에게 시정기간을 주고, 이에 불응할 때 과태료를 부과합니다. 다만 중대재해가 발생한 사업장 등은 의무 위반 사항이 확인되면 즉시 과태료를 부과합니다.</p>
+<h2 id="b65-5" style="text-align:left;margin-top:28px;">⑤ 사업장 준비 체크리스트</h2>
+<ol style="text-align:left;">
+<li>상시근로자 수와 건설업 공사 금액을 확인해 과태료 적용 시기(2027년·2028년)를 판단합니다.</li>
+<li>유해·위험 요인을 찾고 위험성 크기를 결정한 뒤 개선대책을 세우는 위험성평가를 실시합니다.</li>
+<li>근로자를 평가에 참여시키고, 근로자대표가 요구하면 참여시킵니다.</li>
+<li>평가 결과를 교육·설명회·게시·서면·전자적 방법으로 알리고, 작업 전 안전점검회의에서 위험요인을 공유합니다.</li>
+<li>기록·보존 상태를 점검하고, 고용노동부 위험성평가 안내서와 지원시스템을 활용합니다.</li>
+</ol>
+<ul style="text-align:left;">
+<li>2027년 1월 1일 이전 위반은 소급 부과하지 않습니다.</li>
+<li>50인 미만 사업장은 2028년 1월 1일까지 과태료 시행이 유예됩니다.</li>
+<li>중대재해가 발생한 사업장은 특별지도기간에도 즉시 과태료가 부과될 수 있습니다.</li>
+</ul>
+<h2 id="b65-6" style="text-align:left;margin-top:28px;">⑥ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 50인 미만 사업장도 2027년에 과태료를 내나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 50인 미만(건설업 공사 금액 50억 원 미만) 사업장은 2028년 1월 1일부터 과태료 규정이 시행됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 위험성평가는 언제 해야 하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 사업장의 유해·위험 요인과 변화 상황에 맞춰 정기적·수시로 실시하고, 결과를 기록·보존하며 근로자와 공유해야 합니다. 자세한 절차는 고용노동부 위험성평가 안내서를 확인하세요.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 결과를 게시판에만 붙이면 되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 안전보건교육, 설명회, 사업장 게시, 서면 또는 전자적 방법 등으로 근로자에게 알려야 하고, 중대재해로 이어질 수 있는 요인은 작업 전 안전점검회의 등을 통해 상시 주지시키도록 노력해야 합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 특별지도기간에는 과태료를 안 내나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 명백한 불이행도 시정기간을 먼저 부여하고 불응 시 부과합니다. 다만 중대재해 발생 사업장 등은 즉시 부과합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 근로자대표가 참여를 요구하면 거부할 수 있나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 근로자대표가 요구하면 위험성평가에 참여시켜야 하며, 이를 어기면 500만 원 이하의 과태료 대상입니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 28일 기준, 고용노동부 보도자료(2026. 12. 27.)와 산업안전보건법(법률 제21374호, 2027. 1. 1. 시행)을 확인해 정리했습니다. 세부 절차는 고용노동부 위험성평가 안내서를 확인하세요.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20474" rel="noopener noreferrer" target="_blank">고용노동부 보도자료</a> / <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795427" rel="noopener noreferrer" target="_blank">정책브리핑 보도자료</a> / <a href="https://law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20270101&lsiSeq=283449&nwJoYnInfo=Y&urlMode=lsInfoR&viewCls=lsInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 산업안전보건법</a></p>
+</div>
