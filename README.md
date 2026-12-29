@@ -4,6 +4,8 @@
 
 ## 페이지
 - `index.html` — 메인 허브 (도구 소개, 준비 중인 도구, 이용 안내)
+- `national-pension-calc.html` — 국민연금 예상 수령액·조기·연기 손익분기 계산기 (2026 A값 3,193,511원·기본연금액 1.29×(A+B)·조기 −30%·연기 +36%·부분연기·손익분기 76세 8개월/83세 11개월·부양가족연금)
+- `isa-calc.html` — ISA 절세·만기 연금전환 계산기 (비과세 200/400만·9.9% 분리과세·일반계좌 15.4%·연금전환 10% 최대 300만·납입한도 2,000만 이월·2027 생산적금융 ISA)
 - `overseas-stock-tax-calc.html` — 해외주식 양도소득세 계산기 (연 250만원 공제·손익통산·22%·외국납부세액공제·신고기한 5월 31일·분납·연말 절세)
 - `health-dependent-calc.html` — 건강보험 피부양자·임의계속가입 계산기 (소득 2,000만원·재산 5.4억/9억·형제자매 1.8억·임의계속가입 36개월·장기요양 13.90%)
 - `inheritance-tax-calc.html` — 상속세 계산기 (기초 2억·일괄 5억·배우자공제 5~30억·금융재산 공제·세율 10~50%·세대생략 할증·신고세액공제 3%·신고기한 6개월)
@@ -22,6 +24,8 @@
 
 ## 주소
 - https://mbc652-crypto.github.io/
+- https://mbc652-crypto.github.io/national-pension-calc.html
+- https://mbc652-crypto.github.io/isa-calc.html
 - https://mbc652-crypto.github.io/overseas-stock-tax-calc.html
 - https://mbc652-crypto.github.io/health-dependent-calc.html
 - https://mbc652-crypto.github.io/inheritance-tax-calc.html
