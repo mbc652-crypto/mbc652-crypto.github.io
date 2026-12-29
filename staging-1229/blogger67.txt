@@ -1,0 +1,78 @@
+<div style="text-align:left;">
+<p style="text-align:left;">소득세 과표구간은 6% 구간이 1,400만 원에서 1,500만 원으로, 15% 구간이 5,000만 원에서 5,300만 원으로 상향 추진됩니다. 식대 비과세 한도는 월 20만 원에서 25만 원으로 올라 총급여 5,000만 원 직장인은 연 약 19만 원의 세 부담이 줄어드는 구안입니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027 소득세 과표구간·식대 비과세</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>과표 6%</strong>: 1,400만 원 이하 → 1,500만 원 이하</li>
+<li><strong>과표 15%</strong>: 1,400만~5,000만 원 → 1,500만~5,300만 원</li>
+<li><strong>식대 비과세</strong>: 월 20만 원 → 25만 원(연 60만 원 추가)</li>
+<li><strong>경감 사례</strong>: 총급여 5,000만 원 약 19만 원, 8,500만 원 최대 55만 원</li>
+<li><strong>일정</strong>: 2027년 소득분·2027년 지급분, 국회 소득세법 개정 필요</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b67-1">개편 배경과 대상</a></li>
+<li><a href="#b67-2">과표구간 조정표</a></li>
+<li><a href="#b67-3">식대 비과세 25만 원</a></li>
+<li><a href="#b67-4">세 부담 계산 사례</a></li>
+<li><a href="#b67-5">적용 시점과 주의사항</a></li>
+</ul>
+<h2 id="b67-1" style="text-align:left;margin-top:28px;">① 개편 배경과 대상 — 왜 4년 만에 구간을 올리나</h2>
+<p style="text-align:left;">소득세는 8개 과세표준 구간에 6~45%의 세율이 붙는 누진세 구조입니다. 2023년 이후 소비자물가가 7.3%(2026년 1~11월 평균 기준) 오르는 동안 과표구간이 그대로여서, 명목소득만 늘어도 세 부담이 커지는 이른바 스텔스 증세 논란이 이어졌습니다.</p>
+<p style="text-align:left;">이번 ‘월급방위대’ 1호 과제는 하위 두 과표구간의 상단을 약 6~7% 올려 물가 상승분을 세금 계산에 반영하는 방안입니다. 정부는 2년마다 물가를 반영해 과표구간을 조정하는 사실상의 소득세 물가연동제도 추진하겠다고 밝혔습니다.</p>
+<h2 id="b67-2" style="text-align:left;margin-top:28px;">② 과표구간 조정표 — 6%·15% 구간 상단</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>세율 구간</th><th>현행</th><th>개편안(예시)</th></tr>
+</thead>
+<tbody>
+<tr><td>6%</td><td>1,400만 원 이하</td><td>1,500만 원 이하</td></tr>
+<tr><td>15%</td><td>1,400만~5,000만 원</td><td>1,500만~5,300만 원</td></tr>
+<tr><td>24%</td><td>5,000만~8,800만 원</td><td>5,300만~8,800만 원</td></tr>
+<tr><td>35% 이상</td><td>8,800만 원 초과</td><td>현행 유지</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">하위 두 구간의 상단이 올라가면 24% 구간의 하단도 5,300만 원으로 함께 올라갑니다. 누진세율 구조상 8,800만 원 초과 구간을 제외한 모든 납세자가 혜택을 받으며, 과세표준 5,300만 원 이상인 경우 산출세액이 36만 원(지방소득세 포함 39만 6,000원) 줄어드는 효과가 있습니다.</p>
+<p style="text-align:left;">혜택이 고소득층에 과도하게 쏠리지 않도록 연봉 1억 2,000만 원 초과자는 근로소득세액공제 등 공제 한도를 축소하는 방안이 함께 검토됩니다. 이 구간은 전체 근로자의 약 5% 수준입니다. 과표 조정 혜택이 닿지 않는 면세자와 저소득층은 근로장려세제(EITC) 확대로 지원합니다.</p>
+<h2 id="b67-3" style="text-align:left;margin-top:28px;">③ 식대 비과세 25만 원 — 무엇이 바뀌나</h2>
+<p style="text-align:left;">회사에서 식사를 제공받지 않고 급여로 식대를 받는 근로자는 지금 월 20만 원까지 비과세입니다. 이 한도가 월 25만 원으로 5만 원 올라가 연간 60만 원이 추가로 비과세됩니다. 한도 상향은 2027년에 지급하는 식대분부터 적용할 계획입니다.</p>
+<p style="text-align:left;">정부는 외식물가가 9.1% 오르고 서울 직장인의 월평균 점심 식비가 약 25만 원 수준에 이르렀다는 점을 근거로 들었습니다. 적용 대상은 약 1,000만 명으로 추산됩니다. 다만 회사가 실제로 주는 식대가 25만 원까지 늘어야 혜택을 온전히 누리며, 기업 평균 식대는 월 17만 원 수준으로 파악됩니다.</p>
+<p style="text-align:left;">식대가 비과세로 바뀌면 4대보험료 산정에서도 빠지므로 세금과 함께 보험료 부담도 조금 가벼워집니다. 세수 감소는 과표 조정 연 2조 5,000억~2조 6,000억 원, 식대 비과세 연 1,400억 원 정도로 추산됩니다.</p>
+<h2 id="b67-4" style="text-align:left;margin-top:28px;">④ 사례별 세 부담 경감 — 계산해 보면</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>사례</th><th>과표 조정</th><th>식대 비과세</th><th>합계 경감</th></tr>
+</thead>
+<tbody>
+<tr><td>과표 4,000만 원</td><td>산출세액 474만 → 465만 원</td><td>—</td><td>9만 원</td></tr>
+<tr><td>총급여 5,000만 원</td><td>9만 9,000원</td><td>9만 4,000원</td><td>약 19만 원(약 11%)</td></tr>
+<tr><td>총급여 8,500만 원</td><td>39만 6,000원</td><td>약 15만 원</td><td>최대 55만 원(약 8%)</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">총급여 5,000만 원 직장인의 산출세액은 현행 1,400만 원에 6%(84만 원), 나머지 3,600만 원에 15%(540만 원)를 적용해 624만 원입니다. 개편 후에는 1,500만 원에 6%(90만 원), 3,500만 원에 15%(525만 원)를 적용해 615만 원으로 9만 원 줄어듭니다.</p>
+<p style="text-align:left;">여기에 식대 비과세 확대 효과 9만 4,000원을 더하면 지방소득세를 포함해 연 약 19만 원이 줄어듭니다. 총급여 8,500만 원은 과표 조정 39만 6,000원과 식대 15만 원을 합쳐 연 최대 55만 원, 기존 세 부담 대비 약 8% 경감됩니다.</p>
+<h2 id="b67-5" style="text-align:left;margin-top:28px;">⑤ 적용 시점·국회 통과·확인 방법</h2>
+<ol style="text-align:left;">
+<li>소득세법 개정안은 정부가 신속히 발의해 국회와 협의할 예정이며, 현재는 발표된 추진안 단계입니다.</li>
+<li>과표구간 조정은 2027년 소득분부터 적용되어 근로자는 2028년 초 연말정산, 자영업자는 2028년 5월 종합소득세 신고에 반영됩니다.</li>
+<li>식대 비과세 상향은 2027년 지급분부터 적용되어 매월 원천징수에 반영됩니다.</li>
+<li>내 과세표준은 홈택스 연말정산 미리보기로, 식대 지급액은 급여명세서로 확인합니다.</li>
+<li>확정 내용은 국회 통과 후 국세청과 재정경제부 안내를 다시 확인하는 것이 안전합니다.</li>
+</ol>
+<h2 id="b67-6" style="text-align:left;margin-top:28px;">⑥ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 누구나 세금이 줄어드나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 하위 두 과표구간만 올려도 누진구조 때문에 과세표준이 있는 모든 납세자의 세 부담이 줄어듭니다. 면세자는 근로장려세제 확대로 별도 지원합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 연봉 5,000만 원은 얼마나 줄어드나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 과표구간 조정 약 10만 원과 식대 비과세 약 9만 원을 합쳐 연 약 19만 원이 줄어드는 것으로 추산됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 식대를 25만 원으로 올려줘야 하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 비과세 한도만 오르는 것이고 회사가 주는 식대를 정하는 것은 회사입니다. 급여명세서에서 식대 항목과 금액을 확인해 보세요.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 식대 비과세는 언제부터인가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2027년에 지급하는 식대분부터입니다. 과표 조정은 2027년 소득분부터라 2028년 초 연말정산에 반영됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 이미 확정됐나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아직 국회 심의 전 추진안입니다. 소득세법 개정안 발의와 통과 과정에서 금액이나 시점이 조정될 수 있습니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 29일 기준, 재정경제부 보도자료(2026. 12. 29.)와 대통령실 브리핑, 연합뉴스·동아일보 보도를 확인해 정리했습니다. 국회 심의 전 추진안이며 최종 내용은 소득세법 개정 결과에 따라 달라질 수 있습니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795815" rel="noopener noreferrer" target="_blank">정책브리핑 보도자료</a> / <a href="https://www.moef.go.kr/" rel="noopener noreferrer" target="_blank">재정경제부</a> / <a href="https://www.hometax.go.kr/" rel="noopener noreferrer" target="_blank">국세청 홈택스</a></p>
+<p style="text-align:left;">2027년 4대보험료와 실수령액을 계산하려면 <a href="https://mbc652-crypto.github.io/salary-calc.html" target="_blank" rel="noopener noreferrer">4대보험·실수령액 계산기</a>를 참고해 보세요.</p>
+</div>

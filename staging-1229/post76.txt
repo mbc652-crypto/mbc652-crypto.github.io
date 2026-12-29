@@ -1,0 +1,46 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>시행</strong>: 2027년 1월 1일부터 서해 권역 <strong>9개 공영항로·국고 여객선 14척</strong>을 한국해양교통안전공단이 운영해요.</div><div>• <strong>대상</strong>: 인천 2개(인천-풍·육도, 하리-서검), 충남 4개(대천-외연, 오천-선촌, 구도-고파, 안흥-가의), 전북 3개(군산-개야, 군산-어청, 군산-연도).</div><div>• <strong>편의</strong>: <strong>30kg 이하 수하물 무료</strong>, 공공 와이파이 4개 항로 추가, 생필품 무료 배송 시범.</div><div>• <strong>확대</strong>: 2028년 전체 <strong>28개</strong> 공영항로로 위탁 확대.</div></blockquote>
+<p>섬 주민의 발이 되는 공영항로 운영이 70년 만에 민간 위탁에서 공공기관 위탁으로 바뀌어요. 1956년 공영항로 제도가 시작된 뒤 처음 있는 운영 체계 개편이라, 항로를 이용하는 주민과 여행객 모두에게 변화가 생겨요.</p>
+<p>해양수산부가 12월 29일 발표한 서해 권역 9개 공영항로 위탁 운영 내용을 항로별로 정리해 드릴게요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 공영항로란 — 제도와 배경</h2>
+<p>공영항로는 수익성이 낮아 민간 선사가 운영을 포기한 항로에 정부가 국고 여객선을 투입하고 운영비를 지원하는 항로예요. 2027년 1월 1일을 기준으로 전체 99개 연안 여객 항로 가운데 28개가 공영 항로예요.</p>
+<p>그동안 공영항로는 개별 민간 선사에 위탁해 운영했는데, 선박 관리 부실과 운항 안전·서비스 질 저하 문제가 이어졌어요. 해양수산부는 지난 6월 해운법 개정으로 공공기관 위탁 운영의 법적 근거를 마련하고, 12월 11일 한국해양교통안전공단과 위탁 운영 계약을 체결한 뒤 연말까지 시범운항으로 준비를 마쳤어요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>권역</th><th>공영항로</th></tr></thead><tbody><tr><td>인천권역(2개)</td><td>인천-풍·육도, 하리-서검</td></tr>
+<tr><td>충남권역(4개)</td><td>대천-외연, 오천-선촌, 구도-고파, 안흥-가의</td></tr>
+<tr><td>전북권역(3개)</td><td>군산-개야, 군산-어청, 군산-연도</td></tr>
+</tbody></table>
+<p>내년에는 이 9개 항로와 국고 여객선 14척을 우선 위탁하고, 2028년에는 전체 28개 공영항로로 확대할 계획이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 달라지는 점 — 수하물·와이파이·운항 정보</h2>
+<p>가장 눈에 띄는 변화는 수하물 운임이에요. 그동안 항로별로 달랐던 수하물 운임 체계를 통일해 <strong>30kg 이하 수하물은 무료</strong>로 운송해요. 섬 주민과 일반 여객 모두 해당돼요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>수하물</td><td>항로별로 달랐던 운임 체계를 통일해 30kg 이하 수하물 무료</td></tr>
+<tr><td>생필품 배송</td><td>섬 주민이 공단 육지사업소에 물품을 주문하면 섬까지 무료 배송(인천-풍도·육도, 대천-외연 항로 시범)</td></tr>
+<tr><td>공공 와이파이</td><td>공공 와이파이가 없던 4개 항로에 추가 설치</td></tr>
+<tr><td>운항 정보</td><td>결항·운항 시간 변경 등 주요 정보를 문자메시지 등으로 실시간 제공</td></tr>
+<tr><td>안전 관리</td><td>기관·설비 전문 인력 2명을 현장에 상시 배치, 국고 여객선 관리 체계를 사후 수리에서 예방정비 중심으로 전환</td></tr>
+<tr><td>예비선</td><td>국고 여객선과 예비선을 공단이 통합 관리, 민간 일반 항로 운항 중단 시에도 예비선 대여</td></tr>
+<tr><td>추가 기항</td><td>1월 1일부터 인근 오천-선촌 공영 항로 여객선이 보령시 효자도에 추가 기항</td></tr>
+</tbody></table>
+<p>결항이나 운항 시간 변경 정보는 문자메시지와 공단 안내로 실시간 전달돼요. 아울러 국고 여객선과 예비선을 한곳에서 관리해서 고장이나 수리 때 더 빠르게 대체 선박을 투입할 수 있게 됐어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. 이용 방법과 섬 여행 팁</h2>
+<ol><li>한국해양교통안전공단 누리집과 각 터미널에서 항로별 운항 시간과 결항 여부를 확인해요.</li><li>승선할 때 신분증을 지참하고 수속 시간을 넉넉히 잡아요.</li><li>30kg 이하 수하물은 무료예요. 30kg을 넘는 수하물 요금은 선사와 터미널 안내를 확인해요.</li><li>섬 주민이라면 생필품 무료 배송 시범 항로(인천-풍도·육도, 대천-외연)를 확인해요.</li><li>겨울철에는 기상 악화로 결항이 잦을 수 있어요. 출발 전날과 당일 운항 정보를 다시 확인하고, 대체 일정을 잡아 둬요.</li><li>섬 여행이라면 방풍·우비, 상비약, 현금, 보조배터리 등을 챙기고 쓰레기는 되가져와요.</li></ol>
+<p>서해 섬들은 조수 간만의 차가 크고 바람이 자주 불어요. 여행을 계획할 때는 배 편을 기준으로 일정을 짜고, 돌아오는 배 시간을 꼭 확인해 두는 것이 안전해요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 주의사항</h2>
+<ul><li>이번 위탁 대상은 서해 권역 9개 항로이며 2028년 전체 28개 항로로 확대돼요.</li><li>생필품 무료 배송은 인천-풍도·육도, 대천-외연 두 항로에서 시범 운영돼요.</li><li>30kg 이하 수하물 무료는 공공기관 위탁 운영 항로 기준이에요. 민간 선사가 운영하는 일반 항로는 운임이 다를 수 있어요.</li><li>효자도 추가 기항은 오천-선촌 공영항로 여객선을 이용해요.</li><li>비수기와 기상 조건에 따라 운항 편수와 시간이 달라질 수 있어요.</li></ul>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">5. 자주 묻는 질문 (FAQ)</h2>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 언제부터 시행되나요?</p>
+<p style="margin:0 0 12px;">2027년 1월 1일부터 서해 권역 9개 공영항로와 국고 여객선 14척을 한국해양교통안전공단이 운영해요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 어떤 항로가 대상인가요?</p>
+<p style="margin:0 0 12px;">인천-풍·육도, 하리-서검, 대천-외연, 오천-선촌, 구도-고파, 안흥-가의, 군산-개야, 군산-어청, 군산-연도 9개 항로예요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 수하물은 정말 무료인가요?</p>
+<p style="margin:0 0 12px;">네. 30kg 이하 수하물은 운임이 무료로 통일돼요. 30kg을 넘는 수하물은 터미널 안내를 확인하세요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 2028년에는 어떻게 되나요?</p>
+<p style="margin:0 0 12px;">2028년에는 전체 28개 공영항로로 공공기관 위탁 운영이 확대돼요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 효자도는 어떻게 이용하나요?</p>
+<p style="margin:0 0 12px;">2027년 1월 1일부터 오천-선촌 공영항로 여객선이 보령시 효자도에 추가 기항해요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2026년 12월 29일 기준으로 해양수산부 보도자료(2026. 12. 29.) 「70년 만에 달라지는 공영 항로 운영 체계, 공공기관 위탁 운영 시행」과 위탁운영 계약 체결 보도자료(2026. 12. 11.), 해운법 개정(2026. 6.)을 확인해 정리해 봤어요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.mof.go.kr/" target="_blank" rel="noopener noreferrer">해양수산부</a> / <a href="https://www.komsa.or.kr/" target="_blank" rel="noopener noreferrer">한국해양교통안전공단</a> / <a href="https://www.mof.go.kr/" target="_blank" rel="noopener noreferrer">해양수산부 보도자료 검색</a></p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">🧳 함께 살펴볼 만한 섬 여행 정보</h2>
+<p>서해 섬 여행과 별개로, 제주 여행을 계획 중이라면 렌터카와 카시트·유모차 할인 정보도 참고해 볼 수 있어요(2027년 1월 31일까지 출발분 대상, 카시트·유모차 할인 50% 진행). <a href="https://poery.me/t8hh5vjod3" target="_blank" rel="sponsored noopener noreferrer">SK렌터카 제주 겨울 여행 정보 보기</a></p>
+<p style="font-size:13px;color:#64748b;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p>여행 준비물과 생활 계산기는 <a href="https://mbc652-crypto.github.io/" target="_blank" rel="noopener noreferrer">데일리픽 유틸리티 허브</a>에서 모아 볼 수 있어요.</p>
