@@ -4,6 +4,8 @@
 
 ## 페이지
 - `index.html` — 메인 허브 (도구 소개, 준비 중인 도구, 이용 안내)
+- `capital-gains-calc.html` — 부동산 양도소득세 계산기 (1세대 1주택 비과세 12억·고가주택 과세비율·장특공 표1/표2 최대 80%·다주택 중과 완화 2026~2029·기본공제 2,500만·지방소득세 10%·예정/확정신고 기한)
+- `vat-calc.html` — 부가가치세·간이과세자 세액 계산기 (일반 매출세액−매입세액·카드매출 공제 1.3%·전자세금계산서 200원·전자신고 5,000원·예정고지 50%·간이 부가가치율 15~40%·4,800만원 납부면제·12개월 환산·1억 400만원 전환)
 - `national-pension-calc.html` — 국민연금 예상 수령액·조기·연기 손익분기 계산기 (2026 A값 3,193,511원·기본연금액 1.29×(A+B)·조기 −30%·연기 +36%·부분연기·손익분기 76세 8개월/83세 11개월·부양가족연금)
 - `isa-calc.html` — ISA 절세·만기 연금전환 계산기 (비과세 200/400만·9.9% 분리과세·일반계좌 15.4%·연금전환 10% 최대 300만·납입한도 2,000만 이월·2027 생산적금융 ISA)
 - `overseas-stock-tax-calc.html` — 해외주식 양도소득세 계산기 (연 250만원 공제·손익통산·22%·외국납부세액공제·신고기한 5월 31일·분납·연말 절세)
@@ -24,6 +26,8 @@
 
 ## 주소
 - https://mbc652-crypto.github.io/
+- https://mbc652-crypto.github.io/capital-gains-calc.html
+- https://mbc652-crypto.github.io/vat-calc.html
 - https://mbc652-crypto.github.io/national-pension-calc.html
 - https://mbc652-crypto.github.io/isa-calc.html
 - https://mbc652-crypto.github.io/overseas-stock-tax-calc.html
