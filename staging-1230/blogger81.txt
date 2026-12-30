@@ -1,0 +1,72 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 1월 1일부터 치아가 하나도 없는 65세 이상 어르신도 건강보험 임플란트를 평생 2개 지원받습니다. 매년 약 7만 명이 1인당 약 230만 원의 건강보험 혜택을 받고, 광중합형 복합레진의 건강보험 적용 연령도 5~13세로 확대됩니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027년 치과 건강보험 확대</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>시행</strong>: 2027년 1월 1일</li>
+<li><strong>완전 무치악 임플란트</strong>: 65세 이상, 평생 2개, 연 7만 명·1인당 약 230만 원</li>
+<li><strong>본인부담</strong>: 급여 비용의 일반적인 30%, 비급여 항목 별도</li>
+<li><strong>복합레진</strong>: 5~13세 확대, 13세 약 14만 명·연 22만 원</li>
+<li><strong>주의</strong>: 완전틀니 수급자는 7년 후부터, 오버덴처는 비급여</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b81-1">완전 무치악 임플란트</a></li>
+<li><a href="#b81-2">본인부담과 확인 사항</a></li>
+<li><a href="#b81-3">광중합형 복합레진 13세</a></li>
+<li><a href="#b81-4">이용 절차</a></li>
+<li><a href="#b81-5">주의사항과 FAQ</a></li>
+</ul>
+<h2 id="b81-1" style="text-align:left;margin-top:28px;">① 완전 무치악 임플란트 — 이전과 비교</h2>
+<p style="text-align:left;">기존에는 윗턱과 아래턱 중 치아가 하나라도 있어야 건강보험 임플란트와 부분틀니 지원이 가능했습니다. 치아가 하나도 없는 완전 무치악은 완전틀니만 건강보험 지원을 받을 수 있었습니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>변경 전</th><th>변경 후(2027.1.1)</th></tr>
+</thead>
+<tbody>
+<tr><td>대상</td><td>치아가 하나라도 있는 65세 이상</td><td>치아가 하나도 없는 65세 이상도 포함</td></tr>
+<tr><td>지원</td><td>임플란트 평생 2개 + 부분틀니</td><td>임플란트 평생 2개 + 부분틀니</td></tr>
+<tr><td>완전 무치악</td><td>완전틀니만 가능</td><td>임플란트 2개 + 부분틀니 가능</td></tr>
+<tr><td>기존 완전틀니 수급자</td><td>—</td><td>완전틀니 후 원칙적으로 7년 경과 후 가능</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">이번 조치는 2026년 9월 8일 제15차 건강보험정책심의위원회에서 의결한 「건강보험 보장 1단계 혁신방안」의 후속 조치입니다. 복지부는 매년 치아가 없는 어르신 7만 명에게 1인당 약 230만 원의 건강보험 혜택이 돌아갈 것으로 예상했습니다.</p>
+<h2 id="b81-2" style="text-align:left;margin-top:28px;">② 본인부담과 진료 전 확인 사항</h2>
+<p style="text-align:left;">건강보험 임플란트의 일반적인 본인부담률은 급여 비용의 30%입니다. 뼈이식이나 임플란트 주변 추가 치료는 비급여일 수 있어 진료 전에 급여·비급여 항목을 나눠 확인해야 합니다.</p>
+<ul style="text-align:left;">
+<li>남은 치아 상태와 임플란트 급여 대상 여부를 치과에서 확인합니다.</li>
+<li>평생 2개 지원 이력이 있는지 확인합니다.</li>
+<li>기존 완전틀니를 받았다면 7년이 지났는지 확인합니다.</li>
+<li>오버덴처(피개의치)는 비급여이므로 일반 임플란트 후 부분틀니와 구분합니다.</li>
+</ul>
+<h2 id="b81-3" style="text-align:left;margin-top:28px;">③ 광중합형 복합레진 — 5~13세로 확대</h2>
+<p style="text-align:left;">광중합형 복합레진은 자연치아와 비슷한 색의 복합레진을 가시광선으로 굳혀 즉시 충치 부위를 메우는 재료입니다. 건강보험 적용 연령이 기존 5세 이상 12세 이하에서 2027년 1월 1일부터 5세 이상 13세 이하로 확대됩니다.</p>
+<p style="text-align:left;">일반적으로 영구치열이 완성되는 13세까지 지원을 넓힌 것으로, 13세 아동 약 14만 명에게 연간 22만 원의 의료비를 지원하게 됩니다. 다만 유치 충치나 치아 파절 치료는 이번 확대 대상이 아닙니다.</p>
+<h2 id="b81-4" style="text-align:left;margin-top:28px;">④ 이용 절차</h2>
+<ol style="text-align:left;">
+<li>치과에 방문해 치아 상태와 건강보험 적용 여부를 확인합니다.</li>
+<li>평생 임플란트 지원 이력과 완전틀니 수급 이력을 확인합니다.</li>
+<li>급여·비급여 항목과 오버덴처 해당 여부를 상담합니다.</li>
+<li>치료 후 진료비 영수증과 진료내역서로 급여·비급여 내역을 확인합니다.</li>
+</ol>
+<h2 id="b81-5" style="text-align:left;margin-top:28px;">⑤ 주의사항과 FAQ</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 치아가 하나도 없어도 임플란트가 되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 2027년 1월 1일부터 65세 이상 완전 무치악 어르신도 건강보험 임플란트 평생 2개 지원을 받을 수 있습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 완전틀니를 이미 받았으면 언제 가능한가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 원칙적으로 건강보험 완전틀니 지원 후 7년이 지나야 임플란트 지원이 가능합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 본인부담은 얼마인가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 급여 비용의 일반적인 본인부담률은 30%이며, 뼈이식 등 비급여는 별도입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 복합레진은 몇 살까지인가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2027년 1월 1일부터 5세 이상 13세 이하까지 건강보험 적용이 확대됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 오버덴처는 건강보험이 되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 오버덴처는 임플란트·틀니 모두 비급여입니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 30일 기준, 보건복지부 보도자료(2026. 12. 30.)와 제15차 건강보험정책심의위원회 의결(2026. 9. 8.)을 확인해 정리했습니다. 본인부담과 급여 여부는 치과·건강보험공단(1577-1000)에서 확인하세요.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.mohw.go.kr/" rel="noopener noreferrer" target="_blank">보건복지부</a> / <a href="https://www.nhis.or.kr/" rel="noopener noreferrer" target="_blank">국민건강보험공단</a></p>
+<p style="text-align:left;">2027년 건강보험 피부양자 기준은 <a href="https://mbc652-crypto.github.io/health-dependent-calc.html" target="_blank" rel="noopener noreferrer">건강보험 피부양자·임의계속가입 계산기</a>에서 확인해 보세요.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<h2 style="text-align:left;margin-top:28px;">🦷 함께 보면 좋은 서비스</h2>
+<p style="text-align:left;">수도권 만 50세 이상 부모님 임플란트를 알아보고 있다면 참고할 수 있는 <strong>국산 정품 임플란트 25만 원</strong> 상담 이벤트입니다. 국산 정품 임플란트와 맞춤형 지대주, 지르코니아를 포함해 개당 25만 원으로 상담하며, 상담 신청 시 무료 견적 상담과 무통마취를 제공합니다. 이벤트 기간·조건은 상담 시 확인하세요. <a href="https://poery.me/t8hick4qiu" rel="sponsored noopener noreferrer" target="_blank">국산 정품 임플란트 25만 원 상담 신청하기</a></p>
+<p style="text-align:left;font-size:13px;color:#475569;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+</div>

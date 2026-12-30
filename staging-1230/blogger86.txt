@@ -1,0 +1,69 @@
+<div style="text-align:left;">
+<p style="text-align:left;">기상청 「기후변화감시 종합분석 보고서 2021~2025」에 따르면 1973~2025년 우리나라 연평균기온은 10년당 0.30℃ 올랐습니다. 전 지구 평균(0.22℃)의 약 1.4배이며, 최근 10년 폭염일수는 18.3일로 과거 10년(8.3일)의 두 배를 넘었습니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 기후변화감시 종합분석 2021~2025</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>발간</strong>: 기상청, 2026년 12월 30일</li>
+<li><strong>기온</strong>: 10년당 +0.30℃(전 지구 0.22℃의 약 1.4배)</li>
+<li><strong>폭염·한파</strong>: 폭염 18.3일(과거 8.3일), 한파 5.6일(과거 9.5일)</li>
+<li><strong>최근 5년</strong>: 연평균 13.6℃, 2023~2025년 역대 1~3위</li>
+<li><strong>강수</strong>: 호우일수·1시간 50mm 이상 일수 증가</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b86-1">기온 변화</a></li>
+<li><a href="#b86-2">폭염·열대야·한파</a></li>
+<li><a href="#b86-3">강수와 집중호우</a></li>
+<li><a href="#b86-4">온실가스와 원인</a></li>
+<li><a href="#b86-5">FAQ</a></li>
+</ul>
+<h2 id="b86-1" style="text-align:left;margin-top:28px;">① 기온 — 최근 5년이 가장 빨랐다</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>연평균기온</th><th>비교</th></tr>
+</thead>
+<tbody>
+<tr><td>과거 10년(1973~1982)</td><td>12.0℃</td><td>—</td></tr>
+<tr><td>최근 10년(2016~2025)</td><td>13.3℃</td><td>1.3℃ 높음</td></tr>
+<tr><td>최근 5년(2021~2025)</td><td>13.6℃</td><td>최근 10년보다 0.3℃ 높음</td></tr>
+<tr><td>2024년</td><td>14.5℃</td><td>역대 1위</td></tr>
+<tr><td>2023년·2025년</td><td>13.7℃</td><td>역대 2~3위</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">최근 5년에는 평균·최저·최고기온 모두 가을철(특히 9월) 상승폭이 가장 컸습니다. 2024년과 2025년 가을 평균기온은 각각 역대 1, 2위를 기록했습니다. 장기적으로는 3월 기온이 10년당 0.52℃로 가장 가파르게 올랐습니다.</p>
+<p style="text-align:left;">지역별로는 수도권과 중부내륙의 평균기온·최저기온 상승 추세가 컸습니다. 전 지구 최근 5년 연평균기온은 14.9℃였고, 2023~2025년은 관측 이래 가장 더운 세 해였습니다.</p>
+<h2 id="b86-2" style="text-align:left;margin-top:28px;">② 폭염·열대야는 늘고 한파는 줄었다</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>지표</th><th>과거 10년</th><th>최근 10년</th><th>최근 5년</th></tr>
+</thead>
+<tbody>
+<tr><td>폭염일수(33℃ 이상)</td><td>8.3일</td><td>18.3일</td><td>19.3일</td></tr>
+<tr><td>열대야일수</td><td>4.1일</td><td>12.2일</td><td>—</td></tr>
+<tr><td>한파일수(최저 −12℃ 이하)</td><td>9.5일</td><td>5.6일</td><td>—</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">2024년과 2025년 폭염일수는 30.1일, 29.7일로 2018년 다음으로 많았습니다. 올해 여름 평균기온은 25.4℃로 역대 3위, 폭염일수는 21.5일이었습니다. 2024년 열대야는 9월까지 이어지며 연간 열대야일수가 1973년 이후 가장 많았습니다.</p>
+<h2 id="b86-3" style="text-align:left;margin-top:28px;">③ 강수 — 짧고 강한 비가 늘었다</h2>
+<p style="text-align:left;">최근 10년 연강수량 평균은 1,338.8mm로 과거 10년보다 127.3mm 많았습니다. 연강수량의 통계적 추세는 뚜렷하지 않지만 호우일수(80mm 이상)와 1시간 최다강수량 50mm 이상 일수는 모두 늘었습니다.</p>
+<p style="text-align:left;">최근 5년 중에는 2023년(1,746.0mm)이 가장 많았고, 2025년 가을철 강수일수는 34.3일로 평년보다 11.7일 많아 1985년 이후 40년 만에 가장 많았습니다. 여름철 강수량 증가는 서쪽 지역의 강수량 증가에서 원인을 찾았습니다.</p>
+<h2 id="b86-4" style="text-align:left;margin-top:28px;">④ 온실가스 농도와 이상기후 원인</h2>
+<p style="text-align:left;">안면도·제주고산·울릉도 감시소의 이산화탄소·메탄·아산화질소 배경농도는 전 지구보다 높았고, 메탄 증가 속도는 2023년부터 둔화됐습니다. 반면 육불화황과 냉매용 수소불화탄소(HFCs) 농도는 계속 올랐습니다.</p>
+<p style="text-align:left;">2023년 3월 고온은 고기압성 순환에 3월 기온 상승 추세와 유라시아 눈덮임 감소가 겹쳐 나타났고, 2024년 9월 고온과 열대야는 티베트고기압·북태평양고기압에 주변 해역 해수면온도의 장기 상승이 더해진 결과로 분석됐습니다.</p>
+<h2 id="b86-5" style="text-align:left;margin-top:28px;">⑤ FAQ</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 기온 상승 속도는?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 1973~2025년 연평균기온이 10년당 0.30℃ 올라 전 지구(0.22℃)의 약 1.4배입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 폭염일수는 얼마나 늘었나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 최근 10년 평균 18.3일로 과거 10년 8.3일의 두 배를 넘고, 최근 5년은 19.3일입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 가장 더웠던 해는?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2024년 14.5℃로 역대 1위, 2023년·2025년이 13.7℃로 2~3위입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 한파는 줄었나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 한파일수는 9.5일에서 5.6일로 3.9일 줄었습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 호우는 늘었나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 호우일수와 1시간 50mm 이상 강수 일수가 늘었고, 서쪽 지역 중심으로 증가했습니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 30일 기준, 기상청 「기후변화감시 종합분석 보고서 2021~2025」와 언론 보도를 확인해 정리했습니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.kma.go.kr/" rel="noopener noreferrer" target="_blank">기상청</a> / <a href="https://www.kma.go.kr/kma/news/press.jsp?bid=press" rel="noopener noreferrer" target="_blank">기상청 보도자료</a></p>
+<p style="text-align:left;">다른 생활 계산기는 <a href="https://mbc652-crypto.github.io/" target="_blank" rel="noopener noreferrer">데일리픽 유틸리티 허브</a>에서 확인하세요.</p>
+</div>

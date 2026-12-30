@@ -1,0 +1,43 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>판매수수료 분급제</strong>: 2027년 1월 1일부터 보험설계사 수수료를 계약 유지 기간에 나눠 지급해요.</div><div>• <strong>실손24</strong>: 2027년 1분기부터 최근 3년간 청구하지 않은 것으로 추정되는 진료 내역을 확인하고 간편하게 청구할 수 있어요.</div><div>• <strong>의무보험 확대</strong>: 키즈카페·키즈풀 등 어린이 놀이시설, 보건의료기관 개설자의 의료사고 책임보험, 문신업자 책임보험이 새로 의무 가입 대상이 돼요.</div><div>• <strong>보험사 건전성</strong>: 요구자본의 50% 이상을 기본자본으로 갖춰야 하는 기본자본비율 규제가 도입돼요.</div></blockquote>
+<p>2026년 12월 30일 생명보험협회·손해보험협회가 ‘2027년 달라지는 보험 제도’를 발표했어요. 수수료 지급 방식부터 실손보험금 청구, 어린이 놀이시설 배상책임보험까지 소비자와 가입자에게 직접 닿는 변화가 많아서 차분히 정리해 드릴게요.</p>
+<p>특히 2027년 1분기에는 실손24 앱에서 내가 청구하지 못한 실손보험금이 있는지 확인할 수 있게 돼요. 부모님 실손보험을 대신 챙기고 있다면 꼭 확인해 보시길 권해요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 판매수수료 분급제 — 1월 1일부터 달라지는 점</h2>
+<p>그동안 보험계약을 맺으면 설계사에게 수수료가 계약 초기에 몰려 지급됐어요. 앞으로는 이 수수료의 일부를 계약이 유지되는 동안 나눠서 지급하는 <strong>판매수수료 분급제</strong>가 2027년 1월 1일부터 시행돼요.</p>
+<p>이 제도는 설계사가 가입 이후에도 계약을 꾸준히 관리하도록 돕고, 불필요한 보험 갈아타기로 생기는 소비자 피해를 줄이려는 목적이 있어요. 가입할 때 “나중에 설계사가 관리를 안 해주는 건 아닐까” 걱정했던 분이라면 반가운 변화예요.</p>
+<p>아울러 보험사기 전력자의 보험설계사 등록을 막는 제재도 강화돼요. 설계사를 고를 때 등록 상태와 소속을 확인해 두는 것이 좋겠어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 실손24 미청구 보험금 확인 — 2027년 1분기</h2>
+<p>2027년 1분기부터 실손보험 가입자는 <strong>실손24 앱</strong>에서 최근 3년간 보험금을 청구하지 않은 것으로 추정되는 진료 내역을 한눈에 확인할 수 있어요. 병의원이 실손24에 연계돼 있다면 앱에서 바로 간편하게 보험금을 청구할 수 있어요.</p>
+<p>그동안은 병원에 다녀오고도 영수증을 챙기지 못했거나 청구 절차가 복잡해서 보험금을 포기하는 경우가 많았어요. 3년 치 진료 내역을 확인할 수 있으니, 가족의 실손보험까지 한 번씩 점검해 보세요.</p>
+<p>보험사 약관과 상품설명서도 개정돼 보장 내용과 보험금 지급 기준을 더 쉽게 확인할 수 있게 돼요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. 의무보험 확대 — 키즈카페·의료사고·문신업</h2>
+<p>어린이 놀이시설과 의료사고, 문신 시술 분야에도 의무보험이 넓어져요. 사업자라면 해당 여부를 미리 확인해 두는 게 안전해요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>분야</th><th>달라지는 내용</th><th>대상</th></tr></thead><tbody><tr><td>어린이 놀이시설</td><td>배상책임보험 의무 가입 확대</td><td>키즈카페·키즈풀 등 대통령령으로 정하는 시설</td></tr>
+<tr><td>의료사고</td><td>의료사고 책임보험 의무 가입</td><td>보건의료기관 개설자</td></tr>
+<tr><td>문신업</td><td>문신 행위 손해 배상 책임보험 의무 가입</td><td>문신업자</td></tr>
+<tr><td>공장화재보험</td><td>소화설비를 설치하면 보험료 할인</td><td>공장화재보험 가입 사업장</td></tr>
+</tbody></table>
+<p>기존에는 어린이 놀이시설 가운데 일부만 배상책임보험 의무 대상이었는데, 키즈카페나 키즈풀처럼 아이들이 많이 찾는 시설까지 넓어지는 거예요. 시설을 운영한다면 가입 시점과 보장 한도를 미리 살펴보세요.</p>
+<p>공장화재보험은 소화설비를 설치하면 보험료 할인을 받을 수 있게 돼요. 화재 예방 설비를 갖추고 있다면 보험사에 할인 적용 여부를 문의해 보세요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 보험사 건전성·공시 강화</h2>
+<p>보험사가 예상치 못한 손실에도 보험금을 안정적으로 지급할 수 있도록 <strong>기본자본비율</strong> 규제가 도입돼요. 기존에는 전체 가용자본으로 지급여력을 관리했는데, 앞으로는 요구자본의 50% 이상을 기본자본(자본금·이익잉여금 등 손실을 충당할 수 있는 자본)으로 갖춰야 해요.</p>
+<p>보험사의 기본자본비율, 금리 변동에 따른 자산·부채 가치 변동 차이, 예실차비율 등 경영 공시 항목도 늘어나요. 보험사 재무 상태를 따져볼 때 참고할 정보가 많아지는 셈이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">5. 소비자가 챙길 점과 자주 묻는 질문</h2>
+<ul><li><strong>숨은 실손보험금 확인</strong>: 2027년 1분기 실손24 앱에서 최근 3년 진료 내역을 조회해 보세요.</li><li><strong>보험 갈아타기 신중하게</strong>: 판매수수료 분급제로 설계사의 사후 관리가 기대되지만, 해지·재가입 시 보장과 면책 기간을 반드시 확인해요.</li><li><strong>시설 운영자</strong>: 키즈카페·문신업·의료기관은 의무보험 가입 대상 여부를 미리 확인해요.</li><li><strong>약관·상품설명서 개정</strong>: 보장 내용과 지급 기준이 바뀌므로 가입 전 꼼꼼히 읽어 보세요.</li></ul>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 실손24 미청구 보험금은 언제부터 확인하나요?</p>
+<p style="margin:0 0 12px;">2027년 1분기부터 실손24 앱에서 최근 3년간 보험금을 청구하지 않은 것으로 추정되는 진료 내역을 확인할 수 있어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 판매수수료 분급제는 가입자에게 어떤 영향이 있나요?</p>
+<p style="margin:0 0 12px;">수수료가 계약 기간에 나눠 지급돼 설계사가 가입 후에도 계약을 관리하도록 유도해요. 불필요한 갈아타기로 인한 소비자 피해를 줄이는 것이 목적이에요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 키즈카페는 의무보험에 꼭 들어야 하나요?</p>
+<p style="margin:0 0 12px;">네. 키즈카페·키즈풀 등 대통령령으로 정하는 어린이 놀이시설은 배상책임보험 의무 가입 대상으로 확대돼요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 기본자본비율은 무엇인가요?</p>
+<p style="margin:0 0 12px;">보험사가 요구자본의 50% 이상을 기본자본으로 갖춰야 하는 새 규제예요. 손실을 충당할 수 있는 자본을 더 두껍게 쌓도록 하는 제도예요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 공장화재보험 할인은 어떻게 받나요?</p>
+<p style="margin:0 0 12px;">소화설비를 설치한 경우 보험료 할인을 받을 수 있으니 가입·갱신 시 보험사에 확인하세요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2026년 12월 30일 기준, 생명보험협회·손해보험협회의 ‘2027년 달라지는 보험 제도’ 발표와 연합뉴스 보도를 확인해 정리해 봤어요. 세부 시행일과 보장 내용은 각 보험사 약관과 협회 안내를 확인해 주세요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.klia.or.kr/" target="_blank" rel="noopener noreferrer">생명보험협회</a> / <a href="https://www.knia.or.kr/" target="_blank" rel="noopener noreferrer">손해보험협회</a> / <a href="https://www.fsc.go.kr/" target="_blank" rel="noopener noreferrer">금융위원회</a></p>
+<p>실손보험금을 챙겨 청구하고 보험 계약을 정리할 때 참고할 다른 생활 계산기는 <a href="https://mbc652-crypto.github.io/" target="_blank" rel="noopener noreferrer">데일리픽 유틸리티 허브</a>에서 볼 수 있어요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">💙 함께 보면 좋은 서비스</h2>
+<p>부모님 안부전화와 건강 관리가 걱정될 때 챙겨볼 수 있는 <strong>메디케어</strong> 서비스예요. 부모님께 안부 전화는 드렸는지, 건강은 잘 챙겨드리고 있는지 돌아보게 하는 서비스로, 자세한 내용은 아래에서 확인할 수 있어요. <a href="https://poery.me/t8hh4beab1" target="_blank" rel="sponsored noopener noreferrer">메디케어 서비스 살펴보기</a></p>
+<p style="font-size:13px;color:#64748b;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>

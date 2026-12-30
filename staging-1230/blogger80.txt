@@ -1,0 +1,83 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 1월 1일부터 공공공사에만 적용하던 임금구분지급제가 민간 건설공사와 조선업 도급으로 확대됩니다. 2027년 1월 8일에는 건설근로자 전자카드와 외국인·사무직 안전보건교육 의무가 강화되고, 7월 1일부터는 특수형태근로종사자 4개 직종이 추가됩니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027 건설·조선 현장 달라지는 제도</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>임금구분지급제</strong>: 2027년 1월 1일 시행, 민간 건설공사·조선업 도급 확대</li>
+<li><strong>건설근로자 전자카드</strong>: 2027년 1월 8일, 소규모 현장 앱 대체, 과태료 100만~300만 원</li>
+<li><strong>안전보건교육</strong>: 2027년 1월 8일 외국인 8개 체류자격 추가·사무직 10개 업종 50인 이상</li>
+<li><strong>특수형태근로종사자</strong>: 2027년 7월 1일 4개 직종 추가</li>
+<li><strong>산재보험</strong>: 2027년 1월 1일 교통사고조사원 추가(20개 직종)</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b80-1">임금구분지급제 확대</a></li>
+<li><a href="#b80-2">건설근로자 전자카드</a></li>
+<li><a href="#b80-3">안전보건교육 확대</a></li>
+<li><a href="#b80-4">산재보험·공표 기준</a></li>
+<li><a href="#b80-5">현장 체크포인트와 FAQ</a></li>
+</ul>
+<h2 id="b80-1" style="text-align:left;margin-top:28px;">① 임금구분지급제 — 민간 건설·조선으로 넓어진다</h2>
+<p style="text-align:left;">임금구분지급제는 도급인이 수급인에게 도급 대금을 줄 때 노동자 임금에 해당하는 비용을 구분해 매월 지급하고, 수급인의 임금 지급 여부를 확인하는 제도입니다. 기존에는 공공 건설공사에만 적용됐습니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>2027년 대상</th><th>비고</th></tr>
+</thead>
+<tbody>
+<tr><td>건설업</td><td>도급금액 3,000만 원 이상·공사기간 30일 이상 공공공사, 50억 원 이상 민간공사</td><td>민간은 종합 200위·전문 100위 이내부터 우선 적용, 그 외 2028.1.1부터</td></tr>
+<tr><td>조선업</td><td>선박 1척당 도급금액 500억 원 이상(2027년)</td><td>2029년까지 120억 원 이상으로 단계 확대</td></tr>
+<tr><td>시행</td><td>근로기준법 시행령 개정</td><td>2027년 1월 1일</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">수급인은 지급받은 임금비용을 임금 지급 외의 용도로 쓸 수 없고, 의무를 위반하면 과태료가 부과됩니다. 건설업은 전자대금지급시스템을 의무적으로 쓰는 공사가 대상이며, 다단계 도급 과정에서 임금비용이 다른 용도로 쓰이는 것을 막아 하청 노동자의 임금체불을 예방합니다.</p>
+<h2 id="b80-2" style="text-align:left;margin-top:28px;">② 건설근로자 전자카드 — 착공 전일까지 설치</h2>
+<p style="text-align:left;">퇴직공제 가입 사업주(다단계 도급은 원수급인)는 착공일 전일까지 전자카드 단말기를 설치하고 준공일까지 운영해야 합니다. 시행일은 2027년 1월 8일입니다.</p>
+<ol style="text-align:left;">
+<li>공사예정금액 3억 원 미만이거나 공사기간 60일 이내인 소규모 현장은 공제회 앱으로 대체할 수 있습니다.</li>
+<li>단말기 설치가 곤란한 현장도 애플리케이션을 활용할 수 있습니다.</li>
+<li>의무 위반 횟수에 따라 100만 원 이상 300만 원 이하의 과태료가 부과됩니다.</li>
+<li>단말기 지정기준 등 세부 사항은 고시로 정해집니다.</li>
+</ol>
+<h2 id="b80-3" style="text-align:left;margin-top:28px;">③ 안전보건교육 확대 — 외국인·사무직·특수형태</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>대상</th><th>내용</th><th>시행</th></tr>
+</thead>
+<tbody>
+<tr><td>외국인노동자</td><td>E-9·H-2·E-10 외 단기취업(C-4), 특정활동(E-7), 계절근로(E-8), 거주(F-2), 재외동포(F-4), 영주(F-5), 결혼이민(F-6), 관광취업(H-1) 8개 체류자격 추가</td><td>2027년 1월 8일</td></tr>
+<tr><td>사무직</td><td>상시 50명 이상 10개 업종과 사무직만 쓰는 사업장도 채용 시 안전보건교육</td><td>2027년 1월 8일</td></tr>
+<tr><td>특수형태근로종사자</td><td>건설현장 화물차주, 방과후강사, 관광통역안내사, 어린이통학버스기사 등 4개 직종 추가·기존 직종 범위 확대</td><td>2027년 7월 1일</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">사무직 대상 10개 업종은 소프트웨어 개발·공급업, 컴퓨터 프로그래밍·시스템 통합 및 관리업, 영상·오디오물 제공 서비스업, 정보서비스업, 금융 및 보험업, 전문서비스업, 건축기술·엔지니어링 및 기타 과학기술 서비스업, 기타 전문·과학 및 기술 서비스업, 사업지원 서비스업, 사회복지 서비스업입니다.</p>
+<p style="text-align:left;">특수형태근로종사자 가운데 3개 직종에는 사업주의 안전보건교육 실시 의무도 적용됩니다. 기존에 적용되던 화물차주도 자동차·곡물·사료 운송기사, 택배기사, 유통배송기사까지 범위가 넓어집니다.</p>
+<h2 id="b80-4" style="text-align:left;margin-top:28px;">④ 산재보험·공표 기준 — 교통사고조사원 추가</h2>
+<p style="text-align:left;">자동차사고 현장에 출동해 현장조사를 하는 교통사고조사원이 2027년 1월 1일부터 산재보험 노무제공자 당연 적용 대상에 포함됩니다. 보험설계사·퀵서비스기사·택배기사 등 19개 직종에 이어 20개 직종(약 154만 명 이상)으로 늘어납니다.</p>
+<p style="text-align:left;">등록하지 않은 자가 등록 안전보건교육기관을 사칭하면 500만 원의 과태료가 부과되고, 산업재해 공표 대상 사업장 기준은 연간 산재사망 2명 이상에서 1명 이상으로 강화됩니다.</p>
+<h2 id="b80-5" style="text-align:left;margin-top:28px;">⑤ 현장 체크포인트와 FAQ</h2>
+<ul style="text-align:left;">
+<li>도급 계약 규모와 공사 기간을 확인해 임금구분지급제·전자카드 적용 대상인지 점검합니다.</li>
+<li>착공 전 전자카드 단말기 설치와 전자대금지급시스템 사용 여부를 확인합니다.</li>
+<li>외국인·사무직 신규 채용 시 안전보건교육 일정을 미리 잡습니다.</li>
+<li>2027년에는 고용보험료율이 2.0%로 오르고 구직급여 상한액이 하한액의 103%로 연동됩니다.</li>
+</ul>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 임금구분지급제 대상 공사는?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2027년부터 도급금액 3,000만 원 이상·공사기간 30일 이상 공공공사, 50억 원 이상 민간공사, 조선업 선박 1척당 500억 원 이상입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 전자카드 앱 대체가 가능한가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 공사예정금액 3억 원 미만·공사기간 60일 이내 등 소규모 현장은 공제회 앱을 활용할 수 있습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 사무직은 어느 업종이 대상인가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 소프트웨어 개발·공급업, 정보서비스업, 금융·보험업, 전문서비스업 등 10개 업종에서 상시 50명 이상이면 채용 시 안전보건교육 의무가 있습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 특수형태근로종사자 추가 직종은?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 건설현장 화물차주, 방과후강사, 관광통역안내사, 어린이통학버스기사 등 4개 직종이 2027년 7월 1일부터 추가됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 교통사고조사원 산재보험은 언제부터인가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2027년 1월 1일부터입니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 30일 기준, 고용노동부 보도자료(2026. 12. 29.)와 근로기준법·건설근로자법·산업안전보건법 시행령을 확인해 정리했습니다. 세부 기준은 공포된 시행령을 확인하세요.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20490" rel="noopener noreferrer" target="_blank">고용노동부 보도자료</a> / <a href="https://www.moel.go.kr/" rel="noopener noreferrer" target="_blank">고용노동부</a></p>
+<p style="text-align:left;">2027년 최저임금 기준 퇴직금·실업급여·연차수당은 <a href="https://mbc652-crypto.github.io/labor-calc.html" target="_blank" rel="noopener noreferrer">퇴직금·실업급여·연차수당 계산기</a>에서 확인해 보세요.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<h2 style="text-align:left;margin-top:28px;">🏗️ 함께 보면 좋은 서비스</h2>
+<p style="text-align:left;"><strong>2027 코리아빌드위크</strong>가 2027년 2월 17일~20일 일산 킨텍스 제1전시장 전관에서 열립니다. 사전등록 시 입장료 20,000원이 무료이고, 건축주 설계·시공 상담관과 1:1 건축사 상담회, 컨퍼런스에 참여할 수 있습니다. <a href="https://poery.me/t8hick4qiv" rel="sponsored noopener noreferrer" target="_blank">2027 코리아빌드위크 무료관람 사전등록하기</a></p>
+<p style="text-align:left;font-size:13px;color:#475569;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+</div>

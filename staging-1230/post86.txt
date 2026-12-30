@@ -1,0 +1,40 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>배경</strong>: 주요 개인 AI 에이전트 서비스의 주간 이용자 수가 2026년 12월 약 <strong>117만 명</strong>으로, 10월(약 2.3만 명) 대비 약 50배 늘었어요.</div><div>• <strong>핵심 원칙</strong>: 본인확인이 필요한 사항은 답변하지 않고 본인이 직접 문의하거나 다른 조회 방법을 안내해요.</div><div>• <strong>긴급 신고 예외</strong>: 재난·안전사고·감염병 등 생명·신체에 위험이 있는 긴급 신고는 우선 접수해 관계 기관에 즉시 전달해요.</div><div>• <strong>상담사 보호</strong>: AI가 AI임을 밝히지 않거나 반복·장시간 전화, 욕설·폭언이 이어지면 상담사가 상담을 종료할 수 있어요.</div></blockquote>
+<p>이용자를 대신해 전화를 걸어 문의·예약을 처리하는 AI 에이전트가 빠르게 퍼지면서, 공공기관 상담 현장의 혼선과 상담 노동자의 부담이 커지고 있어요. 정부는 2026년 12월 30일 관계부처 합동으로 「공공분야 AI 에이전트 전화상담 긴급 가이드라인」을 마련했어요.</p>
+<p>AI 이용자의 편익을 막지 않으면서도 개인정보 유출과 상담 업무 부담을 줄이기 위한 기준이에요. 어떤 내용이 담겼는지 정리해 드릴게요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 왜 긴급 가이드라인이 나왔나</h2>
+<p>주요 개인 AI 에이전트 서비스의 주간 이용자 수는 2026년 12월 약 117만 명으로, 10월의 약 2.3만 명에서 두 달 만에 약 50배 늘었어요. 그만큼 공공기관에 AI가 건 전화 상담도 빠르게 늘고 있어요.</p>
+<p>그동안 현장에서는 이용자의 신청 여부를 확인할 수 없는 상태에서 AI가 개인정보가 포함된 상담을 요청하거나, 반복·장시간 전화가 이어지는 사례가 생겼어요. 기관마다 응대 방식도 달라 공통 기준이 필요하다는 요구가 나왔어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 상담사 응대 원칙 — 본인확인 필요 vs 단순 질의</h2>
+<p>가이드라인은 상담 노동자의 자율적 판단을 존중해, 상담 상황과 유형에 따라 상담을 제한하거나 종료할 수 있도록 자율성을 줬어요. 기관은 가이드라인을 참고해 기관별 특성에 맞는 별도 요령을 마련해야 해요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>대상 질의</th><th>응대 방식</th></tr></thead><tbody><tr><td>본인확인이 필요한 사항</td><td>신청·지급 여부 조회 등 개인정보가 필요한 문의</td><td>답변하지 않고 본인이 직접 문의하거나 다른 조회 방법을 안내</td></tr>
+<tr><td>단순 질의</td><td>법령·처리절차 질의, 소관 문의, 생활불편 신고, 단순 불편사항 제기</td><td>가이드라인의 유형별 응대 요령을 참고해 안내</td></tr>
+<tr><td>긴급 신고</td><td>재난·안전사고·감염병 등 생명·신체에 위험이 있는 신고</td><td>본인확인 필요 여부와 관계없이 우선 접수해 관계 기관에 즉시 전달</td></tr>
+</tbody></table>
+<p>핵심은 “AI가 대신 본인 확인을 거쳐 개인정보를 캐내는 것”을 막는 거예요. AI가 아무리 그럴듯하게 말해도 본인 확인이 필요한 민원은 사람이 직접 확인하는 절차를 거치도록 한 거예요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. 상황별 상담 종료 기준</h2>
+<p>상황별로는 AI 에이전트가 AI임을 밝히지 않는 경우, 반복·장시간 전화가 이어지는 경우, 욕설·폭언 등 언어폭력이 발생하는 경우 상담사가 상담을 종료할 수 있도록 기준이 제시됐어요.</p>
+<ul><li><strong>AI임 미표명</strong>: AI 에이전트가 스스로 AI임을 밝히지 않으면 상담을 제한·종료할 수 있어요.</li><li><strong>반복·장시간 전화</strong>: 같은 문의를 반복하거나 장시간 통화가 이어지면 종료할 수 있어요.</li><li><strong>언어폭력</strong>: 욕설·폭언이 있으면 상담을 종료할 수 있어요.</li><li><strong>긴급 신고는 예외</strong>: 생명·신체 위험이 있는 긴급 신고는 우선 접수해 관계 기관에 전달해요.</li></ul>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 기관별 상담 노동자 보호조치</h2>
+<p>기관은 AI 에이전트 상담 업무처리 기준을 상담 노동자의 참여 아래 마련하고, 상담을 중단·종료할 수 있는 자율권을 줘야 해요. 개인에게 책임을 전가하지 않도록 했어요.</p>
+<p>기준을 바꿀 때는 기존 노동자 보호 수준이 낮아지지 않도록 상담 노동자의 동의를 받도록 했어요. AI의 과도한 요구나 반복·장기 통화로 인한 정신건강 장해 가능성에도 대비해야 해요.</p>
+<ol><li>AI 상담이 불가한 사항과 단순 제도·사실관계 확인은 홈페이지에서 확인하도록 자동 안내 음성을 제시해요.</li><li>AI 에이전트 상담 대응 절차와 기준에 대한 정기교육을 실시해요.</li><li>AI 오류·부정확한 정보 전달로부터 노동자를 보호하도록 통화 기록·내용 보관 체계를 마련해요.</li><li>상담 종료 판단이 어려우면 관리자에게 이관하는 체계를 두고, 건강 장해가 생기면 업무 중단·추가 휴식·심리 상담을 지원해요.</li><li>친절도·만족도 평가에서 AI 상담 완료율·중도 종료율·오류 민원은 평가 대상에서 제외해요.</li></ol>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">5. 이용자와 기관이 챙길 점 + FAQ</h2>
+<p>AI 에이전트로 공공기관에 전화를 걸 때는 본인 확인이 필요한 민원은 직접 연락하는 게 빠르고 안전해요. 기관은 이번 가이드라인을 참고해 기관별 응대 요령과 상담 노동자 보호조치를 마련하면 돼요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. AI 에이전트로 공공기관에 전화해도 되나요?</p>
+<p style="margin:0 0 12px;">단순 질의는 가능하지만 본인확인이 필요한 사항은 답변을 받기 어렵고, 본인이 직접 문의하거나 다른 조회 방법을 안내받게 됩니다.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 긴급 신고는 AI로 해도 인정되나요?</p>
+<p style="margin:0 0 12px;">재난·안전사고·감염병 등 생명·신체에 위험이 있는 긴급 신고는 본인확인 여부와 관계없이 우선 접수해 관계 기관에 전달합니다.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 상담사가 전화를 끊을 수 있나요?</p>
+<p style="margin:0 0 12px;">AI임을 밝히지 않거나 반복·장시간 전화, 욕설·폭언이 이어지는 경우 상담사가 상담을 종료할 수 있습니다.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 상담사 보호는 어떻게 되나요?</p>
+<p style="margin:0 0 12px;">기관별 업무처리 기준을 상담 노동자 참여로 마련하고, 자율권 부여와 정신건강 지원, 평가 제외 등의 조치를 하도록 했습니다.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 이 가이드라인은 법으로 강제되나요?</p>
+<p style="margin:0 0 12px;">관계부처 합동 긴급 가이드라인으로, 각 기관이 참고해 기관별 상담 요령과 보호조치를 마련하도록 한 기준입니다.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2026년 12월 30일 기준, 개인정보보호위원회·과학기술정보통신부 등 관계부처 합동 「공공분야 AI 에이전트 전화상담 긴급 가이드라인」(2026. 12. 30.)과 정책브리핑 보도자료를 확인해 정리해 봤어요. 기관별 세부 요령은 각 기관 안내를 확인해 주세요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796008" target="_blank" rel="noopener noreferrer">정책브리핑 보도자료</a> / <a href="https://www.pipc.go.kr/" target="_blank" rel="noopener noreferrer">개인정보보호위원회</a> / <a href="https://www.msit.go.kr/" target="_blank" rel="noopener noreferrer">과학기술정보통신부</a></p>
+<p>AI 관련 다른 유틸리티와 생활 계산기는 <a href="https://mbc652-crypto.github.io/" target="_blank" rel="noopener noreferrer">데일리픽 유틸리티 허브</a>에서 확인해 보세요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">🤖 함께 보면 좋은 서비스</h2>
+<p>새해에 AI를 활용한 유튜브 채널 운영을 고민한다면 <strong>업비디아</strong>를 참고해 볼 수 있어요. 촬영·편집 경험이 없어도 채널 개설부터 AI 기반 콘텐츠 기획·영상 제작·업로드·운영까지 대행하고, 선착순 10명에게 창업비용 500만 원 지원 프로모션을 진행해요. 무료 상담으로 조건을 확인할 수 있으며, 확정 수익을 보장하지는 않아요. <a href="https://poery.me/t8hh4beh10" target="_blank" rel="sponsored noopener noreferrer">업비디아 무료 상담 신청하기</a></p>
+<p style="font-size:13px;color:#64748b;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>
