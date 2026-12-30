@@ -719,7 +719,7 @@ footer a{color:var(--ink-2)}
     setText("cg_r_tax", wonW(r.tax));
     setText("cg_r_local", wonW(r.localTax));
     setText("cg_r_total", wonW(r.totalTax));
-    setText("cg_r_eff", (Math.round(r.effRate * 1000) / 10) + "% (양도차익 대비)");
+    setText("cg_r_eff", (Math.round(r.effRate * 10000) / 100) + "% (양도차익 대비)");
     setText("cg_r_prep", r.prepDeadline);
     setText("cg_r_final", r.finalDeadline);
 
