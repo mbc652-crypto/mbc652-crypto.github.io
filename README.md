@@ -4,6 +4,8 @@
 
 ## 페이지
 - `index.html` — 메인 허브 (도구 소개, 준비 중인 도구, 이용 안내)
+- `year-end-tax-calc.html` — 2027 연말정산(2026년 귀속) 환급금 계산기 (근로소득공제 5구간·인적공제·4대보험·신용카드 등 소득공제 자녀 수별 한도 350/400만·연금계좌 900만·월세 17%/15%·자녀세액공제 25/55/95만·근로소득세액공제 한도·지방소득세 10%)
+- `dividend-tax-calc.html` — 금융소득종합과세·배당세 계산기 (2,000만원 기준·비교과세 ①②·배당가산율 10%→11%·배당세액공제·해외 배당 15% 외국납부세액공제·건강보험 피부양자·소득월액보험료)
 - `capital-gains-calc.html` — 부동산 양도소득세 계산기 (1세대 1주택 비과세 12억·고가주택 과세비율·장특공 표1/표2 최대 80%·다주택 중과 완화 2026~2029·기본공제 2,500만·지방소득세 10%·예정/확정신고 기한)
 - `vat-calc.html` — 부가가치세·간이과세자 세액 계산기 (일반 매출세액−매입세액·카드매출 공제 1.3%·전자세금계산서 200원·전자신고 5,000원·예정고지 50%·간이 부가가치율 15~40%·4,800만원 납부면제·12개월 환산·1억 400만원 전환)
 - `national-pension-calc.html` — 국민연금 예상 수령액·조기·연기 손익분기 계산기 (2026 A값 3,193,511원·기본연금액 1.29×(A+B)·조기 −30%·연기 +36%·부분연기·손익분기 76세 8개월/83세 11개월·부양가족연금)
@@ -26,6 +28,8 @@
 
 ## 주소
 - https://mbc652-crypto.github.io/
+- https://mbc652-crypto.github.io/year-end-tax-calc.html
+- https://mbc652-crypto.github.io/dividend-tax-calc.html
 - https://mbc652-crypto.github.io/capital-gains-calc.html
 - https://mbc652-crypto.github.io/vat-calc.html
 - https://mbc652-crypto.github.io/national-pension-calc.html
