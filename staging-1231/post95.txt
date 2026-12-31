@@ -1,0 +1,35 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>시행일</strong>: 2027년 1월 1일 — 상법 제542조의14·제15조(법률 제20991호)와 상법 시행령(대통령령 제36511호)이 함께 시행돼요.</div><div>• <strong>의무 대상</strong>: 최근 사업연도 말 <strong>자산총액 2조 원 이상 상장회사</strong> — 2025년 말 기준 210곳(코스피 201·코스닥 9).</div><div>• <strong>개최 형태</strong>: 현장 주주총회와 전자주주총회를 함께 여는 <strong>현장병행형</strong>이에요. 온라인만 여는 방식은 안 돼요.</div><div>• <strong>주주 출석</strong>: 주주총회일 전날까지 회사가 정한 방법으로 신청 → 본인확인 → 전자 출석·의결권 행사·질의.</div></blockquote>
+<p>2027년 1월 1일부터 자산총액 2조 원 이상 상장회사는 주주총회를 열 때 <strong>전자주주총회</strong>를 함께 열어야 해요. 집중된 시기·지역에서만 주총이 열려 주주가 참석하기 어려웠던 이른바 ‘슈퍼 주총데이’ 문제를 줄이려는 제도예요.</p>
+<p>법무부는 2026년 7월 14일 국무회의에서 상법 시행령 개정안이 통과되며 전자주주총회 도입 절차를 마련했다고 밝혔어요. 주주 입장에서 무엇이 달라지는지, 어떻게 참석하는지 정리해 드릴게요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 누가 의무인가 — 자산 2조 원 이상 상장회사</h2>
+<p>의무 대상은 최근 사업연도 말 현재 자산총액이 2조 원 이상인 상장회사예요(상법 시행령 제42조의2). 2025년 말 기준으로 210곳(코스피 201곳, 코스닥 9곳)이 해당해요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>의무 개최</td><td>자산총액 2조 원 이상 상장회사 — 정관으로 배제할 수 없어요</td></tr>
+<tr><td>임의 개최</td><td>그 밖의 상장회사 — 정관으로 다르게 정하지 않으면 이사회 결의로 개최 가능</td></tr>
+<tr><td>개최 불가</td><td>비상장회사는 전자주주총회를 열 수 없어요</td></tr>
+<tr><td>개최 형태</td><td>현장 주주총회 + 전자주주총회를 함께 여는 현장병행형(전자 단독 방식은 불가)</td></tr>
+<tr><td>시행일</td><td>2027년 1월 1일</td></tr>
+</tbody></table>
+<p>의무 대상 회사도 주주총회 소집에 관한 이사회 결의는 필요해요. 정관에 전자주주총회를 배제하는 취지의 조항이 있더라도 의무 대상 회사에서는 효력이 없어 정관을 정비해야 해요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 주주는 어떻게 참석하나 — 신청부터 의결권 행사까지</h2>
+<p>전자주주총회는 주주가 소집지에 직접 가지 않고 원격지에서 전자적 방법으로 결의에 참가하는 방식이에요. 회사는 주주총회일 전날까지 회사가 정한 방법으로 출석을 신청한 주주에게 전자 출석을 허용해요.</p>
+<ol><li>회사가 보낸 소집통지에서 전자주주총회 참여 방법과 출석 신청 절차, 신청 기한을 확인해요.</li><li>주주총회일 전날까지 회사가 정한 방법(증권사 앱·홈페이지 등)으로 전자주주총회 출석을 신청해요.</li><li>전자서명인증사업자나 본인확인기관의 방법으로 본인 확인을 해요. 방법이 없으면 회사가 제공한 주주식별번호와 암호를 입력해요.</li><li>총회 당일 전자 출석해 안건별 의결권을 행사하고, 회사가 정한 횟수·시간 안에서 질의·발언을 해요.</li></ol>
+<p>소집통지에는 전자 참여 방법, 출석 신청 방법·절차, 소집지에 직접 출석하면 전자 출석이 제한된다는 사실, 대리인이 출석할 때 대리권 증명 방법, 질의·발언 횟수와 시간을 정한 기준 등이 적혀요.</p>
+<p>회사는 전자주주총회를 위탁받아 관리하는 기관을 둘 수 있어요. 이 경우 인력과 전산설비, 개인정보 보호 체계, 정전·화재에 대비한 보완설비 요건을 갖춰야 해요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. 회사가 준비할 것과 달라지는 점</h2>
+<ul><li><strong>개최 요건</strong>: 소집·운영 기준과 절차, 인력, 전산설비·개인정보 보호 체계를 갖춰야 해요(관리기관에 위탁하면 일부 요건 면제).</li><li><strong>소집통지</strong>: 전자 참여 방법·출석 신청 절차 등 법에서 정한 사항을 함께 적어야 해요.</li><li><strong>의사록</strong>: 총회의 개최 방식(현장·전자 병행)을 의사록에 기재해요.</li><li><strong>서류 보존</strong>: 주주에게 교부한 주주총회 관련 서류를 열람 가능한 형태로 보존해요.</li></ul>
+<p>주주 입장에서는 멀리 있어도 총회에 출석해 질문하고 의결권을 행사할 수 있다는 점이 가장 큰 변화예요. 사전투표(전자투표)와 전자주주총회는 달라요. 전자주주총회는 실제로 총회에 출석해 의사를 전달하는 방식이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 자주 묻는 질문</h2>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 전자주주총회는 언제부터 시작되나요?</p>
+<p style="margin:0 0 12px;">2027년 1월 1일부터예요. 자산총액 2조 원 이상 상장사는 의무적으로 전자주주총회를 함께 열어야 해요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 누가 의무인가요?</p>
+<p style="margin:0 0 12px;">최근 사업연도 말 자산총액이 2조 원 이상인 상장회사예요. 2025년 말 기준 210곳(코스피 201·코스닥 9)이 해당해요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 온라인으로만 주주총회를 열 수 있나요?</p>
+<p style="margin:0 0 12px;">아니요. 현장 주주총회는 생략할 수 없고, 현장과 전자를 함께 여는 현장병행형만 가능해요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 참석 신청은 언제까지 해야 하나요?</p>
+<p style="margin:0 0 12px;">주주총회일 전날까지 회사가 정한 방법으로 신청하면 돼요. 본인 확인은 전자서명인증사업자·본인확인기관 방법을 쓰고, 어려우면 회사가 제공한 주주식별번호·암호로 확인해요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 비상장회사도 전자주주총회를 열 수 있나요?</p>
+<p style="margin:0 0 12px;">아니요. 전자주주총회는 상장회사에만 적용돼요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2026년 12월 31일 기준, 상법 제542조의14·제15조(법률 제20991호, 2025. 7. 22. 공포), 상법 시행령 제42조의2~제42조의9(대통령령 제36511호, 2026. 7. 21. 공포, 2027. 1. 1. 시행), 법무부 보도자료(2026. 7. 14.)를 확인해 정리해 봤어요. 회사별 참석 방법은 각 상장회사의 소집통지와 안내를 확인해 주세요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.law.go.kr/" target="_blank" rel="noopener noreferrer">국가법령정보센터</a> / <a href="https://www.moj.go.kr/" target="_blank" rel="noopener noreferrer">법무부</a> / <a href="https://www.korea.kr/" target="_blank" rel="noopener noreferrer">정책브리핑</a></p>
+<p>2027년에 달라지는 주식·세금 제도는 <a href="https://mbc652-crypto.github.io/dividend-tax-calc.html" target="_blank" rel="noopener noreferrer">금융소득종합과세·배당세 계산기</a>와 <a href="https://mbc652-crypto.github.io/isa-calc.html" target="_blank" rel="noopener noreferrer">ISA·연금계좌 계산기</a>, <a href="https://mbc652-crypto.github.io/" target="_blank" rel="noopener noreferrer">데일리픽 유틸리티 허브</a>에서 함께 확인해 보세요.</p>

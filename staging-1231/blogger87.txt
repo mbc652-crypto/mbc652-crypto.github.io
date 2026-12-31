@@ -1,0 +1,103 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2026년 귀속 연말정산 간소화 서비스는 2027년 1월 15일(금)에 개통되며, 공제자료 46종이 제공됩니다. 회사가 일괄제공을 신청했다면 근로자와 부양가족은 1월 19일까지 홈택스에서 동의해야 합니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2026년 귀속 연말정산 간소화 서비스</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>개통일</strong>: 2027년 1월 15일(금), 공제자료 46종(국민성장펀드 납입액 추가)</li>
+<li><strong>회사 명단 등록</strong>: 2027년 1월 14일(목)까지</li>
+<li><strong>근로자 동의</strong>: 2026년 12월 1일~2027년 1월 19일(화), 부양가족도 각자 동의</li>
+<li><strong>일괄 제공</strong>: 1월 20일(수)~22일(금) 국세청이 회사에 제공</li>
+<li><strong>공제 한도</strong>: 카드 기본한도 자녀 수별 300/350/400만, 연금 900만, 월세 1,000만, 자녀세액공제 25/55/95만</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b87-1">개통 일정과 46종 자료</a></li>
+<li><a href="#b87-2">일괄제공 동의 절차</a></li>
+<li><a href="#b87-3">2026년 귀속 공제 한도</a></li>
+<li><a href="#b87-4">환급액 계산 예시</a></li>
+<li><a href="#b87-5">FAQ와 체크포인트</a></li>
+</ul>
+<h2 id="b87-1" style="text-align:left;margin-top:28px;">① 1월 15일 개통 — 46종 공제자료가 열린다</h2>
+<p style="text-align:left;">국세청은 2026년 12월 16일 안내자료에서 2026년 귀속 연말정산 간소화 서비스 개통일을 2027년 1월 15일(금)로 밝혔습니다. 지난해 45종이던 공제자료는 올해 국민성장펀드 납입액이 더해져 46종으로 늘었습니다.</p>
+<p style="text-align:left;">간소화 서비스는 홈택스의 장려금·연말정산·기부금 메뉴 아래 연말정산 간소화에서 이용합니다. 개통 첫날에는 병원·학교·카드사 자료가 덜 모여 있을 수 있으므로, 며칠 뒤 확정자료로 다시 확인하는 편이 안전합니다.</p>
+<h3 style="text-align:left;margin-top:20px;">날짜별 일정</h3>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>날짜</th><th>할 일</th><th>주체</th></tr>
+</thead>
+<tbody>
+<tr><td>2026. 12. 31.</td><td>연금계좌·보험료·기부금 등 2026년 몫 납입 마감</td><td>근로자</td></tr>
+<tr><td>2027. 1. 14.(목)</td><td>일괄제공 서비스 근로자 명단 등록 마감</td><td>회사</td></tr>
+<tr><td>2027. 1. 15.(금)</td><td>간소화 서비스 개통, 공제자료 46종 조회</td><td>국세청</td></tr>
+<tr><td>2027. 1. 15.~17.</td><td>조회되지 않는 의료비 신고센터 운영</td><td>근로자</td></tr>
+<tr><td>2027. 1. 19.(화)</td><td>일괄제공 자료 제공 동의 마감(부양가족 포함)</td><td>근로자·부양가족</td></tr>
+<tr><td>2027. 1. 20.(수)~22.(금)</td><td>국세청이 회사·세무대리인에 자료 일괄 제공</td><td>국세청</td></tr>
+<tr><td>2027. 1. 20.(수)~</td><td>수정·추가 반영 확정자료 제공</td><td>국세청</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">1월 15일부터 17일까지는 조회되지 않는 의료비를 신고하는 기간이 따로 운영됩니다. 1월 20일부터 제공되는 확정자료에는 이런 수정·추가 자료가 반영되므로 회사에 낼 자료는 확정자료로 내려받는 것이 좋습니다.</p>
+<h2 id="b87-2" style="text-align:left;margin-top:28px;">② 일괄제공 — 회사 등록 다음은 근로자 동의</h2>
+<p style="text-align:left;">일괄제공 서비스는 근로자의 동의를 받아 국세청이 공제자료를 소속 회사에 직접 넘겨 주는 제도입니다. 근로자는 출력·제출 번거로움을 덜고, 회사는 자료를 일일이 모으는 시간을 줄일 수 있습니다.</p>
+<ol style="text-align:left;">
+<li>회사가 1월 14일까지 연말정산 대상 근로자 전체 명단을 홈택스에 등록합니다. 전년도 명단 불러오기, 엑셀 업로드, 직접 입력 중 하나를 쓰면 됩니다.</li>
+<li>근로자는 2026년 12월 1일부터 2027년 1월 19일까지 홈택스 또는 모바일 홈택스에서 전자적 본인인증 후 동의합니다.</li>
+<li>부양가족의 자료까지 받으려면 부양가족도 1월 19일까지 동의해야 합니다.</li>
+<li>국세청이 1월 20일부터 22일 사이 회사(세무대리인에게 위임했다면 세무대리인)에 자료를 제공합니다.</li>
+</ol>
+<p style="text-align:left;">같은 회사에 계속 근무한다면 한 번만 동의하면 되고, 이후 홈택스에서 동의를 취소할 수도 있습니다. 동의하지 않은 근로자는 간소화 서비스에서 직접 내려받아 회사에 제출하면 됩니다. 휴대폰 인증이 어려운 고령자는 세무서에 서면 신청서를 제출하는 방법도 마련되어 있습니다.</p>
+<p style="text-align:left;">화면에는 소득금액 100만 원(근로소득만 있으면 총급여 500만 원)을 초과하는 부양가족도 함께 표시됩니다. 소득이 넘는 가족을 잘못 올렸다면 나중에 가산세로 돌아올 수 있으니 반드시 확인해야 합니다.</p>
+<h2 id="b87-3" style="text-align:left;margin-top:28px;">③ 2026년 귀속 공제 한도 — 소득공제·세액공제</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>소득공제 항목</th><th>공제율·금액</th><th>한도·조건</th></tr>
+</thead>
+<tbody>
+<tr><td>기본공제</td><td>1명당 150만 원</td><td>소득금액 100만 원(근로소득만 총급여 500만 원) 이하</td></tr>
+<tr><td>추가공제</td><td>경로 100만·장애 200만·부녀자 50만·한부모 100만</td><td>요건 해당 시</td></tr>
+<tr><td>신용카드 등</td><td>신용 15%·체크·현금 30%·전통시장·대중교통 40%·문화체육 30%</td><td>총급여 25% 초과분. 기본한도 300/350/400만(총급여 7천만 초과 250/275/300만), 추가한도 300만(7천만 초과 200만)</td></tr>
+<tr><td>주택청약종합저축</td><td>납입액의 40%</td><td>연 300만 납입 한도(최대 120만 원), 총급여 7천만 이하 무주택 세대주</td></tr>
+<tr><td>4대보험료</td><td>근로자 본인 부담 전액</td><td>국민연금 4.75%·건강 3.595%·장기요양 0.4724%·고용 0.9%</td></tr>
+</tbody>
+</table>
+<h3 style="text-align:left;margin-top:20px;">세액공제 항목별 한도</h3>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>세액공제 항목</th><th>공제율·금액</th><th>한도</th></tr>
+</thead>
+<tbody>
+<tr><td>연금계좌</td><td>16.5%(총급여 5,500만 이하) / 13.2%</td><td>연금저축 600만 + IRP·DC 합산 900만 원</td></tr>
+<tr><td>보장성보험료</td><td>12%</td><td>연 100만 원</td></tr>
+<tr><td>의료비</td><td>15%</td><td>총급여 3% 초과분, 일반 부양가족 700만 원, 본인·65세↑·6세↓·장애인 한도 없음</td></tr>
+<tr><td>교육비</td><td>15%</td><td>취학 전·초중고 1인당 300만 원, 대학생 1인당 900만 원</td></tr>
+<tr><td>기부금</td><td>1,000만 이하 15% / 초과분 30%</td><td>근로소득금액의 30%(종교 10%)</td></tr>
+<tr><td>월세액</td><td>17%(총급여 5,500만 이하) / 15%</td><td>연 1,000만 원</td></tr>
+<tr><td>자녀세액공제</td><td>1명 25만·2명 55만·3명 이상 95만</td><td>2026년 귀속 9세 이상(2017년생 제외)</td></tr>
+<tr><td>출산·입양</td><td>첫째 30만·둘째 50만·셋째 이상 70만</td><td>2026년 출산·입양 신고 자녀(2027년 귀속부터 삭제)</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">2026년 귀속에서는 무주택 맞벌이 주말부부가 각각 월세액 세액공제를 받을 수 있게 되었고, 6세 이하 자녀 보육수당 비과세 한도는 자녀 1인당 월 20만 원으로 올랐습니다. 교육비 세액공제 대상 학원비 범위가 넓어진 점, 신용카드 등 소득공제 기본한도가 자녀 수에 따라 최대 400만 원까지 오른 점도 기억해 두면 좋습니다.</p>
+<h2 id="b87-4" style="text-align:left;margin-top:28px;">④ 총급여 5,000만 원 예시 — 환급액은 이렇게 나온다</h2>
+<p style="text-align:left;">총급여 5,000만 원인 직장인이 본인·배우자·자녀 1명을 기본공제 대상으로 두고 카드·연금·월세 공제를 일반적인 수준으로 챙겼다고 가정해 보겠습니다. 국세청 2026년 연말정산 신고안내와 소득세법 기준을 반영한 계산기에서는 예상 환급액이 약 108만 원으로 계산됩니다.</p>
+<p style="text-align:left;">환급액은 총급여, 인적공제 인원, 카드 사용액, 연금계좌 납입액, 월세, 기납부 세액에 따라 크게 달라집니다. 특히 총급여 5,500만 원을 넘으면 연금계좌 세액공제율이 13.2%로, 월세액 공제율이 15%로 낮아지므로 내 총급여 구간을 먼저 확인해야 합니다.</p>
+<p style="text-align:left;">계산기에 총급여와 공제 항목을 넣으면 예상 환급액과 추가납부액을 바로 볼 수 있습니다. 12월 31일까지 연금저축·IRP에 납입한 금액은 합산 900만 원까지 세액공제 대상이므로, 아직 여유가 있다면 마지막 날까지 챙겨 보세요.</p>
+<h2 id="b87-5" style="text-align:left;margin-top:28px;">⑤ 자주 묻는 질문과 체크포인트</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 간소화 서비스 개통일이 언제인가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네, 2027년 1월 15일(금)입니다. 공제자료 46종을 조회할 수 있고, 확정자료는 1월 20일부터 제공됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 일괄제공 동의는 언제까지 해야 하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 근로자와 부양가족 모두 2027년 1월 19일(화)까지입니다. 회사는 1월 14일까지 근로자 명단을 등록해야 합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 동의하지 않으면 어떻게 되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 간소화 서비스에서 직접 공제자료를 내려받아 회사에 제출하면 됩니다. 불이익은 없지만 제출 절차가 번거로워집니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 병원비가 안 보이면 어떻게 하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 1월 15일부터 17일까지 운영하는 의료비 신고센터에 신고하면 확정자료에 반영됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 미리보기를 놓쳤어요. 환급액을 알 수 있나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 홈택스 모의계산(연말정산 자동계산)이나 민간 계산기로 예상액을 구할 수 있습니다. 확정 금액은 1월 간소화 자료로 회사가 계산한 뒤 정해집니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2026년 12월 31일 기준, 국세청 보도참고자료(2026.12.16., 2026.12.2.), 소득세법·조세특례제한법 2026년 귀속 기준을 확인해 정리했습니다. 실제 환급액은 개인별 공제 내역에 따라 달라질 수 있습니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.nts.go.kr/" rel="noopener noreferrer" target="_blank">국세청</a> / <a href="https://www.hometax.go.kr/" rel="noopener noreferrer" target="_blank">국세청 홈택스</a> / <a href="https://www.law.go.kr/" rel="noopener noreferrer" target="_blank">국가법령정보센터</a></p>
+<p style="text-align:left;">총급여와 공제 항목을 넣어 2026년 귀속 예상 환급액을 바로 계산하려면 <a href="https://mbc652-crypto.github.io/year-end-tax-calc.html" target="_blank" rel="noopener noreferrer">2027 연말정산 환급금 계산기</a>를 이용해 보세요. 공제 서류와 절세 체크리스트는 <a href="https://kmong.com/@%EB%A7%8C%EB%AC%BC%EB%B0%95%EC%82%AC%EC%A0%9C%EC%9E%90" target="_blank" rel="noopener noreferrer">크몽 ‘만물박사제자’</a>에서도 확인할 수 있습니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<h2 style="text-align:left;margin-top:28px;">💙 함께 보면 좋은 서비스</h2>
+<p style="text-align:left;">부모님을 부양가족으로 올려 의료비·보장성보험료 공제를 챙기고 있다면, 부모님 안부와 건강도 함께 돌아보면 좋습니다. 부모님께 안부 전화는 드렸는지, 건강은 잘 챙겨드리고 있는지 챙겨 주는 <strong>메디케어</strong> 서비스입니다. <a href="https://poery.me/t8hh4beab1" rel="sponsored noopener noreferrer" target="_blank">메디케어 서비스 살펴보기</a></p>
+<p style="text-align:left;font-size:13px;color:#475569;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+</div>

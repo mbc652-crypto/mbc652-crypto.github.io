@@ -1,0 +1,43 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>시행</strong>: 2027년 1월 1일 — 긴급복지 지원을 요청하면 읍·면·동 <strong>현장 확인 후 30만 원</strong>을 먼저 지급해요.</div><div>• <strong>달라지는 점</strong>: 요청부터 지급까지 약 3일 걸리던 절차를 줄여, 당장의 위기부터 먼저 해소해요.</div><div>• <strong>정산</strong>: 이후 긴급복지 생계지원 대상자로 결정되면 우선 지급한 30만 원을 빼고 나머지를 줘요.</div><div>• <strong>2027년 기준</strong>: 기준 중위소득 6.7% 인상 — 4인 가구 생계급여 월 최대 221만 7,000원, 긴급복지 예산 4,325억 원.</div></blockquote>
+<p>2027년 1월 1일부터 갑작스러운 실직·휴폐업·질병으로 당장 생활이 막막해진 가구에 <strong>30만 원을 먼저 지급</strong>하는 ‘긴급복지 우선드림’이 시행돼요.</p>
+<p>그동안은 지원을 요청해도 현장 확인과 결정을 거쳐 실제 돈이 들어오기까지 사흘가량 걸렸어요. 정부는 2026년 12월 31일 「2027년부터 이렇게 달라집니다」 책자에서 우선 지급 제도와 2027년 기준을 안내했어요. 누가, 어떻게 신청하는지 정리해 드릴게요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 긴급복지 우선드림 — 무엇이 달라지나</h2>
+<p>긴급복지지원은 갑작스러운 위기 상황 때문에 생계유지가 어려운 사람을 신속하게 돕는 제도예요. 우선드림은 이 지원의 첫 단추를 빨리 채우는 제도예요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>기존</th><th>2027년 1월부터</th></tr></thead><tbody><tr><td>지원 절차</td><td>요청 → 현장 확인 → 지원 결정 → 지급</td><td>요청 → 읍·면·동 현장 확인 → 30만 원 우선 지급 → 정식 심사</td></tr>
+<tr><td>걸리는 시간</td><td>약 3일</td><td>현장 확인 후 즉시 우선 지급</td></tr>
+<tr><td>금액</td><td>—</td><td>30만 원(이후 생계지원 결정 시 차감 지급)</td></tr>
+<tr><td>대상</td><td>갑작스러운 위기로 생계가 어려운 가구</td><td>즉각적인 위기 해소가 필요한 가구</td></tr>
+</tbody></table>
+<p>우선 지급한 30만 원은 없어지는 돈이 아니에요. 이후 긴급복지 생계지원 대상자로 결정되면 우선 지급한 30만 원을 제외한 나머지 금액을 받게 돼요.</p>
+<p>우선 지급이 필요한 경우는 예를 들어 이래요. 일용직·단기 근로에 채용됐는데 출퇴근 교통비나 현장 작업용 필수 장비를 살 돈이 없어 일자리를 잃을 위기에 놓인 경우, 분유·기저귀 같은 영유아 필수품을 살 돈이 없는 경우, 월세가 밀려 퇴거 위기에 놓인 경우, 단전·단수로 생활이 어려운 경우, 필요한 진료를 받지 못하는 경우 등이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 2027년 기준 — 지급액과 대상 기준</h2>
+<p>2027년에는 기준 중위소득이 6.70% 오르면서 생계급여와 긴급복지 기준도 함께 높아져요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>2026년</th><th>2027년</th></tr></thead><tbody><tr><td>기준 중위소득</td><td>—</td><td>6.70% 인상</td></tr>
+<tr><td>생계급여 월 최대(4인)</td><td>207만 8,000원</td><td>221만 7,000원</td></tr>
+<tr><td>생계급여 월 최대(1인)</td><td>82만 1,000원</td><td>87만 6,000원</td></tr>
+<tr><td>긴급복지 소득기준(4인)</td><td>487만 원</td><td>520만 원</td></tr>
+<tr><td>긴급복지 금융재산 기준(4인)</td><td>1,249만 원</td><td>1,293만 원</td></tr>
+<tr><td>긴급복지 생계지원금(4인)</td><td>199만 원</td><td>204만 원</td></tr>
+<tr><td>긴급복지 예산</td><td>—</td><td>4,325억 원(3.4% 증액)</td></tr>
+</tbody></table>
+<p>정부는 단전·단수·관리비 장기 체납 등 50종의 위기 징후 데이터를 활용해 위기가구를 선제적으로 발굴하는 한편, 현장 확인을 거쳐 즉각 지원이 필요한 가구를 놓치지 않도록 할 계획이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. 신청 방법 — 이렇게 하세요</h2>
+<ol><li>거주지 관할 <strong>읍·면·동 행정복지센터</strong>를 방문하거나 보건복지상담센터(129)에 전화해 긴급복지를 신청해요.</li><li>신분증과 임대차계약서, 체납고지서 등 위기 상황을 보여 주는 최소한의 자료를 준비해요.</li><li>읍·면·동 담당자가 현장을 확인해 위기 사유가 인정되면 30만 원을 우선 지급해요.</li><li>이후 정식 심사를 거쳐 긴급복지 생계지원 대상자로 결정되면 우선 지급한 30만 원을 뺀 금액을 받아요.</li></ol>
+<p>본인뿐 아니라 주변에서 생계 위기에 처한 이웃을 발견한 주민도 대리로 신고하거나 상담할 수 있어요. 급한 불을 끈 뒤에는 정규 긴급복지 지원과 함께 겨울철 난방비 지원 같은 다른 복지 제도도 안내받을 수 있어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 헷갈리기 쉬운 점</h2>
+<ul><li><strong>대출과 달라요</strong>: 긴급생계비 대출은 갚아야 하는 금융상품이고, 우선드림 30만 원은 상환 의무 없는 복지 지원금이에요.</li><li><strong>1회 우선 지급</strong>: 30만 원은 당장의 위기를 넘기기 위한 선지급이고, 추가 지원은 정식 긴급복지 심사로 정해져요.</li><li><strong>지자체 사업과 별개</strong>: 서울형 긴급복지처럼 지자체가 자체 예산으로 하는 사업과는 별개예요. 중복 수혜 가능 여부는 행정복지센터에서 상담받아야 해요.</li><li><strong>대상 여부 확인</strong>: 위기 사유와 소득·재산 기준에 따라 달라지므로 방문 전에 129에서 먼저 상담해 보는 게 편해요.</li></ul>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">5. 자주 묻는 질문</h2>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 긴급복지 우선드림은 언제부터 시행되나요?</p>
+<p style="margin:0 0 12px;">2027년 1월 1일부터예요. 읍·면·동 현장 확인을 거쳐 30만 원을 우선 지급해요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 30만 원은 갚아야 하나요?</p>
+<p style="margin:0 0 12px;">아니요. 상환 의무가 없는 복지 지원금이에요. 긴급생계비 대출과는 다른 제도예요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 어디에 신청하나요?</p>
+<p style="margin:0 0 12px;">거주지 관할 읍·면·동 행정복지센터를 방문하거나 보건복지상담센터 129에 전화하면 돼요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 30만 원을 받은 뒤 정식 지원도 받을 수 있나요?</p>
+<p style="margin:0 0 12px;">네. 정식 심사에서 생계지원 대상자로 결정되면 우선 지급한 30만 원을 뺀 금액을 받아요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 우리 가구가 대상인지 어떻게 알 수 있나요?</p>
+<p style="margin:0 0 12px;">위기 사유와 소득·재산 기준에 따라 달라요. 129나 읍·면·동 행정복지센터에서 상담받으면 정확해요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2026년 12월 31일 기준, 재정경제부 「2027년부터 이렇게 달라집니다」(2026. 12. 31.), 보건복지부 보도설명자료(2026. 12. 8.)와 2027년 기준 중위소득·생계급여 안내를 확인해 정리해 봤어요. 실제 지원 가능 여부와 금액은 가구별 소득·재산·위기 사유에 따라 달라지니 보건복지상담센터(129)와 읍·면·동 행정복지센터에서 확인해 주세요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.mohw.go.kr/" target="_blank" rel="noopener noreferrer">보건복지부</a> / <a href="https://www.korea.kr/" target="_blank" rel="noopener noreferrer">정책브리핑</a> / <a href="https://www.bokjiro.go.kr/" target="_blank" rel="noopener noreferrer">복지로</a></p>
+<p>같은 시기 달라지는 생계·복지 제도는 <a href="https://mbc652-crypto.github.io/baby-fund-calc.html" target="_blank" rel="noopener noreferrer">출산·육아 지원금 계산기</a>와 <a href="https://mbc652-crypto.github.io/" target="_blank" rel="noopener noreferrer">데일리픽 유틸리티 허브</a>에서 함께 확인해 보세요.</p>
