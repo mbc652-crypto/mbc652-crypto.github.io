@@ -1,0 +1,68 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 1월 1일 시판 중인 담배부터 합성니코틴 액상형 전자담배도 유해성분 검사·공개 대상이 됩니다. 2026년 첫 공개에서는 465개 제품 모두에서 1군 인체발암물질이 확인됐습니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 담배 유해성분 검사·공개 2027</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>2027년 대상</strong>: 1월 1일 시판 중 담배(2026년 공개 제품 제외), 합성니코틴 액상형은 2026.4.24. 이후 판매 개시 제품</li>
+<li><strong>2026년 첫 공개</strong>: 465개 제품(궐련 256·궐련형 104·액상형 105), 성분 46종</li>
+<li><strong>검사 기관</strong>: 한국건설생활환경시험연구원(KCL), 충북대 담배연기분석센터</li>
+<li><strong>2027년 일정</strong>: 1~6월 검사 의뢰, 9월 검사, 12월 심의·공개</li>
+<li><strong>확인</strong>: 식약처 누리집 정책정보 > 위해정보 > 담배유해성정보</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b105-1">합성니코틴까지 넓어진 관리 범위</a></li>
+<li><a href="#b105-2">2026년 첫 공개 결과</a></li>
+<li><a href="#b105-3">검사·공개 절차와 2027년 계획</a></li>
+<li><a href="#b105-4">수치를 읽을 때 주의할 점</a></li>
+<li><a href="#b105-5">FAQ</a></li>
+</ul>
+<h2 id="b105-1" style="text-align:left;margin-top:28px;">① 합성니코틴 담배까지 넓어진 관리 범위</h2>
+<p style="text-align:left;">담배의 유해성 관리에 관한 법률(2025.11.1. 시행)에 따라 제조·수입판매업자는 유해성분 검사를 의뢰하고 결과를 식약처에 제출해야 합니다. 2026년 4월 24일 시행된 담배사업법 개정으로 담배 정의에 합성니코틴 담배가 포함되면서, 2027년부터 합성니코틴 액상형 전자담배도 검사·공개 대상이 됩니다.</p>
+<p style="text-align:left;">2027년 검사 대상은 2027년 1월 1일 시판 중인 담배 가운데 2026년 정보공개 제품을 뺀 것이고, 합성니코틴 액상형은 판매개시일이 2026년 4월 24일 이후인 제품입니다. 검사 의뢰 기간은 2027년 1월 1일부터 6월 30일까지입니다.</p>
+<h2 id="b105-2" style="text-align:left;margin-top:28px;">② 2026년 첫 공개 — 465개 제품, 46종 성분</h2>
+<p style="text-align:left;">2026년 10월 29일 정부는 20개 업체 465개 제품의 유해성분 검사 결과를 처음 공개했습니다. 검사성분은 궐련·궐련형 44종, 액상형 20종으로 중복을 제외하면 46종입니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>제품 유형</th><th>제품 수</th><th>주요 결과</th></tr>
+</thead>
+<tbody>
+<tr><td>궐련</td><td>256개</td><td>니코틴 0.8~2.6mg/개비, 타르 11.7~40.4mg/개비</td></tr>
+<tr><td>궐련형 전자담배</td><td>104개</td><td>니코틴 0.1~1.2mg, 포름알데히드 5.4~12.1㎍, NNN·NNK 등</td></tr>
+<tr><td>액상형 전자담배</td><td>105개</td><td>니코틴 5.7~20.0mg/g, 포름알데히드 대부분 검출</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">모든 제품 유형에서 IARC 1군 인체발암물질이 확인됐습니다. 궐련형에서는 포름알데히드와 NNN·NNK·벤조피렌이, 액상형에서는 포름알데히드가 대부분 제품에서 검출됐고 일부 제품에서 NNN·NNK·비소 등이 확인됐습니다.</p>
+<h2 id="b105-3" style="text-align:left;margin-top:28px;">③ 검사·공개 절차와 2027년 계획</h2>
+<ol style="text-align:left;">
+<li>제조·수입판매업체가 KCL(한국건설생활환경시험연구원)이나 충북대 담배연기분석센터에 유해성분 검사를 의뢰합니다.</li>
+<li>검사 결과를 식약처에 제출하면 식약처가 검토해 데이터베이스를 구축합니다.</li>
+<li>담배유해성관리정책위원회가 심의·의결합니다(식약처·복지부·재경부·질병청 등 15명).</li>
+<li>식약처 누리집의 담배유해성정보에서 제품별 함량과 성분별 인체유해성 정보지를 공개합니다.</li>
+</ol>
+<p style="text-align:left;">2027년에는 1~6월 검사 의뢰, 9월 검사, 12월 심의·공개 순서로 진행됩니다. 1차 담배 유해성 관리 기본계획(2027~2031)에는 무연담배(머금는 담배·씹는 담배·냄새맡는 담배)까지 검사 대상을 확대하고, 니코틴 파우치 검사법을 마련하는 내용도 담겼습니다.</p>
+<p style="text-align:left;">가향성분 등 첨가물 50여 종에 대한 실태조사와 합성냉감제·합성감미제 분석법 개발도 2027년 과제입니다. 업체가 제출하는 원료·첨가물 자료도 성분 명칭에서 용도까지 넓어집니다.</p>
+<h2 id="b105-4" style="text-align:left;margin-top:28px;">④ 수치를 읽을 때 주의할 점</h2>
+<ul style="text-align:left;">
+<li>궐련·궐련형은 개비당 배출물 함량, 액상형은 액상 g당 함량이라 단위가 달라 단순 비교할 수 없습니다.</li>
+<li>검출량이 적거나 정량한계 미만이라고 해서 덜 해롭다는 뜻은 아닙니다.</li>
+<li>특정 제품이 덜 유해한 것처럼 광고·홍보하면 법적 규제 대상이 될 수 있습니다.</li>
+<li>WHO에 따르면 담배에는 7,000여 종 화학물질과 70여 종 이상 발암물질이 들어 있으며, 가장 확실한 건강보호 방법은 금연입니다.</li>
+</ul>
+<h2 id="b105-5" style="text-align:left;margin-top:28px;">⑤ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 합성니코틴 전자담배는 언제 검사하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2027년 1월 1일 시판 중인 제품부터 대상입니다. 1~6월 검사 의뢰, 9월 검사, 12월 공개 일정입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 2026년에 공개된 제품도 다시 검사하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2026년 정보공개 제품은 2027년 대상에서 제외됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 어떤 성분을 검사하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 궐련·궐련형 44종, 액상형 20종으로 중복을 제외해 46종입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 검사 결과는 어디서 확인하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 식약처 누리집 정책정보 > 위해정보 > 담배유해성정보에서 확인할 수 있습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 수치가 낮은 제품이 더 안전한가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 단위와 측정 방법이 달라 단순 비교할 수 없고, 적게 검출됐다고 덜 해롭지 않습니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2027년 1월 1일 기준, 식품의약품안전처·보건복지부 보도자료(2026.10.29.), 「담배의 유해성 관리에 관한 법률」, 「담배사업법」 개정(2026.4.24. 시행), 식약처 담배유해성관리 TF 자료, KCL 안내를 확인해 정리했습니다. 검사 일정과 대상은 식약처 공고에 따라 달라질 수 있습니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.mfds.go.kr/" rel="noopener noreferrer" target="_blank">식품의약품안전처</a> / <a href="https://www.mohw.go.kr/" rel="noopener noreferrer" target="_blank">보건복지부</a> / <a href="https://www.law.go.kr/" rel="noopener noreferrer" target="_blank">국가법령정보센터</a></p>
+<p style="text-align:left;">담배 유해성분 검사 결과는 <a href="https://www.mfds.go.kr/" target="_blank" rel="noopener noreferrer">식품의약품안전처 누리집</a>의 정책정보 > 위해정보 > 담배유해성정보에서 확인할 수 있습니다. 생활 정보 도구는 <a href="https://mbc652-crypto.github.io/" target="_blank" rel="noopener noreferrer">데일리픽 유틸리티 허브</a>에서 볼 수 있습니다.</p>
+</div>

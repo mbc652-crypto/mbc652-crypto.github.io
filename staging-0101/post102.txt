@@ -1,0 +1,48 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>2027년 1~3월 전기요금 동결</strong>: 연료비조정단가 <strong>+5.0원/kWh</strong> 유지(19분기 연속), 기후환경요금 9원/kWh·부가세 10%·기금 2.7%.</div><div>• <strong>필요 조정단가 12.9원 중 7.9원</strong>은 상한(±5원)에 막혀 요금에 반영되지 않았어요.</div><div>• <strong>도시가스 도매(2027.1.1.)</strong>: 주택용 <strong>20.8495원/MJ</strong> 동결, 일반용 19.0904원 동결 — 산업용·업무난방은 인상.</div><div>• <strong>소매요금</strong>: 서울 22.5268원/MJ·기본 1,250원 / 인천 22.5084원/MJ·기본 1,000원 (2026년 12월 최신 고시 기준).</div></blockquote>
+<p>2027년 1분기 전기요금은 <strong>동결</strong>이에요. 한전이 연료비조정단가를 kWh당 +5원으로 유지하면서 1월 고지서에는 기본요금·전력량요금·기후환경요금 모두 지난해와 같은 단가가 적용돼요.</p>
+<p>도시가스도 주택용 도매요금이 20.8495원/MJ로 그대로예요. 다만 겨울철 전기·가스 요금은 단가보다 <strong>사용량과 누진 구간</strong>이 더 큰 영향을 주기 때문에, 계산 순서와 복지할인을 정확히 알아 두면 한 달에 몇만 원씩 아낄 수 있어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 2027년 1월 전기요금 — 이 순서대로 계산해요</h2>
+<p>한전 주택용 전기요금은 이용량이 속한 <strong>가장 높은 단계의 기본요금</strong> 하나에, 구간별로 나눠 계산한 전력량요금, 기후환경요금, 연료비조정요금을 더한 뒤 부가가치세와 전력산업기반기금을 붙여요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구간</th><th>기타계절(1~6월·9~12월)</th><th>하계(7~8월)</th><th>기본요금 저압/고압</th><th>전력량요금 저압/고압</th></tr></thead><tbody><tr><td>1단계</td><td>200kWh 이하</td><td>300kWh 이하</td><td>910원 / 730원</td><td>120.0원 / 105.0원</td></tr>
+<tr><td>2단계</td><td>201~400kWh</td><td>301~450kWh</td><td>1,600원 / 1,260원</td><td>214.6원 / 174.0원</td></tr>
+<tr><td>3단계</td><td>400kWh 초과</td><td>450kWh 초과</td><td>7,300원 / 6,060원</td><td>307.3원 / 242.3원</td></tr>
+<tr><td>슈퍼유저</td><td>12~2월 1,000kWh 초과분</td><td>7~8월 1,000kWh 초과분</td><td>3단계와 동일</td><td>736.2원 / 601.3원</td></tr>
+</tbody></table>
+<ol><li>기본요금 — 그달 사용량이 속한 가장 높은 단계의 금액 하나만 붙여요.</li><li>전력량요금 — 구간별 사용량 × 단가를 더해요(원 미만 절사).</li><li>기후환경요금 9.0원/kWh, 연료비조정요금 +5.0원/kWh를 더해요.</li><li>전기요금계에서 복지할인(해당 시)을 빼요.</li><li>부가가치세 10%와 전력산업기반기금 2.7%를 더하고 10원 미만은 절사해요.</li></ol>
+<p>예를 들어 주택용 저압·기타계절 350kWh라면 기본요금 1,600원, 전력량요금 5만 6,190원(200×120 + 150×214.6), 기후환경요금 3,150원, 연료비조정요금 1,750원을 더한 6만 2,690원이 전기요금계예요. 여기에 부가세 6,269원과 기금 1,690원을 붙이면 <strong>7만 640원</strong>이 나와요. 200kWh는 3만 1,220원, 500kWh는 12만 6,160원이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 겨울 누진·슈퍼유저 — 400kWh 경계가 핵심</h2>
+<p>겨울철(12~2월)에는 400kWh를 넘는 순간 단가가 120원에서 214.6원, 307.3원으로 껑충 뛰어요. 400kWh 초과 1kWh는 3단계 단가에 기후·연료비와 부가세·기금까지 붙어 약 <strong>362원</strong>이에요.</p>
+<p>1,000kWh를 넘으면 슈퍼유저 요금(저압 736.2원/kWh)이 붙어 부담이 확 커져요. 전기장판·온풍기를 오래 켜기보다 문풍지·뽁뽁이 단열과 실내 18~20℃ 유지, 필요할 때만 짧게 난방하는 편이 훨씬 경제적이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. 도시가스 난방비 — ㎥가 아니라 MJ로 계산해요</h2>
+<p>도시가스는 부피(㎥)가 아니라 열량(MJ)으로 요금을 매겨요. <strong>사용량(㎥) × 보정계수 × 평균열량(MJ/㎥) × MJ당 단가 + 기본요금</strong>을 구한 뒤 부가가치세 10%를 붙여요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>지역</th><th>주택용 단가(원/MJ)</th><th>월 기본요금</th><th>온압 보정계수</th><th>기준</th></tr></thead><tbody><tr><td>서울</td><td>22.5268</td><td>1,250원</td><td>0.9940</td><td>서울도시가스 2026.12.1. 시행분(도매 20.8495 + 소매 1.6773)</td></tr>
+<tr><td>인천</td><td>22.5084</td><td>1,000원</td><td>0.9945</td><td>인천시 안내·한국도시가스협회 2026.10.1. 기준</td></tr>
+<tr><td>경기</td><td>22.6226</td><td>1,250원</td><td>0.9945(가정)</td><td>한국도시가스협회 2026.10.1. 기준</td></tr>
+</tbody></table>
+<p>평균열량은 그달 공급된 가스의 가중평균으로 41.0~44.4MJ/㎥ 범위에서 달라져요. 인천에서 100㎥(열량 43MJ/㎥)를 쓰면 4,276MJ × 22.5084원 + 기본 1,000원 = 9만 7,254원, 여기에 부가세를 붙인 <strong>10만 6,970원</strong>이 나와요. 서울은 42.7MJ/㎥ 기준으로 10만 6,540원이에요.</p>
+<p>2027년 1월 1일 기준 가스공사 도매요금은 주택용 20.8495원/MJ(원료비 17.7120 + 공급비 3.1375)로 동결됐어요. 다만 2026년 3분기 말 민수용 미수금이 13조 8,277억 원으로 늘어 2월 이후 인상 압력은 남아 있어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 복지할인·지원제도 — 신청해야 받을 수 있어요</h2>
+<p>전기요금 복지할인은 자동으로 붙지 않아요. 한전ON 온라인 신청, 전화 123, 행정복지센터·한전 사업소 방문 중 하나로 신청해야 적용돼요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>대상</th><th>할인 방식</th><th>월 한도</th><th>여름철 한도(6~8월)</th></tr></thead><tbody><tr><td>장애인(심한 장애)·국가유공 상이자·독립유공자</td><td>정액</td><td>16,000원</td><td>20,000원</td></tr>
+<tr><td>기초생활수급(생계·의료)</td><td>정액</td><td>16,000원</td><td>20,000원</td></tr>
+<tr><td>기초생활수급(주거·교육)</td><td>정액</td><td>10,000원</td><td>12,000원</td></tr>
+<tr><td>차상위계층</td><td>정액</td><td>8,000원</td><td>10,000원</td></tr>
+<tr><td>대가족(5인 이상)·3자녀 이상·출산가구(3년 미만 영아)</td><td>30%</td><td>16,000원</td><td>변동 없음</td></tr>
+<tr><td>생명유지장치 사용 가구</td><td>30%</td><td>한도 없음</td><td>한도 없음</td></tr>
+</tbody></table>
+<p>도시가스도 사회적 배려 대상자·차상위·기초수급(주거급여)·다자녀 가구라면 공급사에 신청해 동절기 할인을 받을 수 있어요. 갑자기 난방비를 내기 어렵다면 긴급복지 연료비(10~3월, 최대 15만 원 상당)를 시·군·구(129)에 문의해 보세요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">5. 자주 묻는 질문</h2>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 2027년 1월 전기요금이 올랐나요?</p>
+<p style="margin:0 0 12px;">아니요. 한전은 2026년 4분기에 이어 2027년 1~3월 연료비조정단가를 kWh당 +5원으로 동결했어요. 기본요금·전력량요금·기후환경요금도 그대로예요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 도시가스 요금은 오르나요?</p>
+<p style="margin:0 0 12px;">2027년 1월 1일 기준 주택용 도매요금은 20.8495원/MJ로 동결됐어요. 다만 소매요금은 지역 공급사 고시에 따라 달라지니 1월 고지서의 단가를 확인하세요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 2분기 전기요금은 어떻게 되나요?</p>
+<p style="margin:0 0 12px;">2분기(4~6월) 연료비조정단가는 2027년 3월 말에 발표돼요. 상한을 ±5원에서 ±10원으로 넓히는 논의는 있었지만 확정되지 않았어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 복지할인은 언제 신청해야 하나요?</p>
+<p style="margin:0 0 12px;">해당된다면 바로 신청하는 게 좋아요. 신청 전 요금에는 반영되지 않아요. 한전ON, 전화 123, 행정복지센터에서 신청할 수 있어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 고압과 저압은 뭐가 다른가요?</p>
+<p style="margin:0 0 12px;">단독주택·다세대·빌라 등은 저압, 3,300V 이상으로 받는 단일계약 아파트는 고압이에요. 같은 사용량이면 고압이 조금 더 저렴해요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2027년 1월 1일 기준, 한국전력공사 2027년 1분기 연료비조정단가 공지(2026.12.21.)와 주택용 전력 요금표(2023.5.16. 적용), 한국가스공사 도시가스용 천연가스 도매요금(2027.1.1.), 서울도시가스 요금표(2026.12.1. 시행), 인천광역시 도시가스요금 안내, 한전ON 복지할인 안내를 확인해 정리해 봤어요. 실제 청구액은 검침 일수·계약 조건·할인·TV수신료에 따라 달라질 수 있어요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.kepco.co.kr/" target="_blank" rel="noopener noreferrer">한국전력공사</a> / <a href="https://www.kogas.or.kr/" target="_blank" rel="noopener noreferrer">한국가스공사</a> / <a href="https://online.kepco.co.kr/" target="_blank" rel="noopener noreferrer">한전ON</a></p>
+<p>한 달 사용량(kWh)을 넣어 누진 3단계 전기요금과 복지할인을 계산하고, 계량기 지침(㎥)으로 서울·인천 도시가스 난방비까지 계산해 보려면 <a href="https://mbc652-crypto.github.io/utility-bill-calc.html" target="_blank" rel="noopener noreferrer">전기요금 누진세·도시가스 난방비 계산기(2027 겨울)</a>를 이용해 보세요. 고정비와 구독료를 정리하려면 <a href="https://kmong.com/@%EB%A7%8C%EB%AC%BC%EB%B0%95%EC%82%AC%EC%A0%9C%EC%9E%90" target="_blank" rel="noopener noreferrer">크몽 ‘만물박사제자’의 2027 가계부·저축·목표 자산관리 키트(심사 중)</a>도 참고해 보세요.</p>

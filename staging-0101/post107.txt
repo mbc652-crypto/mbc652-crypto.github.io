@@ -1,0 +1,47 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>시행</strong>: 2027년 1월 1일 ~ 12월 31일(고용노동부고시 제2026-118호, 2026.12.30.).</div><div>• <strong>출산전후휴가 급여 상한</strong>: 30일 기준 <strong>225만 원</strong>(종전 220만), 90일 <strong>675만 원</strong>, 미숙아 100일 750만 원, 다태아 120일 900만 원.</div><div>• <strong>배우자·난임·유산</strong>: 배우자 출산휴가 20일 <strong>172만 2,400원</strong>, 난임치료휴가 유급 4일 34만 4,480원, 배우자 유산·사산 유급 3일 25만 8,360원.</div><div>• <strong>하한</strong>: 2027년 최저임금(시급 10,700원·월 환산 223만 6,300원). 이미 휴가 중이면 1월 1일 이후 기간부터 일할 계산.</div></blockquote>
+<p>2027년 1월 1일부터 <strong>출산전후휴가 급여 상한액</strong>이 30일 기준 220만 원에서 <strong>225만 원</strong>으로 올라요. 90일을 꽉 채우면 고용보험에서 받는 최대 금액이 660만 원에서 675만 원이 돼요.</p>
+<p>상한이 오른 이유는 2027년 최저임금 월 환산액(223만 6,300원)이 종전 상한 220만 원을 넘어서는 역전이 생겼기 때문이에요. 배우자 출산휴가와 난임치료휴가 급여도 함께 올라서, 출산을 앞둔 가정이라면 꼭 확인해 볼 부분이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 얼마나 오르나 — 2026년과 비교</h2>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>2026년</th><th>2027년</th><th>하루 단가(2027년)</th></tr></thead><tbody><tr><td>출산전후휴가 30일</td><td>220만 원</td><td>225만 원</td><td>75,000원</td></tr>
+<tr><td>출산전후휴가 90일</td><td>660만 원</td><td>675만 원</td><td>75,000원</td></tr>
+<tr><td>미숙아 출산 100일</td><td>733만 3,330원</td><td>750만 원</td><td>75,000원</td></tr>
+<tr><td>다태아 120일</td><td>880만 원</td><td>900만 원</td><td>75,000원</td></tr>
+<tr><td>배우자 출산휴가 20일</td><td>168만 4,210원</td><td>172만 2,400원</td><td>86,120원</td></tr>
+<tr><td>난임치료휴가 유급 4일</td><td>33만 6,840원</td><td>34만 4,480원</td><td>86,120원</td></tr>
+<tr><td>배우자 유산·사산휴가 유급 3일</td><td>25만 2,630원</td><td>25만 8,360원</td><td>86,120원</td></tr>
+<tr><td>예술인·노무제공자 출산급여 30일</td><td>220만 원</td><td>225만 원</td><td>75,000원</td></tr>
+</tbody></table>
+<p>출산전후휴가 급여는 휴가를 시작한 날의 통상임금 100%를 상한과 하한 안에서 지급해요. 통상임금이 상한보다 적으면 통상임금만큼만 받고, 하한은 휴가를 시작한 날의 최저임금이에요.</p>
+<p>이미 휴가 중이라면 2027년 1월 1일 이후 기간부터 새 상한으로 일할 계산해요. 예를 들어 2026년 12월 15일에 90일 휴가를 시작했다면 12월 15~31일은 하루 7만 3,333원, 2027년 1월 1일부터 73일은 하루 7만 5,000원이 상한이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 누가 주나 — 회사 규모에 따라 달라요</h2>
+<p>같은 출산휴가라도 회사가 <strong>우선지원대상기업</strong>인지 <strong>대규모기업</strong>인지에 따라 고용보험이 지급하는 기간이 달라요. 근로기준법은 최초 60일(다태아 75일)을 유급으로 정하고, 고용보험법 제76조는 우선지원대상기업이 아니면 그 이후 기간만 지급해요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>처음 60일(다태아 75일)</th><th>이후 30일(미숙아 40일·다태아 45일)</th></tr></thead><tbody><tr><td>우선지원대상기업</td><td>고용보험에서 상한까지 지급(통상임금이 상한을 넘으면 차액은 회사)</td><td>고용보험에서 상한까지 지급, 회사 차액 의무 없음</td></tr>
+<tr><td>대규모기업</td><td>회사가 통상임금 전액 지급(고용보험 급여 없음)</td><td>고용보험에서 상한까지 지급(최대 225만 원, 다태아 337만 5,000원)</td></tr>
+<tr><td>배우자 출산휴가 20일</td><td>우선지원대상기업은 고용보험 지급</td><td>대규모기업은 회사가 유급 20일 지급</td></tr>
+</tbody></table>
+<p>정부에서 받을 수 있는 최대 금액은 우선지원대상기업이 90일 기준 675만 원, 다태아 120일 기준 900만 원이에요. 대규모기업은 정부 지급분이 30일 최대 225만 원, 다태아는 45일 최대 337만 5,000원이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. 예시 — 통상임금 월 300만 원이면</h2>
+<p>통상임금이 월 300만 원이고 2027년에 90일 출산전후휴가를 시작했다고 해 볼게요. 우선지원대상기업은 처음 60일 동안 고용보험에서 450만 원, 회사에서 차액 150만 원을 받고, 마지막 30일은 고용보험에서 225만 원을 받아 합계 <strong>825만 원</strong>이에요.</p>
+<p>대규모기업은 처음 60일을 회사가 통상임금 600만 원으로 주고, 마지막 30일은 고용보험에서 225만 원을 받아 역시 825만 원이에요. 받는 총액은 같지만 돈이 나오는 곳이 달라요.</p>
+<ul><li>마지막 30일은 법정 유급 기간이 아니라서 통상임금이 300만 원이어도 고용보험 상한인 225만 원까지만 나와요. 취업규칙에서 차액을 더 주는 회사도 있어요.</li><li>통상임금이 월 225만 원 이하라면 상한에 걸리지 않아 통상임금 그대로 받아요.</li><li>난임치료휴가는 연간 6일 중 유급 4일, 배우자 유산·사산휴가는 유급 3일분이 급여 대상이에요.</li></ul>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 신청 방법과 준비물</h2>
+<ol><li>휴가가 끝난 날부터 12개월 안에 고용24 온라인 또는 관할 고용센터에서 급여를 신청해요.</li><li>출산전후휴가 확인서, 통상임금 증명서류, 급여대장, 본인 명의 통장 사본을 준비해요.</li><li>우선지원대상기업 여부는 고용24 마이페이지나 인사 담당자, 고용센터(1350)로 확인해요.</li><li>휴가 중 해가 바뀌면 1월 1일 이후 기간에 대해 새 상한이 자동으로 일할 적용돼요.</li></ol>
+<p>출산을 앞두고 출산·육아용품을 준비한다면, 미리 무료입장을 신청해 두면 입장료 없이 한자리에서 브랜드를 비교할 수 있어요. 아래 함께 보는 서비스에서 확인해 보세요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">5. 자주 묻는 질문</h2>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 2027년 상한은 언제까지 적용되나요?</p>
+<p style="margin:0 0 12px;">2027년 1월 1일부터 12월 31일까지 적용돼요. 2028년 상한은 다시 고시돼요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 12월에 휴가를 시작했는데 1월부터 새 상한이 적용되나요?</p>
+<p style="margin:0 0 12px;">네. 시행 당시 이미 급여 지급기간 중이면 시행 이후부터 새 상한으로 일할 계산해요. 따로 신청할 것은 없어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 통상임금이 상한보다 많으면 초과분은 못 받나요?</p>
+<p style="margin:0 0 12px;">우선지원대상기업은 처음 60일 차액을 회사가 줘야 하지만, 마지막 30일은 회사가 차액을 줄 의무가 없어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 배우자 출산휴가 20일도 오르나요?</p>
+<p style="margin:0 0 12px;">네. 20일 기준 168만 4,210원에서 172만 2,400원으로 올라요. 우선지원대상기업은 고용보험에서 지급해요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 최저임금을 받는 근로자도 상한이 적용되나요?</p>
+<p style="margin:0 0 12px;">하한이 휴가 시작일의 최저임금이에요. 통상임금이 최저임금보다 낮으면 최저임금을 기준으로 계산해요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2027년 1월 1일 기준, 고용노동부고시 제2026-118호(출산전후휴가 급여등 상한액 고시, 2026.12.30.)·제2026-119호·제2026-120호, 고용보험법 제76조, 근로기준법 제74조, 고용노동부 「2027년부터 이렇게 달라집니다」, 고용24 안내를 확인해 정리해 봤어요. 실제 지급액은 고용센터 심사와 회사 규모에 따라 달라질 수 있어요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.moel.go.kr/" target="_blank" rel="noopener noreferrer">고용노동부</a> / <a href="https://www.work24.go.kr/" target="_blank" rel="noopener noreferrer">고용24</a> / <a href="https://www.law.go.kr/" target="_blank" rel="noopener noreferrer">국가법령정보센터</a></p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">👶 함께 보면 좋은 서비스</h2>
+<p>출산·육아용품을 오프라인에서 직접 비교하고 싶다면, 2027년 1월 28일부터 31일까지 수원메쎄에서 열리는 <strong>수원 코베 베이비페어</strong> 무료입장을 미리 신청해 보세요. 200여 개 브랜드가 한자리에 모여요. <a href="https://poery.me/t8hh4bd2mc" target="_blank" rel="sponsored noopener noreferrer">수원 코베 베이비페어 무료입장 신청하기</a></p>
+<p style="font-size:13px;color:#64748b;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>

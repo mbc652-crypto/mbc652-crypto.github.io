@@ -1,0 +1,37 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>2027년 신규 가입</strong>: <strong>3만 5,000명</strong>(정부안 2만 명 → 국회 예산 확정 3만 5,000명, 172억 원 증액).</div><div>• <strong>지원 구조</strong>: 본인 월 10만~50만 원 저축 + 정부 <strong>월 30만 원 정액</strong> → 3년 만기 기본 <strong>1,440만 원</strong> + 이자.</div><div>• <strong>가입 요건</strong>(2026년 기준): 만 15~39세, 근로·사업소득 월 10만 원 이상, 가구 소득인정액 기준 중위소득 50% 이하.</div><div>• <strong>일정</strong>: 2027년 모집 일정과 세부 기준은 <strong>2027년 1분기</strong> 공고 예정.</div></blockquote>
+<p>2027년 <strong>청년내일저축계좌</strong> 신규 가입 인원이 3만 5,000명으로 늘어나요. 일하는 저소득 청년이 매달 10만 원을 저축하면 정부가 30만 원을 더해 3년 뒤 1,440만 원의 목돈을 만들 수 있는 사업이에요.</p>
+<p>2026년 모집에서는 약 2만 4,145명을 선발했으니, 2027년에는 1만 명 넘게 더 많은 청년이 혜택을 받게 돼요. 다만 모집 일정과 세부 기준은 아직 공고 전이라, 확인해 둘 내용을 정리해 드릴게요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 2027년 달라지는 점 — 3만 5,000명으로 확대</h2>
+<p>국회는 2026년 12월 2일 본회의에서 2027년도 예산을 의결하면서 청년내일저축계좌 신규 가입 인원을 정부안 2만 명에서 <strong>3만 5,000명</strong>으로 늘렸어요. 증액분 172억 원은 대부분 가입 확대에 쓰여요.</p>
+<p>2026년에는 5월에 약 20일간 신청을 받아 2만 4,145명을 선발했어요. 2027년 모집 일정과 선발 규모는 보건복지부가 2027년 1분기에 공고할 예정이에요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 가입 조건 — 세 가지를 모두 채워야 해요</h2>
+<p>가입 자격은 연령, 근로 소득, 가구 소득인정액 세 가지를 모두 충족해야 해요. 아래는 2026년 모집 기준이므로 2027년 공고에서 다시 확인해야 해요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>항목</th><th>2026년 모집 기준</th><th>확인할 점</th></tr></thead><tbody><tr><td>연령</td><td>신청 당시 만 15~39세</td><td>2027년 공고에서 확인</td></tr>
+<tr><td>근로·사업소득</td><td>월 10만 원 이상</td><td>아르바이트·사업소득도 인정, 소득 증빙 필요</td></tr>
+<tr><td>가구 소득</td><td>가구 소득인정액 기준 중위소득 50% 이하</td><td>재산 환산액 포함, 2027년 1인 가구 50% 기준 월 136만 8,021원 선</td></tr>
+<tr><td>중복 제한</td><td>지자체 유사 자산형성사업 참여 중이면 제한</td><td>서울시 희망두배청년통장 등</td></tr>
+</tbody></table>
+<p>2026년부터는 기준 중위소득 50%를 넘고 100% 이하인 청년은 <strong>청년미래적금</strong>으로 지원 체계가 나뉘었어요. 내 소득 구간이 어디에 속하는지에 따라 신청할 수 있는 상품이 달라져요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. 적립 구조 — 3년 뒤 얼마가 되나요</h2>
+<p>저축 금액은 월 10만 원부터 최대 50만 원까지 1만 원 단위로 정할 수 있어요. 정부 지원금은 내가 얼마를 넣는지와 관계없이 <strong>매월 30만 원 정액</strong>으로 적립돼요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>월 납입액</th><th>3년 본인 저축</th><th>3년 정부 지원금</th><th>3년 원금 합계</th></tr></thead><tbody><tr><td>최소 납입</td><td>10만 원</td><td>360만 원</td><td>1,080만 원</td><td>1,440만 원</td></tr>
+<tr><td>최대 납입</td><td>50만 원</td><td>1,800만 원</td><td>1,080만 원</td><td>2,880만 원</td></tr>
+</tbody></table>
+<p>매월 적립 실적은 전월 23일부터 당월 22일까지 입금된 금액을 기준으로 인정돼요. 만기 때 정부 지원금을 받으려면 근로활동과 저축을 이어가고, 자립역량교육 10시간 이수와 자금사용계획서 제출 같은 요건을 충족해야 해요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 신청 방법과 준비물</h2>
+<ol><li>복지로 홈페이지의 자산형성지원 모의계산으로 내 소득인정액과 가입 가능 여부를 먼저 확인해요.</li><li>2027년 1분기 모집 공고가 나오면 신청 기간과 제출서류를 확인해요.</li><li>복지로 온라인 신청 또는 주소지 읍·면·동 행정복지센터 방문으로 신청해요.</li><li>근로·사업소득 증빙서류와 가구 소득·재산 관련 서류를 준비해 제출해요.</li></ol>
+<p>목표 금액을 정해 매월 얼마를 모아야 하는지, 세후 이자를 붙이면 만기에 얼마가 되는지 계산해 보려면 <a href="https://mbc652-crypto.github.io/savings-interest-calc.html" target="_blank" rel="noopener noreferrer">예금·적금 만기 이자·세후 수령액 계산기(2027)</a>를 이용해 보세요. 가계부와 저축 목표 관리는 <a href="https://kmong.com/@%EB%A7%8C%EB%AC%BC%EB%B0%95%EC%82%AC%EC%A0%9C%EC%9E%90" target="_blank" rel="noopener noreferrer">크몽 ‘만물박사제자’의 2027 가계부·저축·목표 자산관리 키트(심사 중)</a>에서도 확인할 수 있어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">5. 자주 묻는 질문</h2>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 2027년 모집은 언제 시작하나요?</p>
+<p style="margin:0 0 12px;">아직 공고되지 않았어요. 보건복지부가 2027년 1분기에 가입 일정 등을 안내할 예정이에요. 2026년에는 5월에 접수했어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 월 10만 원만 넣어도 정부 지원금 30만 원을 다 받나요?</p>
+<p style="margin:0 0 12px;">네. 정부 지원금은 본인 납입액과 관계없이 매월 30만 원 정액으로 적립돼요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 중위소득 50%~100% 구간이면 어떻게 되나요?</p>
+<p style="margin:0 0 12px;">이 구간 청년은 청년내일저축계좌 대신 청년미래적금으로 지원 체계가 나뉘어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 지자체 통장에 가입되어 있으면요?</p>
+<p style="margin:0 0 12px;">서울시 희망두배청년통장 등 유사한 자산형성사업에 참여 중이면 중복 가입이 제한될 수 있어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 만기 때 지원금을 다 받으려면요?</p>
+<p style="margin:0 0 12px;">근로활동과 저축을 이어가고 자립역량교육 10시간 이수, 자금사용계획서 제출 등 요건을 충족해야 해요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2027년 1월 1일 기준, 보건복지부 2027년도 예산 확정 자료(2026.12.3.), 기획예산처 2027년 예산 국회 의결(2026.12.2.), 재정경제부 「2027년부터 이렇게 달라집니다」(2026.12.31.), 2026년 청년내일저축계좌 모집 안내를 확인해 정리해 봤어요. 2027년 모집 일정과 세부 조건은 공고에서 최종 확인해 주세요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.mohw.go.kr/" target="_blank" rel="noopener noreferrer">보건복지부</a> / <a href="https://www.bokjiro.go.kr/" target="_blank" rel="noopener noreferrer">복지로</a> / <a href="https://www.moef.go.kr/" target="_blank" rel="noopener noreferrer">재정경제부</a></p>

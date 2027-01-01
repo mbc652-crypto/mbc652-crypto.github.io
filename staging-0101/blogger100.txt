@@ -1,0 +1,89 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 1월 1일 이후 새로 취득·임차하는 업무용 승용차는 전기·수소차 연 1,000만 원, 그 밖의 차 연 700만 원의 감가상각비 한도가 적용됩니다. 2026년까지 산 차는 종전 800만 원 한도가 유지됩니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 업무용 승용차 감가상각비 한도 2027</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>전기·수소차</strong>: 연 1,000만 원(종전 800만)</li>
+<li><strong>그 밖의 차</strong>(휘발유·경유·하이브리드): 연 700만 원(종전 800만)</li>
+<li><strong>적용 시점</strong>: 2027.1.1. 이후 취득·임차분부터, 2026년 차량은 800만 원 유지</li>
+<li><strong>대상</strong>: 법인, 복식부기의무 개인사업자(간편장부대상 제외)</li>
+<li><strong>별도 한도</strong>: 관련비용 연 1,500만 원(운행기록부 미작성 시)</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b100-1">차종별 한도와 적용 시점</a></li>
+<li><a href="#b100-2">관련비용·감가상각 구조</a></li>
+<li><a href="#b100-3">렌트·리스 계산 예시</a></li>
+<li><a href="#b100-4">사업자 체크포인트</a></li>
+<li><a href="#b100-5">FAQ</a></li>
+</ul>
+<h2 id="b100-1" style="text-align:left;margin-top:28px;">① 차종별 한도 — 언제 샀는지가 기준입니다</h2>
+<p style="text-align:left;">2026년 12월 22일 공포된 소득세법(법률 제22151호)과 법인세법(법률 제22148호)은 업무용승용차 감가상각비 한도를 차종별로 나눴습니다. 전기·수소차는 800만 원에서 1,000만 원으로, 그 밖의 차는 800만 원에서 700만 원으로 바뀝니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>취득·임차 시점</th><th>전기·수소차</th><th>그 밖의 차</th></tr>
+</thead>
+<tbody>
+<tr><td>2026. 12. 31.까지</td><td>연 800만 원</td><td>연 800만 원</td></tr>
+<tr><td>2027. 1. 1.부터</td><td>연 1,000만 원</td><td>연 700만 원</td></tr>
+<tr><td>부동산임대업 주업 법인 등</td><td>연 400만 원</td><td>연 400만 원</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">부칙 제19조에는 시행 전에 취득하거나 임차한 차량은 종전 규정에 따른다는 경과조치가 있습니다. 한도는 차를 산 날이나 빌린 날로 정해지고 나중에 바뀌지 않으므로, 2026년에 산 차는 앞으로도 800만 원 한도입니다.</p>
+<p style="text-align:left;">적용 대상은 법인과 복식부기의무 개인사업자입니다. 간편장부대상 개인사업자는 이 한도의 적용을 받지 않습니다. 경차(1,000cc 미만), 9인승 이상 승합차, 화물차, 운수업·렌터카업·자동차판매업에 직접 쓰는 차는 업무용승용차에서 제외됩니다.</p>
+<h2 id="b100-2" style="text-align:left;margin-top:28px;">② 관련비용 1,500만 원과 감가상각비 한도</h2>
+<p style="text-align:left;">업무용승용차 관련비용에는 감가상각비뿐 아니라 유류비, 보험료, 수리비, 자동차세, 통행료 등이 모두 들어갑니다. 운행기록부를 쓰지 않으면 차 한 대당 연 1,500만 원까지만 업무용으로 인정되고, 그중 감가상각비 상당액이 차종별 한도를 넘으면 초과분은 다음 해로 이월됩니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구입·임차 방식</th><th>감가상각비 상당액</th></tr>
+</thead>
+<tbody>
+<tr><td>구매(할부 포함)</td><td>취득가액 5년 정액법</td></tr>
+<tr><td>리스</td><td>리스료 − 보험료 − 자동차세 − 수선유지비(수선유지비는 (리스료−보험료−자동차세)의 7%)</td></tr>
+<tr><td>렌트</td><td>렌트료의 70%</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">운행기록부를 쓰면 1,500만 원 한도 없이 업무사용비율만큼 인정받을 수 있습니다. 운행기록부 작성 여부가 실제 비용 인정액을 크게 가르는 이유입니다.</p>
+<h2 id="b100-3" style="text-align:left;margin-top:28px;">③ 월 렌트료 200만 원 계산 예시</h2>
+<p style="text-align:left;">월 렌트료 200만 원(연 2,400만 원)인 차를 1년 내내 업무용으로 쓰고 운행기록부를 작성해 업무사용비율 100%를 인정받았다고 가정해 보겠습니다. 렌트료의 70%인 1,680만 원이 감가상각비 상당액입니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>감가상각비 인정</th><th>당해 비용 인정액</th><th>이월액</th></tr>
+</thead>
+<tbody>
+<tr><td>2026년 이전 임차(한도 800만)</td><td>800만 원</td><td>1,520만 원</td><td>880만 원</td></tr>
+<tr><td>2027년 전기·수소차(한도 1,000만)</td><td>1,000만 원</td><td>1,720만 원</td><td>680만 원</td></tr>
+<tr><td>2027년 그 밖의 차(한도 700만)</td><td>700만 원</td><td>1,420만 원</td><td>980만 원</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">운행기록부를 쓰지 않으면 관련비용이 연 1,500만 원으로 제한되어, 2027년 전기차는 1,450만 원, 그 밖의 차는 1,150만 원까지만 비용으로 인정됩니다.</p>
+<ol style="text-align:left;">
+<li>2027년에 차를 구입·임차할 계획이라면 전기·수소차인지, 하이브리드인지 먼저 확인합니다.</li>
+<li>계약일과 등록·인도일을 확인해 취득 시점이 2027년인지 확인합니다.</li>
+<li>운행기록부를 작성해 업무사용비율을 입증할 준비를 합니다.</li>
+<li>복식부기의무자는 업무용승용차 관련비용 명세서를 제출합니다.</li>
+</ol>
+<h2 id="b100-4" style="text-align:left;margin-top:28px;">④ 사업자 체크포인트</h2>
+<ul style="text-align:left;">
+<li><strong>하이브리드</strong>는 “그 밖의 차”에 들어가 2027년 취득·임차 시 연 700만 원 한도입니다.</li>
+<li><strong>2026년 취득 차량</strong>은 800만 원 한도가 계속 유지되므로, 2027년 구입과 세부담이 달라질 수 있습니다.</li>
+<li><strong>부동산임대업 주업 법인</strong> 등은 차종과 관계없이 400만 원 한도가 유지됩니다.</li>
+<li><strong>이월액</strong>은 차를 팔거나 계약이 끝난 뒤에도 일정 기간 비용으로 인정되므로, 처분 시점도 함께 검토합니다.</li>
+</ul>
+<h2 id="b100-5" style="text-align:left;margin-top:28px;">⑤ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 2026년에 산 전기차는 1,000만 원 한도를 받나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 2027년 1월 1일 이후 새로 취득·임차한 차부터 적용됩니다. 2026년 차량은 800만 원 한도입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 하이브리드는 어느 쪽인가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 그 밖의 차에 들어가 2027년 취득·임차 시 연 700만 원 한도입니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 한도를 넘은 금액은 없어지나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 다음 해로 이월되어 나중에 비용으로 인정됩니다. 다만 그해 비용은 줄어듭니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 운행기록부가 꼭 필요한가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 없어도 연 1,500만 원까지는 인정되지만, 있으면 한도 없이 업무사용비율만큼 인정받아 유리합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 간편장부 사업자도 적용되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 간편장부대상 개인사업자는 이 한도의 적용 대상이 아닙니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2027년 1월 1일 기준, 소득세법 제33조의2와 부칙 제19조(법률 제22151호), 법인세법 제27조의2(법률 제22148호), 재정경제부 「2027년부터 이렇게 달라집니다」, 국세청 안내를 확인해 정리했습니다. 세부 적용은 사업 형태와 차량 사용 방식에 따라 달라질 수 있습니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.law.go.kr/" rel="noopener noreferrer" target="_blank">국가법령정보센터</a> / <a href="https://www.nts.go.kr/" rel="noopener noreferrer" target="_blank">국세청</a> / <a href="https://www.moef.go.kr/" rel="noopener noreferrer" target="_blank">재정경제부</a></p>
+<p style="text-align:left;">자동차세 연납과 취득세, 유류비·정기검사까지 10년 유지비를 계산하려면 <a href="https://mbc652-crypto.github.io/car-cost-calc.html" target="_blank" rel="noopener noreferrer">자동차세 연납·취득세·10년 유지비 계산기</a>를 이용해 보세요. 사업 경비 정리는 <a href="https://kmong.com/@%EB%A7%8C%EB%AC%BC%EB%B0%95%EC%82%AC%EC%A0%9C%EC%9E%90" target="_blank" rel="noopener noreferrer">크몽 ‘만물박사제자’</a>의 키트에서도 확인할 수 있습니다.</p>
+</div>
