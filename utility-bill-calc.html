@@ -615,6 +615,8 @@ table.sched td.r{text-align:right}
   function fl(n){ return Math.floor(n + 1e-9); }
   function fl10(n){ return Math.floor(n / 10 + 1e-9) * 10; }
   function ro(n){ return Math.round(n + 1e-9); }
+  function n1(n){ return (Math.round(n * 10) / 10).toFixed(1).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function n2(n){ return (Math.round(n * 100) / 100).toFixed(2); }
 
   /* ── 전기요금 ── */
   function elecCalc(o){
@@ -757,31 +759,31 @@ table.sched td.r{text-align:right}
     var reg = str("gs_region");
     var regName = (REGION[reg] ? REGION[reg].name : "직접 입력");
     setText("gs_big", wonW(g.total));
-    setText("gs_big_sub", regName + " · " + (mode === "mj" ? (won(g.mj) + "MJ 직접 입력") : (won(g.m3) + "㎥ → " + (Math.round(g.mj * 10) / 10) + "MJ")) + " · 단가 " + g.unit + "원/MJ · 기본요금 " + wonW(g.base));
+    setText("gs_big_sub", regName + " · " + (mode === "mj" ? (won(g.mj) + "MJ 직접 입력") : (won(g.m3) + "㎥ → " + n1(g.mj) + "MJ")) + " · 단가 " + g.unit + "원/MJ · 기본요금 " + wonW(g.base));
     if (mode === "mj"){
       setText("gs_r_vol", "— (사용열량 직접 입력)");
       setText("gs_r_corr", "—");
-      setText("gs_r_mj", (Math.round(g.mj * 10) / 10) + "MJ");
+      setText("gs_r_mj", n1(g.mj) + "MJ");
     } else if (mode === "meter"){
       setText("gs_r_vol", won(Math.max(0, num("gs_curr") - num("gs_prev"))) + "㎥ (지침 " + won(num("gs_curr")) + " − " + won(num("gs_prev")) + ")");
-      setText("gs_r_corr", (Math.round(g.corrM3 * 100) / 100) + "㎥ × " + g.corr);
-      setText("gs_r_mj", (Math.round(g.mj * 10) / 10) + "MJ (" + (Math.round(g.mjPerM3 * 100) / 100) + "MJ/㎥)");
+      setText("gs_r_corr", n2(g.corrM3) + "㎥ × " + g.corr.toFixed(4));
+      setText("gs_r_mj", n1(g.mj) + "MJ (" + n2(g.mjPerM3) + "MJ/㎥)");
     } else {
       setText("gs_r_vol", won(g.m3) + "㎥");
-      setText("gs_r_corr", (Math.round(g.corrM3 * 100) / 100) + "㎥ (× " + g.corr + ")");
-      setText("gs_r_mj", (Math.round(g.mj * 10) / 10) + "MJ (" + (Math.round(g.mjPerM3 * 100) / 100) + "MJ/㎥)");
+      setText("gs_r_corr", n2(g.corrM3) + "㎥ (× " + g.corr.toFixed(4) + ")");
+      setText("gs_r_mj", n1(g.mj) + "MJ (" + n2(g.mjPerM3) + "MJ/㎥)");
     }
-    setText("gs_r_usage", wonW(g.usage) + " (" + (Math.round(g.mj * 10) / 10) + "MJ × " + g.unit + "원)");
+    setText("gs_r_usage", wonW(g.usage) + " (" + n1(g.mj) + "MJ × " + g.unit + "원)");
     setText("gs_r_base", wonW(g.base));
     setText("gs_r_supply", wonW(g.supply));
     setText("gs_r_vat", "− " + wonW(g.vat) + " (10%)");
     setText("gs_r_total", wonW(g.total));
-    setText("gs_r_per", g.m3 > 0 ? (Math.round(g.perM3) + "원/㎥") : "—");
+    setText("gs_r_per", g.m3 > 0 ? (won(Math.round(g.perM3)) + "원/㎥") : "—");
 
     var notes = [];
     notes.push("산식: (기본요금 + 사용량 × 온압보정계수 × 평균열량 × MJ당 단가) × 1.1(부가가치세) → 10원 미만 절사. 도시가스는 전기요금과 달리 누진 구간이 없습니다.");
     if (mode !== "mj"){
-      notes.push("사용열량 = " + won(g.m3) + "㎥ × " + g.corr + " × " + g.heat + "MJ/㎥ = " + (Math.round(g.mj * 100) / 100) + "MJ. 사용요금 = " + (Math.round(g.mj * 100) / 100) + "MJ × " + g.unit + "원 = " + wonW(g.usage) + " (원 미만 절사).");
+      notes.push("사용열량 = " + won(g.m3) + "㎥ × " + g.corr.toFixed(4) + " × " + g.heat + "MJ/㎥ = " + n2(g.mj) + "MJ. 사용요금 = " + n2(g.mj) + "MJ × " + g.unit + "원 = " + wonW(g.usage) + " (원 미만 절사).");
       notes.push("공급가액 = " + won(g.usage) + " + 기본요금 " + won(g.base) + " = " + wonW(g.supply) + " · 부가세 = " + wonW(g.vat) + " · 청구 예상액 = " + wonW(g.total) + ".");
     } else {
       notes.push("입력한 사용열량 " + won(g.mj) + "MJ × " + g.unit + "원 = " + wonW(g.usage) + " + 기본요금 " + won(g.base) + " + 부가세 " + wonW(g.vat) + " = " + wonW(g.total) + ".");
@@ -800,8 +802,8 @@ table.sched td.r{text-align:right}
         var v = vols[i];
         var s = gasCalc({ mode: "vol", vol: v, corr: REGION.seoul.corr, heat: g.heat, unit: REGION.seoul.unit, base: REGION.seoul.base });
         var c = gasCalc({ mode: "vol", vol: v, corr: REGION.incheon.corr, heat: g.heat, unit: REGION.incheon.unit, base: REGION.incheon.base });
-        var mjTxt = Math.round(v * REGION.seoul.corr * g.heat);
-        html += "<tr><td class=\"r\">" + v + "㎥</td><td class=\"r\">" + won(mjTxt) + "MJ</td><td class=\"r\">" + won(s.total) + "원</td><td class=\"r\">" + won(c.total) + "원</td></tr>";
+        var mjTxt = v * REGION.seoul.corr * g.heat;
+        html += "<tr><td class=\"r\">" + v + "㎥</td><td class=\"r\">" + won(Math.round(mjTxt)) + "MJ</td><td class=\"r\">" + won(s.total) + "원</td><td class=\"r\">" + won(c.total) + "원</td></tr>";
       }
       tb.innerHTML = html;
     }
