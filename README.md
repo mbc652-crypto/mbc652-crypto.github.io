@@ -4,6 +4,8 @@
 
 ## 페이지
 - `index.html` — 메인 허브 (도구 소개, 준비 중인 도구, 이용 안내)
+- `savings-interest-calc.html` — 예금·적금 만기 이자·세후 수령액 계산기 (단리·월복리·일반과세 15.4%·상호금융 세금우대 9.5%/1.4%·비과세종합저축 0% 5,000만·목표 금액 역산·풍차돌리기 vs 일시 예치·2027 절세 계좌 비교)
+- `utility-bill-calc.html` — 전기요금 누진세·도시가스 난방비 계산기 (주택용 저압/고압 누진 3단계·기후환경요금 9원·연료비조정 +5원 2027년 1분기 동결·부가세 10%·전력산업기반기금 2.7%·슈퍼유저·복지할인 30%·서울 22.5268/인천 22.5084원/MJ)
 - `year-end-tax-calc.html` — 2027 연말정산(2026년 귀속) 환급금 계산기 (근로소득공제 5구간·인적공제·4대보험·신용카드 등 소득공제 자녀 수별 한도 350/400만·연금계좌 900만·월세 17%/15%·자녀세액공제 25/55/95만·근로소득세액공제 한도·지방소득세 10%)
 - `dividend-tax-calc.html` — 금융소득종합과세·배당세 계산기 (2,000만원 기준·비교과세 ①②·배당가산율 10%→11%·배당세액공제·해외 배당 15% 외국납부세액공제·건강보험 피부양자·소득월액보험료)
 - `capital-gains-calc.html` — 부동산 양도소득세 계산기 (1세대 1주택 비과세 12억·고가주택 과세비율·장특공 표1/표2 최대 80%·다주택 중과 완화 2026~2029·기본공제 2,500만·지방소득세 10%·예정/확정신고 기한)
@@ -28,6 +30,8 @@
 
 ## 주소
 - https://mbc652-crypto.github.io/
+- https://mbc652-crypto.github.io/savings-interest-calc.html
+- https://mbc652-crypto.github.io/utility-bill-calc.html
 - https://mbc652-crypto.github.io/year-end-tax-calc.html
 - https://mbc652-crypto.github.io/dividend-tax-calc.html
 - https://mbc652-crypto.github.io/capital-gains-calc.html
