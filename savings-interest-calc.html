@@ -551,7 +551,7 @@ table.sched td.r{text-align:right}
       <li>조세특례제한법 제88조의2(비과세종합저축), 제89조의3(상호금융 세금우대), 제91조의18(ISA), 제91조의29(생산적금융 ISA) — 2027.1.1. 시행 법령</li>
       <li>금융감독원 금융상품통합비교공시 '절세금융상품' — 비과세종합저축 5,000만원·조합 예탁금 3,000만원 한도</li>
       <li>재정경제부 「2027년부터 이렇게 달라집니다」(2026.12.31.) — 생산적금융 ISA·예금자보호 1억원</li>
-      <li>2027년 1월 1일 금융감독원 공시 금리(1금융권 최고 연 4.25% · 저축은행 최고 연 4.20%)·각 은행 적금 약정이율</li>
+      <li>금융감독원 금융상품한눈에 정기예금·적금 금리 공시 · 각 은행 약정이율(우대금리 조건 포함)</li>
       <li>금융보안원·은행연합회 안내 — 정기예금·적금 단리 이자 산식, 이자 지급 시 원천징수</li>
     </ol>
     <p style="font-size:12px;color:var(--ink-3);margin-top:8px">※ 이 페이지는 참고용 계산 도구이며 금융·세무 자문이 아닙니다. 실제 이자·세금은 가입 상품의 약정이율, 우대금리 조건, 중도해지 이율, 금융사의 끝수 처리에 따라 달라집니다. 기준일 2027-01-01.</p>
@@ -627,6 +627,7 @@ table.sched td.r{text-align:right}
   function wonW(n){ return won(n) + "원"; }
   function fl(n){ return Math.floor(n + 1e-9); }
   function ro(n){ return Math.round(n + 1e-9); }
+  function pct(r){ return Math.round(r * 10000) / 100; }
 
   function taxRateOf(type, custom){
     if (type === "custom"){ return Math.max(0, Math.min(50, +custom || 0)) / 100; }
@@ -798,7 +799,7 @@ table.sched td.r{text-align:right}
       setText("sv_r_detail", d.months + "개월 " + (str("sv_method") === "monthly" ? "월복리" : "단리") + " · 연 " + (Math.round(d.rate * 10000) / 100) + "%");
       if (schedWrap && schedWrap.style) schedWrap.style.display = "none";
       var notes = [];
-      notes.push("정기예금 단리 이자 = 원금 × 연이율 × (개월 ÷ 12) = " + won(d.principal) + " × " + (d.rate * 100) + "% × " + d.months + "/12 = " + wonW(d.interest) + ". 원 미만은 절사했습니다.");
+      notes.push("정기예금 단리 이자 = 원금 × 연이율 × (개월 ÷ 12) = " + won(d.principal) + " × " + pct(d.rate) + "% × " + d.months + "/12 = " + wonW(d.interest) + ". 원 미만은 절사했습니다.");
       if (str("sv_method") === "monthly") notes.push("월복리 이자 = 원금 × ((1 + 연이율 ÷ 12)^개월 − 1) = " + won(d.principal) + " × ((1 + " + (Math.round(d.rate / 12 * 1000000) / 10000) + "%)^" + d.months + " − 1) = " + wonW(d.interest) + ".");
       notes.push("세금 = 세전 이자 × " + (Math.round(d.taxRate * 1000) / 10) + "% = " + wonW(d.tax) + " (원 단위 절사). 실제 금융사는 이자 지급 시 원천징수합니다.");
       if (str("sv_tax") === "general") notes.push("일반과세 15.4% = 소득세 14% + 지방소득세 1.4%. 이자·배당 합계가 연 2,000만원을 넘으면 종합과세 대상이 됩니다.");
@@ -833,7 +834,7 @@ table.sched td.r{text-align:right}
       tb.innerHTML = html;
     }
     var n2 = [];
-    n2.push("정기적금 단리 이자 = 월 납입액 × 연이율 ÷ 12 × (개월 × (개월 + 1) ÷ 2) = " + won(r.monthly) + " × " + (r.rate * 100) + "% ÷ 12 × " + (r.months + "×" + (r.months + 1) + "÷2 = " + (r.months * (r.months + 1) / 2)) + " = " + wonW(r.interest) + ".");
+    n2.push("정기적금 단리 이자 = 월 납입액 × 연이율 ÷ 12 × (개월 × (개월 + 1) ÷ 2) = " + won(r.monthly) + " × " + pct(r.rate) + "% ÷ 12 × " + (r.months + "×" + (r.months + 1) + "÷2 = " + (r.months * (r.months + 1) / 2)) + " = " + wonW(r.interest) + ".");
     if (str("sv_method") === "monthly") n2.push("월복리 적금 이자 = 회차별 월 납입액 × ((1 + 연이율 ÷ 12)^예치개월 − 1)의 합계입니다(첫 회차 " + r.months + "개월 ~ 마지막 회차 1개월).");
     n2.push("세금 = 세전 이자 × " + (Math.round(r.taxRate * 1000) / 10) + "% = " + wonW(r.tax) + ". 만기 수령액 = 납입 원금 " + wonW(r.principal) + " + 세후 이자 " + wonW(r.netInterest) + " = " + wonW(r.maturity) + ".");
     n2.push("'총 납입 원금 대비 세후 이자'는 납입 원금 전체로 나눈 값이라 연환산 수익률보다 낮게 보입니다(평균 예치 기간이 절반 정도이기 때문).");
@@ -904,8 +905,8 @@ table.sched td.r{text-align:right}
       tb.innerHTML = html;
     }
     var notes = [];
-    notes.push("풍차돌리기 1년차 세전 이자 = 월 납입액 × 연이율 ÷ 12 × (12 + 11 + … + 1) = " + won(w.monthly) + " × " + (w.rate * 100) + "% ÷ 12 × 78 = " + wonW(w.wmInterest) + ". 1호는 12개월, 12호는 1개월치 이자만 1년차에 붙습니다.");
-    notes.push("일시 예치 세전 이자 = " + won(w.total) + " × " + (w.rate * 100) + "% = " + wonW(w.lumpInterest) + ". 같은 총액·같은 금리라면 1년차에는 일시 예치가 " + wonW(w.diff) + " 더 많습니다(풍차돌리기 " + (Math.round(w.ratio * 10) / 10) + "%).");
+    notes.push("풍차돌리기 1년차 세전 이자 = 월 납입액 × 연이율 ÷ 12 × (12 + 11 + … + 1) = " + won(w.monthly) + " × " + pct(w.rate) + "% ÷ 12 × 78 = " + wonW(w.wmInterest) + " (회차별 원 단위 절사). 1호는 12개월, 12호는 1개월치 이자만 1년차에 붙습니다.");
+    notes.push("일시 예치 세전 이자 = " + won(w.total) + " × " + pct(w.rate) + "% = " + wonW(w.lumpInterest) + ". 같은 총액·같은 금리라면 1년차에는 일시 예치가 " + wonW(w.diff) + " 더 많습니다(풍차돌리기 " + (Math.round(w.ratio * 10) / 10) + "%).");
     notes.push("풍차돌리기의 장점은 수익이 아니라 현금 흐름입니다. 12개월차부터 매달 원금 " + wonW(w.monthly) + " + 세후 이자가 만기되어 목돈 없이도 매월 쓸 수 있는 돈이 생기고, 만기금을 다시 예치하거나 다른 목표에 배분하기 쉬워집니다.");
     notes.push("표의 '만기 수령액'은 각 호가 12개월을 꽉 채웠을 때(만기 시점) 받는 금액입니다. 만기 시점은 1호 12개월차, 12호 23개월차입니다.");
     notes.push("중도해지하면 약정금리보다 낮은 이율이 적용되므로 12개월을 채울 수 있는 자금만 넣으세요.");
@@ -921,7 +922,7 @@ table.sched td.r{text-align:right}
       for (var k = 0; k < c.rows.length; k++){
         var r = c.rows[k];
         var save = (r.save > 0) ? ("+" + won(r.save) + "원") : (r.save < 0 ? ("−" + won(-r.save) + "원") : "기준");
-        html += "<tr><td class=\"l\"><b>" + r.name + "</b></td><td>" + r.rateTxt + "</td><td>−" + won(r.tax) + "원</td><td><b>" + won(r.net) + "원</b></td><td>" + save + "</td></tr>";
+        html += "<tr><td class=\"l\"><b>" + r.name + "</b></td><td>" + r.rateTxt + "</td><td>" + (r.tax > 0 ? ("−" + won(r.tax) + "원") : "0원") + "</td><td><b>" + won(r.net) + "원</b></td><td>" + save + "</td></tr>";
       }
       tb.innerHTML = html;
     }
