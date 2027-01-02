@@ -1,0 +1,74 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 1월 1일 이후 국내에서 지출한 게임콘텐츠 제작비는 중소기업에 10% 세액공제가 적용됩니다. 게임이 처음 이용자에게 제공된 과세연도의 소득세·법인세에서 공제하며, 적용 기한은 2029년 말까지입니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027년 게임콘텐츠 제작비 세액공제</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>시행</strong>: 2027. 1. 1. 이후 지출 제작비(조세특례제한법 제7조의3 신설)</li>
+<li><strong>대상</strong>: 조세특례제한법상 중소기업</li>
+<li><strong>공제율</strong>: 국내 게임콘텐츠 제작비의 10%</li>
+<li><strong>기한</strong>: 2027. 1. 1. ~ 2029. 12. 31.</li>
+<li><strong>제외</strong>: 라이브 서비스 업데이트·유지보수, 중견·대기업, 2026년 이전 지출</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b114-1">대상 기업과 공제율</a></li>
+<li><a href="#b114-2">적용 시점과 제외 비용</a></li>
+<li><a href="#b114-3">영상·웹툰 공제와 비교</a></li>
+<li><a href="#b114-4">준비 절차</a></li>
+<li><a href="#b114-5">FAQ</a></li>
+</ul>
+<h2 id="b114-1" style="text-align:left;margin-top:28px;">① 대상 기업과 공제율</h2>
+<p style="text-align:left;">2026년 12월 2일 국회 본회의를 통과한 조세특례제한법 개정안은 제7조의3을 신설해 게임콘텐츠 제작비용 세액공제를 도입했습니다. 대상은 조세특례제한법상 중소기업이고, 자산총액 5,000억 원 이상이거나 대기업집단 계열사인 기업은 제외됩니다.</p>
+<p style="text-align:left;">공제율은 국내에서 발생한 게임콘텐츠 제작비의 10%입니다. 제작비 20억 원을 투입한 중소 게임사는 납부할 세금에서 2억 원을 공제받습니다. 국내 게임 제작비의 약 62%가 인건비인 만큼 개발 인력 유지에 도움이 됩니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>내용</th></tr>
+</thead>
+<tbody>
+<tr><td>대상</td><td>조세특례제한법상 중소기업</td></tr>
+<tr><td>공제율</td><td>국내 게임콘텐츠 제작비의 10%</td></tr>
+<tr><td>적용 기한</td><td>2027. 1. 1. ~ 2029. 12. 31. 지출분</td></tr>
+<tr><td>공제 시기</td><td>게임이 처음 이용자에게 제공된 과세연도</td></tr>
+<tr><td>미사용 공제액</td><td>최대 10년 이월</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">중소기업 기준을 벗어나도 일반 기업은 5년, 상장사는 7년 동안 중소기업에 준하는 세제 혜택이 유지됩니다. 다만 대기업 자회사 편입, 중소기업이 아닌 기업과의 합병 등에서는 유예가 적용되지 않을 수 있습니다.</p>
+<h2 id="b114-2" style="text-align:left;margin-top:28px;">② 적용 시점과 제외 비용</h2>
+<p style="text-align:left;">공제는 2027년 1월 1일 이후 발생한 제작비부터 적용됩니다. 2026년까지 지출한 비용은 대상이 아니고, 이미 개발 중인 게임도 2027년 이후 지출분은 포함됩니다. 출시 이후 업데이트·유지보수 등 라이브 서비스 비용은 제외됩니다.</p>
+<p style="text-align:left;">실제 공제는 게임이 처음 이용자에게 제공된 과세연도의 소득세·법인세 신고 때 이뤄집니다. 12월 결산법인은 2027 사업연도 제작비를 2028년 3월 법인세 신고에서 처음 공제받습니다. 인건비·외주 제작비·게임 엔진 이용료 중 인정 범위는 시행령에서 정해집니다.</p>
+<h3 style="text-align:left;margin-top:20px;">연구·인력개발비 세액공제와 중복 불가</h3>
+<p style="text-align:left;">연구·인력개발비 세액공제와 같은 비용에 중복 적용되지 않으므로 유리한 방식을 선택해야 합니다. 콘텐츠진흥원 조사에서 국내 게임 제작·배급업체 1,398곳 중 연구·인력개발비 세액공제를 받은 기업은 2.1%에 그쳐, 제작비 세액공제의 활용 여지가 큽니다.</p>
+<h2 id="b114-3" style="text-align:left;margin-top:28px;">③ 영상·웹툰 공제와 비교</h2>
+<p style="text-align:left;">영상콘텐츠와 웹툰은 중소기업에 15%의 공제율을 적용하고 중견·대기업도 지원합니다. 게임은 중소기업에 10%만 적용돼 업계에서 형평성 논란이 제기됐습니다.</p>
+<p style="text-align:left;">업계는 라이브 서비스 단계 제작비 포함, 공제율 상향, 중견·대기업 확대를 2027년 세법 개정 논의에서 다시 요구할 예정입니다. 당장은 중소기업 10%와 이월 10년이 적용됩니다.</p>
+<ul style="text-align:left;">
+<li>중소기업 여부는 자산총액과 대기업집단 계열 여부로 판단합니다.</li>
+<li>출시 연도와 회계연도를 확인해야 공제 시점을 놓치지 않습니다.</li>
+<li>인건비·외주비·엔진 이용료 증빙을 프로젝트별로 정리해 두세요.</li>
+<li>적자라 세금이 없으면 공제액을 이월해 다음 과세연도에 사용할 수 있습니다.</li>
+</ul>
+<h2 id="b114-4" style="text-align:left;margin-top:28px;">④ 준비 절차</h2>
+<p style="text-align:left;">제작비 지출 증빙과 게임 출시 시점을 확인할 수 있는 자료를 준비합니다. 프로젝트별로 인건비·외주용역비·소프트웨어 이용료를 구분해 기록하면 시행령 확정 뒤 적용이 수월합니다.</p>
+<ol style="text-align:left;">
+<li>중소기업 요건과 대기업집단 계열 여부를 확인합니다.</li>
+<li>2027년 1월 1일 이후 국내에서 지출한 제작비를 프로젝트별로 구분해 기록합니다.</li>
+<li>게임 출시 연도와 서비스 개시 자료를 보관해 공제 시점을 확인합니다.</li>
+<li>연구·인력개발비 세액공제와 비교해 유리한 방식을 선택하고 세금 신고 때 공제신청서를 제출합니다.</li>
+</ol>
+<p style="text-align:left;">게임사 대표·프리랜서 개발자는 종합소득세와 부가가치세도 함께 챙겨야 합니다. <a href="https://mbc652-crypto.github.io/income-tax-calc.html" target="_blank" rel="noopener noreferrer">2027 종합소득세 계산기(2026년 귀속)</a>, <a href="https://mbc652-crypto.github.io/vat-calc.html" target="_blank" rel="noopener noreferrer">부가가치세·간이과세자 세액 계산기</a>를 이용해 보세요.</p>
+<h2 id="b114-5" style="text-align:left;margin-top:28px;">⑤ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 2026년 제작비도 공제되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 2027년 1월 1일 이후 국내에서 발생한 제작비부터 적용됩니다. 개발 중이던 게임도 2027년 이후 지출분은 포함됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 공제는 언제 받나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 게임이 처음 이용자에게 제공된 과세연도의 소득세·법인세에서 공제합니다. 12월 결산법인은 이듬해 3월 법인세 신고 때 반영됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 중견·대기업도 받나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 중소기업만 대상입니다. 중소기업을 벗어나도 5년(상장사 7년) 유예는 적용됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 업데이트 비용도 되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 아니요. 출시 후 라이브 서비스 단계의 업데이트·유지보수 비용은 제외됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 연구개발 세액공제와 함께 받을 수 있나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 같은 비용에 중복 적용되지 않아 둘 중 유리한 방식을 선택해야 합니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2027년 1월 2일 기준, 조세특례제한법 제7조의3 신설(2026.12.22. 공포)과 재정경제부 「2027년부터 이렇게 달라집니다」, 게임업계 보도를 확인해 정리했습니다. 공제 대상 제작비의 구체적 범위는 시행령에서 확정됩니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.law.go.kr/" rel="noopener noreferrer" target="_blank">국가법령정보센터</a> / <a href="https://www.moef.go.kr/" rel="noopener noreferrer" target="_blank">기획재정부</a> / <a href="https://www.kocca.kr/" rel="noopener noreferrer" target="_blank">콘텐츠진흥원</a></p>
+</div>

@@ -1,0 +1,80 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 1월부터 DSR 소득산정 기준이 바뀝니다. 모든 소득에서 전년 대비 소득상승률이 20%를 넘으면 최근 2개년 평균, 30%를 넘으면 최근 3개년 평균소득으로 인정합니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027년 DSR 소득산정 개편</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>시행</strong>: 2027년 1월(금융위 2026.8.13. 대책)</li>
+<li><strong>원칙</strong>: 최근 1개년 소득</li>
+<li><strong>상승률 20% 초과</strong>: 최근 2개년 평균소득</li>
+<li><strong>상승률 30% 초과</strong>: 최근 3개년 평균소득</li>
+<li><strong>소득 감소 시</strong>: 최근 1개년 소득</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b110-1">DSR의 기본 구조</a></li>
+<li><a href="#b110-2">소득상승률 20%·30% 계산 예시</a></li>
+<li><a href="#b110-3">영향받는 사람과 주의사항</a></li>
+<li><a href="#b110-4">대출 한도 확인 절차</a></li>
+<li><a href="#b110-5">FAQ</a></li>
+</ul>
+<h2 id="b110-1" style="text-align:left;margin-top:28px;">① DSR의 기본 구조 — 연소득 대비 원리금</h2>
+<p style="text-align:left;">DSR은 연소득에서 매년 갚아야 하는 모든 금융권 대출의 원리금이 차지하는 비율입니다. 은행권은 통상 40%를 적용합니다. 연봉 5,000만 원이면 연간 원리금 상환액이 2,000만 원을 넘지 않아야 합니다.</p>
+<p style="text-align:left;">신용대출·자동차대출·신용카드 할부도 모두 합산되고, 수도권·규제지역 주택담보대출에는 스트레스 금리 3.0%포인트가 더해집니다. 여기에 2027년부터는 인정소득을 얼마로 잡느냐 하는 소득산정 기준이 한 번 더 바뀝니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>현행(2026년)</th><th>2027년 1월부터</th></tr>
+</thead>
+<tbody>
+<tr><td>근로소득</td><td>최근 1개년 소득(변동률 무관)</td><td>1개년, 상승률 20% 초과 시 2개년, 30% 초과 시 3개년 평균</td></tr>
+<tr><td>근로소득 외</td><td>1개년, 2개년 변동률 20% 초과 시 2개년 평균</td><td>모든 소득에 20%·30% 기준 적용</td></tr>
+<tr><td>소득 감소</td><td>최근 1개년 소득</td><td>최근 1개년 소득</td></tr>
+</tbody>
+</table>
+<h2 id="b110-2" style="text-align:left;margin-top:28px;">② 소득상승률 20%·30% — 대출 한도는 얼마나 달라지나</h2>
+<p style="text-align:left;">2024년 4,000만 원, 2025년 4,500만 원, 2026년 6,500만 원을 번 직장인을 예로 들어 보겠습니다. 상승률이 44.4%로 30%를 넘어서 2027년에는 최근 3개년 평균인 5,000만 원만 인정됩니다.</p>
+<p style="text-align:left;">연 4% 변동금리·30년 만기 원리금균등 주택담보대출, DSR 40%, 스트레스 금리 +3%p 기준으로 대출 한도는 3억 2,567만 원에서 2억 5,051만 원으로 약 7,516만 원 줄어듭니다(LTV 등 다른 규제 미적용).</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>구분</th><th>현행</th><th>2027년</th></tr>
+</thead>
+<tbody>
+<tr><td>인정소득</td><td>6,500만 원</td><td>5,000만 원(3년 평균)</td></tr>
+<tr><td>연 원리금 한도(DSR 40%)</td><td>2,600만 원</td><td>2,000만 원</td></tr>
+<tr><td>주담대 한도</td><td>3억 2,567만 원</td><td>2억 5,051만 원</td></tr>
+<tr><td>차이</td><td>—</td><td>-7,516만 원</td></tr>
+</tbody>
+</table>
+<p style="text-align:left;">매년 1억 원을 버는 직장인이 성과급 5,000만 원을 받아 1억 5,000만 원이 됐다면 상승률 50%로 3년 평균 1억 1,667만 원이 인정됩니다. 인정소득이 약 3,333만 원 줄어듭니다. 반대로 소득이 줄어든 경우는 최근 1개년 소득만 반영해 현재 상환능력 기준으로 심사합니다.</p>
+<h2 id="b110-3" style="text-align:left;margin-top:28px;">③ 영향받는 사람과 주의사항</h2>
+<p style="text-align:left;">성과급·상여금이 큰 직장인이 대표적입니다. 성과급이 평소보다 크게 늘어난 해에는 DSR 소득이 평균으로 낮아져 대출 한도가 줄어듭니다. 프리랜서·사업자도 사업소득·기타소득이 전년보다 20% 넘게 늘면 평균으로 계산되므로 예외가 아닙니다.</p>
+<ul style="text-align:left;">
+<li>소득상승률은 직전 연도와 비교합니다. 2년 전보다 올랐어도 직전 연도와 비슷하면 1개년 소득이 인정됩니다.</li>
+<li>부동산·주식 처분이익 같은 일시적 자산 이익은 소득으로 인정되지 않습니다.</li>
+<li>금융회사 전산개발 일정에 따라 실제 적용 시점이 다를 수 있습니다.</li>
+<li>DSR 외에 LTV·DTI·스트레스 DSR도 함께 적용됩니다.</li>
+</ul>
+<h2 id="b110-4" style="text-align:left;margin-top:28px;">④ 대출 한도 확인 절차</h2>
+<p style="text-align:left;">최근 3년 소득금액증명원이나 근로소득 원천징수영수증으로 상승률을 먼저 계산해 보세요. 상승률이 20%를 넘으면 2년 평균, 30%를 넘으면 3년 평균으로 인정소득을 계산합니다.</p>
+<ol style="text-align:left;">
+<li>최근 3년 소득을 확인해 직전 연도 대비 상승률을 계산합니다.</li>
+<li>20% 초과는 2년 평균, 30% 초과는 3년 평균으로 인정소득을 구합니다.</li>
+<li>인정소득의 40%를 연 원리금 한도로 두고 스트레스 금리를 더한 금리로 대출 한도를 계산합니다.</li>
+<li>신용대출·카드 할부 등 다른 부채 원리금을 합쳐 총 DSR이 40%를 넘지 않는지 확인합니다.</li>
+</ol>
+<p style="text-align:left;">금리와 기간을 넣어 월 상환액·총 이자와 스트레스 DSR 3단계 기준 예상 한도를 계산하려면 <a href="https://mbc652-crypto.github.io/loan-calc.html" target="_blank" rel="noopener noreferrer">대출 이자·DSR 한도 계산기</a>를 이용해 보세요. 전월세 계약 전 점검은 <a href="https://mbc652-crypto.github.io/jeonse-rent-check.html" target="_blank" rel="noopener noreferrer">전월세 안전 점검·중개보수 계산기</a>에서 확인할 수 있습니다.</p>
+<h2 id="b110-5" style="text-align:left;margin-top:28px;">⑤ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 2027년 1월 1일부터 적용되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 금융위원회 대책은 2027년 1월 시행을 목표로 시행세칙 개정과 전산개발을 거쳐 적용됩니다. 금융회사별 적용 시점이 다를 수 있어 대출 전 확인이 필요합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 성과급이 크면 대출 한도가 꼭 줄어드나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 전년 대비 소득상승률이 20%를 넘을 때만 평균소득으로 계산합니다. 상승률이 20% 이하이면 최근 1개년 소득이 인정됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 소득이 줄었을 때는요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 최근 1개년 소득을 적용해 현재 상환능력을 기준으로 보수적으로 심사합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 신용대출도 DSR에 포함되나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 신용대출·자동차대출·신용카드 할부 등 모든 금융권 대출 원리금이 합산됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 내 DSR은 어떻게 확인하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 은행 상담이나 대출 계산기에서 연소득과 기존 부채·금리·기간을 넣어 확인할 수 있습니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2027년 1월 2일 기준, 금융위원회 「부동산 시장 안정을 위한 금융 종합대책」(2026.8.13.)과 정책브리핑 보도(2026.8.14.)를 확인해 정리했습니다. 대출 한도 예시는 DSR 40%와 스트레스 금리 +3%p만 반영한 값이며, 실제 한도는 LTV·DTI·은행 심사에 따라 달라집니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.fsc.go.kr/" rel="noopener noreferrer" target="_blank">금융위원회</a> / <a href="https://www.korea.kr/" rel="noopener noreferrer" target="_blank">정책브리핑</a> / <a href="https://www.fss.or.kr/" rel="noopener noreferrer" target="_blank">금융감독원</a></p>
+</div>

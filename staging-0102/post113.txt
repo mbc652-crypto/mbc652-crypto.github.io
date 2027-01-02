@@ -1,0 +1,45 @@
+<blockquote style="border-left:4px solid #2f7de1;background:#f4f8fd;padding:12px 16px;margin:16px 0;"><div style="font-weight:700;"><strong>📌 한눈에 보는 핵심 요약</strong></div><div>• <strong>시행</strong>: 2027년 1월 1일부터 새로 수술을 받거나 골절이 생긴 환자는 도수치료 인정 횟수를 <strong>연 1회 다시 산정</strong>해 연 최대 <strong>48회</strong>까지 받아요.</div><div>• <strong>6세 미만 사경</strong>: 도수치료 인정 횟수가 연 24회에서 <strong>48회</strong>로 늘어나요.</div><div>• <strong>가격·본인부담</strong>: 관리급여 도수치료는 전국 동일 <strong>1회 43,850원</strong>(30분), 본인부담률 <strong>95%</strong>로 약 <strong>4만 1,660원</strong>이에요.</div><div>• <strong>기본 횟수</strong>: 주 2회, 연 15회(수술·골절로 관절 구축·강직이 뚜렷하면 최대 24회), 1일 1회예요.</div></blockquote>
+<p>2026년 7월 1일부터 도수치료는 관리급여로 바뀌어 가격이 1회 43,850원으로 표준화되고, 보험 적용 횟수도 주 2회·연 15회로 제한됐어요. 그런데 수술이나 골절로 치료가 더 필요한데도 횟수 제한에 걸리는 경우가 많아, 2027년 1월 1일부터 급여기준이 보완됐어요.</p>
+<p>보건복지부가 2026년 12월 30일 발표한 개선안을 기준으로, 달라지는 횟수와 본인부담, 실손보험 적용, 놓치기 쉬운 조건을 정리해 드릴게요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">1. 무엇이 달라지나 — 수술·골절 48회, 사경 48회</h2>
+<p>가장 큰 변화는 <strong>새로운 수술·골절 환자</strong>의 횟수예요. 기존 인정 횟수를 모두 써도 새 수술이나 골절로 추가 치료가 필요하면 <strong>연 1회에 한해</strong> 인정 횟수를 다시 계산해, 의사의 의학적 판단에 따라 <strong>연 최대 48회</strong>까지 관리급여 적용을 받을 수 있어요.</p>
+<p>다시 산정한 인정 횟수에도 관리급여 수가(43,850원)가 그대로 적용돼요. 예를 들어 2027년에 이미 도수치료를 15회 받은 뒤 낙상으로 골절이 생겼다면, 다시 산정된 횟수만큼 추가로 보험 적용을 받을 수 있어요. 수술이나 골절이 없으면 횟수를 다시 산정할 수 없어요.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:14px;"><thead><tr><th>구분</th><th>기존(2026년 7월~)</th><th>2027년 1월 1일부터</th></tr></thead><tbody><tr><td>기본 인정 횟수</td><td>주 2회, 연 15회(1일 1회)</td><td>그대로</td></tr>
+<tr><td>관절 구축·강직 시</td><td>의사 판단으로 9회 추가, 연 최대 24회</td><td>그대로</td></tr>
+<tr><td>새 수술·골절</td><td>횟수 재산정 없음</td><td>연 1회 다시 산정, 의사 판단으로 연 최대 48회</td></tr>
+<tr><td>6세 미만 사경</td><td>연 최대 24회</td><td>연 최대 48회(24회 추가 인정)</td></tr>
+<tr><td>재활기능치료 병행</td><td>중복 산정 제한</td><td>마비 환자 등 이동·보행이 어려우면 중복 산정 가능</td></tr>
+<tr><td>수가</td><td>1회 43,850원(본인부담 95%)</td><td>2027년에도 43,850원 동일(종별 가산 없음)</td></tr>
+</tbody></table>
+<p>6세 미만 사경(영유아의 머리가 한쪽으로 기울고 턱이 반대 방향으로 향하는 자세) 환자는 기존 24회에서 48회로 늘었어요. 기존 24회를 넘겨 치료가 필요한 경우 24회를 추가로 인정받아요.</p>
+<p>또 마비 환자 등이 근골격계 통증이나 관절 구축·강직으로 이동·보행이 어려운 경우에는 도수치료와 <strong>재활기능치료를 중복 산정</strong>할 수 있게 됐어요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">2. 가격과 본인부담 — 1회 약 4만 1,660원</h2>
+<p>관리급여 도수치료는 전국 의료기관에서 <strong>1회 30분 기준 43,850원</strong>으로 같아요. 기존 비급여 때 1회 평균 약 11만 원이던 가격이 표준화된 거예요. 본인부담률은 <strong>95%</strong>라 환자가 내는 금액은 1회 약 <strong>4만 1,660원</strong>이에요(43,850원 × 95% = 41,657.5원).</p>
+<p>관리급여에는 의료기관 종별 가산이나 야간·공휴 가산이 붙지 않아요. 건강보험 의료급여·차상위계층 환자도 별도 감면 없이 95%가 적용돼요. 2027년 환산지수가 바뀌어도 43,850원은 그대로 유지돼요.</p>
+<p>48회를 모두 받으면 환자 부담은 48 × 4만 1,660원 ≈ <strong>200만 원</strong> 수준이에요. 실손보험이 있는 경우에는 관리급여 조건을 충족하면 실손보험으로 보장받을 수 있으니, 가입한 실손보험의 도수치료 특약 한도를 함께 확인해 보세요.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">3. 놓치기 쉬운 조건 — 기본물리치료·대상 질환·횟수 계산</h2>
+<p>도수치료를 급여로 받으려면 원칙적으로 그 전에 <strong>기본물리치료·단순재활치료를 2주(14일) 이상, 4회 이상</strong> 먼저 받아야 해요. 다만 소아사경처럼 조기 치료가 필요한 경우는 의사의 판단으로 다른 치료 없이 바로 도수치료를 받을 수 있어요.</p>
+<p>급여 대상은 요통, 관절 구축, 척추관 협착증 등 <strong>기능이상과 통증이 지속되는 근골격계 질환</strong>이에요. 피로 회복이나 체형 교정 목적의 도수치료는 건강보험과 실손보험 모두 적용되지 않고 전액 본인부담이에요.</p>
+<ul><li>인정 횟수는 1일 1회예요. 같은 날 허리와 목을 함께 받아도 1회만 산정돼요.</li><li>주 2회 기준은 월요일~일요일이고, 연간 기준은 회계연도(1월 1일~12월 31일)예요.</li><li>인정 횟수를 넘기면 건강보험·실손보험 적용 없이 100% 본인부담으로 계속 받을 수는 있어요.</li><li>도수치료 기록과 치료효과 평가가 의무라, 치료 전 상병명과 처방 내용을 확인해 두면 좋아요.</li></ul>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">4. 신청·확인 방법 — 병원에서 이렇게 확인하세요</h2>
+<p>도수치료는 환자가 따로 신청서를 낼 필요 없이, 의료기관이 도수치료관리시스템이나 심평원 포털에서 환자의 연간 이용 횟수를 확인한 뒤 청구해요. 새 수술·골절로 횟수를 다시 산정할 때도 별도 절차 없이 의사가 판단해 시스템에 사유를 제출해요.</p>
+<ol><li>진료 전에 의사에게 통증 부위와 병력을 말하고, 도수치료가 급여 대상 질환인지 확인해요.</li><li>2026년 7월 이후 도수치료를 받은 적이 있다면 그 횟수를 병원에 알려 주세요. 관리시스템에 기록돼 있어요.</li><li>2027년에 수술을 받았거나 골절이 생겼다면 횟수 재산정이 가능한지 의사에게 물어보세요. 연 1회만 가능해요.</li><li>치료 후에는 진료비 영수증과 진료 기록을 받아 두고, 실손보험 청구 때 이용하세요.</li></ol>
+<p>병원비·건강보험 본인부담과 함께 챙겨 볼 만한 <a href="https://mbc652-crypto.github.io/health-dependent-calc.html" target="_blank" rel="noopener noreferrer">건강보험 피부양자·임의계속가입 계산기</a>와 <a href="https://mbc652-crypto.github.io/baby-fund-calc.html" target="_blank" rel="noopener noreferrer">출산·육아 지원금 계산기</a>도 무료로 이용해 볼 수 있어요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">💙 함께 보면 좋은 서비스</h2>
+<p>허리·관절 치료를 챙기다 보면 부모님 건강도 함께 신경 쓰게 되죠. 부모님께 안부 전화는 드렸는지, 건강은 잘 챙겨드리고 있는지 살펴 주는 <strong>메디케어</strong> 서비스예요. <a href="https://poery.me/t8hh4beab1" target="_blank" rel="sponsored noopener noreferrer">메디케어 서비스 살펴보기</a></p>
+<p style="font-size:13px;color:#64748b;">이 포스팅은 제휴 마케팅 활동의 일환으로, 소문내기 활동을 하면서 해당 광고업체로부터 경제적 대가를 받기로 하였으며, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<h2 style="margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #e9edf2;">5. 자주 묻는 질문</h2>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 2027년에 수술을 받으면 도수치료를 몇 회까지 받나요?</p>
+<p style="margin:0 0 12px;">새 수술·골절로 추가 치료가 필요하면 연 1회에 한해 횟수를 다시 산정해, 의사 판단으로 연 최대 48회까지 관리급여 적용을 받을 수 있어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 6세 미만 사경은 몇 회까지 되나요?</p>
+<p style="margin:0 0 12px;">기존 연 24회에서 연 최대 48회로 늘어나요. 24회를 넘겨 치료가 필요하면 24회를 추가로 인정받아요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 도수치료 1회 본인부담은 얼마인가요?</p>
+<p style="margin:0 0 12px;">수가 43,850원의 95%인 약 4만 1,660원이에요. 실손보험 가입자는 조건을 충족하면 실손보험으로 보장받을 수 있어요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 횟수를 넘겨서도 치료받을 수 있나요?</p>
+<p style="margin:0 0 12px;">네. 다만 인정 횟수를 넘는 치료는 건강보험·실손보험 적용 없이 100% 본인부담이에요.</p>
+<p style="font-weight:700;margin:14px 0 4px;">Q. 피로회복·체형교정 도수치료도 보험이 되나요?</p>
+<p style="margin:0 0 12px;">아니요. 질환 치료가 아닌 피로회복·체형교정 목적은 건강보험과 실손보험 모두 적용되지 않아요.</p>
+<hr style="border:0;border-top:1px solid #e3e6ea;margin:24px 0;">
+<p>※ 2027년 1월 2일 기준, 보건복지부 보도참고자료(2026.12.30.) 「도수치료 관리급여 기준 개선, 새로운 수술·골절 시 연간 횟수 재산정」, 건강보험심사평가원 도수치료 관리급여 기준 질의응답(2026.6.29.), 국민건강보험법 시행령 제18조의4를 확인해 정리해 봤어요. 실제 급여 적용은 의사의 판단과 심평원 기준에 따라 달라질 수 있어요.</p>
+<p><strong>공식 출처</strong>: <a href="https://www.mohw.go.kr/" target="_blank" rel="noopener noreferrer">보건복지부</a> / <a href="https://www.hira.or.kr/" target="_blank" rel="noopener noreferrer">건강보험심사평가원</a> / <a href="https://www.korea.kr/" target="_blank" rel="noopener noreferrer">정책브리핑</a></p>

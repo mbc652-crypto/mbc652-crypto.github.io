@@ -1,0 +1,71 @@
+<div style="text-align:left;">
+<p style="text-align:left;">2027년 1월부터 6~12세 아동의 아이돌봄서비스 정부지원 비율이 5~10%p 올라 미취학 아동과 같은 15~85%가 됩니다. 돌봄수당은 시간당 1만 2,790원에서 1만 3,430원으로 5% 인상됩니다.</p>
+<blockquote style="text-align:left;font-style:normal;font-size:15px;font-weight:400;color:#1f2937;font-family:inherit;border-left:4px solid #2f7de1;background:#f4f8fd;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0;">
+<p style="text-align:left;margin:0 0 8px;"><strong>📋 요약 카드 — 2027년 아이돌봄서비스 개선</strong></p>
+<ul style="text-align:left;margin:0;padding-left:20px;">
+<li><strong>시행</strong>: 2027년 1월(성평등가족부 2026.12.30. 발표)</li>
+<li><strong>6~12세 지원 비율</strong>: 75% 이하 85%, 75~120% 60%, 120~150% 30%, 150~250% 15%</li>
+<li><strong>돌봄수당</strong>: 시간당 12,790원 → 13,430원(5% 인상)</li>
+<li><strong>소득판정</strong>: 건강보험료 → 소득·재산 38개 항목 조사</li>
+<li><strong>대상</strong>: 돌봄 공백 가정의 12세 이하 자녀, 기준 중위소득 250% 이하</li>
+</ul>
+</blockquote>
+<p style="text-align:left;"><strong>빠른 목차</strong></p>
+<ul style="text-align:left;">
+<li><a href="#b113-1">6~12세 지원 비율</a></li>
+<li><a href="#b113-2">돌봄수당과 기관 지원</a></li>
+<li><a href="#b113-3">소득판정 방식 개선</a></li>
+<li><a href="#b113-4">신청 절차</a></li>
+<li><a href="#b113-5">FAQ</a></li>
+</ul>
+<h2 id="b113-1" style="text-align:left;margin-top:28px;">① 6~12세 지원 비율 — 미취학 아동과 동일</h2>
+<p style="text-align:left;">그동안 아이돌봄서비스는 같은 소득 수준이라도 자녀가 초등학생(6~12세)이면 미취학 아동보다 정부지원 비율이 낮았습니다. 2027년부터는 6~12세 아동의 지원 비율을 5~10%포인트 높여 0~5세와 같은 수준으로 맞춥니다.</p>
+<p style="text-align:left;">이에 따라 기준 중위소득 250% 이하 가정은 자녀 연령과 관계없이 소득 수준에 따라 이용요금의 15~85%를 지원받습니다. 250%를 넘는 가정은 정부지원 대상이 아닙니다.</p>
+<table border="1" cellspacing="0" cellpadding="6" style="text-align:left;border-collapse:collapse;width:100%;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;"><th>기준 중위소득</th><th>기존(6~12세)</th><th>2027년(전 연령 공통)</th></tr>
+</thead>
+<tbody>
+<tr><td>75% 이하</td><td>80%</td><td>85%</td></tr>
+<tr><td>75% 초과~120% 이하</td><td>50%</td><td>60%</td></tr>
+<tr><td>120% 초과~150% 이하</td><td>25%</td><td>30%</td></tr>
+<tr><td>150% 초과~250% 이하</td><td>10%</td><td>15%</td></tr>
+</tbody>
+</table>
+<h3 style="text-align:left;margin-top:20px;">이용요금 계산 예시</h3>
+<p style="text-align:left;">기준 중위소득 100% 가구가 초등학생 자녀에게 시간당 1만 3,430원인 아이돌봄서비스를 1시간 이용하면, 기존에는 50%(6,715원)를 지원받았지만 2027년에는 60%(8,058원)를 지원받아 본인부담이 약 5,372원으로 줄어듭니다.</p>
+<h2 id="b113-2" style="text-align:left;margin-top:28px;">② 돌봄수당과 기관 지원</h2>
+<p style="text-align:left;">돌봄인력 처우 개선을 위해 기본 이용요금(돌봄수당)이 시간당 1만 2,790원에서 1만 3,430원으로 5% 인상됩니다. 아이돌봄사를 100명 이상 채용한 기관에는 추가 인력을, 200명 이상 채용한 기관에는 관리 인력을 배치합니다.</p>
+<p style="text-align:left;">경력 있는 아이돌봄사가 신규 아이돌봄사의 현장 적응을 돕는 멘토 아이돌봄사 제도도 새로 도입됩니다. 보수교육 과정을 내실 있게 운영하고 광역지원센터 중심으로 모니터링 체계도 강화합니다.</p>
+<h2 id="b113-3" style="text-align:left;margin-top:28px;">③ 소득판정 방식 — 38개 항목 조사</h2>
+<p style="text-align:left;">기존에는 건강보험료를 기준으로 소득 수준을 판정했습니다. 직장가입자는 재산소득 등이 반영되지 않고 지역가입자는 소득과 재산이 모두 반영돼 형평성 문제가 있었습니다. 2027년부터는 근로소득, 사업소득, 주택 등 소득·재산 관련 38개 항목을 조사하는 방식으로 바뀝니다.</p>
+<ul style="text-align:left;">
+<li>아이돌봄서비스는 돌봄 공백이 있는 가정의 12세 이하 자녀에게 아이돌봄사가 방문해 돌봄을 제공하는 사업입니다.</li>
+<li>정부지원 여부는 매년 소득·재산 조사 결과에 따라 결정되므로 매년 확인해야 합니다.</li>
+<li>지원 비율은 가구 소득과 이용 유형(시간제·종일제)에 따라 달라집니다.</li>
+<li>정부지원 대상이 아니어도 전액 본인부담으로 서비스를 이용할 수 있습니다.</li>
+</ul>
+<h2 id="b113-4" style="text-align:left;margin-top:28px;">④ 신청 절차</h2>
+<p style="text-align:left;">복지로 누리집·앱이나 주소지 읍·면·동 행정복지센터, 아이돌봄지원센터(가족센터)에서 신청합니다. 소득·재산 조사를 거쳐 정부지원 대상으로 선정되면 지원금이 적용됩니다.</p>
+<ol style="text-align:left;">
+<li>복지로 또는 관할 아이돌봄지원센터에서 회원가입 후 자녀 정보와 돌봄 시간을 입력합니다.</li>
+<li>소득·재산 정보 제공 동의를 하고 정부지원 대상 여부를 확인합니다.</li>
+<li>선정되면 아이돌봄사와 일정을 조율해 서비스를 이용하고 본인부담금을 냅니다.</li>
+<li>이용 중 소득·재산 변동이 있으면 센터에 알려 지원 비율을 다시 확인합니다.</li>
+</ol>
+<p style="text-align:left;">출산·육아 지원금을 함께 확인하려면 <a href="https://mbc652-crypto.github.io/baby-fund-calc.html" target="_blank" rel="noopener noreferrer">출산·육아 지원금 계산기</a>에서 첫만남이용권·부모급여·아동수당·육아휴직급여·2027 아이맞이지원금을 계산해 보세요. 다른 계산기는 <a href="https://mbc652-crypto.github.io/" target="_blank" rel="noopener noreferrer">데일리픽 유틸리티 허브</a>에 있습니다.</p>
+<h2 id="b113-5" style="text-align:left;margin-top:28px;">⑤ 자주 묻는 질문</h2>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 초등학생 자녀도 정부지원을 받나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 네. 2027년부터 6~12세 지원 비율이 5~10%p 올라 미취학 아동과 같은 15~85%가 됩니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 소득 기준은 얼마인가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 기준 중위소득 250% 이하 가정이 대상입니다. 가구원 수에 따라 금액이 달라지므로 복지로에서 확인하세요.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 건강보험료가 낮으면 받을 수 있나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 2027년부터는 건강보험료 대신 근로·사업소득, 주택 등 38개 항목을 조사해 판정합니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 이용요금은 얼마인가요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 기본 이용요금이 시간당 1만 3,430원으로 올랐고, 소득 수준에 따라 15~85%를 지원받습니다.</p>
+<p style="text-align:left;margin-bottom:4px;"><strong>Q. 어디서 신청하나요?</strong></p>
+<p style="text-align:left;margin-top:0;">A. 복지로, 읍·면·동 행정복지센터, 아이돌봄지원센터에서 신청할 수 있습니다.</p>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:24px 0;">
+<p style="text-align:left;font-size:13px;color:#475569;">※ 2027년 1월 2일 기준, 성평등가족부 보도자료(2026.12.30.)와 아이돌봄지원사업 안내를 확인해 정리했습니다. 정부지원 비율과 이용요금은 가구원 수·소득·이용 유형에 따라 달라집니다.</p>
+<p style="text-align:left;font-size:13px;color:#475569;">공식 출처: <a href="https://www.mogef.go.kr/" rel="noopener noreferrer" target="_blank">성평등가족부</a> / <a href="https://www.bokjiro.go.kr/" rel="noopener noreferrer" target="_blank">복지로</a> / <a href="https://www.korea.kr/" rel="noopener noreferrer" target="_blank">정책브리핑</a></p>
+</div>
