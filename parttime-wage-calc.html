@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 최저임금·주휴수당·알바 급여 계산기 — 시급 10,700원·4대보험·사업주 인건비·프리랜서 2.2%</title>
+<meta name="description" content="2027년 1월 1일 시행 최저임금 10,700원(월 환산 2,236,300원) 기준으로 알바 급여·주휴수당·최저임금 점검·연장·야간·휴일 수당(5인 이상/미만)·2027 4대보험(국민연금 10%·건강보험 7.19%·장기요양 13.90%·고용보험 2.0%)·사업주 총 인건비·두루누리 60%·프리랜서 원천징수 2.2% 비교까지 한 페이지에서 계산합니다.">
+<meta name="keywords" content="2027 최저임금 계산기, 최저임금 10700원, 주휴수당 계산기, 알바 급여 계산기, 주휴수당 15시간, 수습 최저임금 9630원, 연장수당 야간수당 휴일수당 5인 미만, 2027 4대보험 요율, 국민연금 10%, 고용보험 2.0%, 사업주 인건비 계산, 두루누리 60%, 프리랜서 원천징수 2.2%">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#24476B">
+<meta property="og:title" content="2027 최저임금·주휴수당·알바 급여 계산기 (시급 10,700원)">
+<meta property="og:description" content="주휴수당·월급 환산, 최저임금 위반 점검, 연장·야간·휴일 수당, 2027 4대보험과 사업주 총 인건비, 프리랜서 2.2% 원천징수까지 한 페이지에서 계산합니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mbc652-crypto.github.io/parttime-wage-calc.html">
+<link rel="canonical" href="https://mbc652-crypto.github.io/parttime-wage-calc.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%8F%B0%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2027 최저임금·주휴수당·알바 급여 계산기",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "description": "고용노동부 고시 제2026-60호(2027년 최저임금 시간급 10,700원)·근로기준법 제55조(주휴일)·제56조(연장·야간·휴일 가산)·최저임금법 제5조(수습 90%) 및 2027년 4대보험 요율(국민연금 10%, 건강보험 7.19%, 장기요양 13.90%, 고용보험 2.0%) 기준으로 주휴수당, 월급, 4대보험, 사업주 인건비, 프리랜서 원천징수 2.2%를 계산하는 무료 도구. 입력값은 브라우저에만 저장됩니다.",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+  "publisher": {"@type": "Organization", "name": "데일리픽 스튜디오 (DailyPick Studio)"}
+}
+</script>
+<style>
+:root{
+  --ink:#0f172a; --ink-2:#334155; --ink-3:#64748b;
+  --line:#e2e8f0; --line-2:#cbd5e1;
+  --bg:#f1f5f9; --card:#ffffff;
+  --sky:#0284c7; --sky-2:#0ea5e9; --teal:#0d9488; --teal-2:#14b8a6;
+  --ok:#059669; --ok-bg:#ecfdf5; --warn:#b45309; --warn-bg:#fffbeb; --bad:#b91c1c; --bad-bg:#fef2f2;
+  --radius:18px; --shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 24px -12px rgba(15,23,42,.18);
+  --tap:46px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--sky)}
+.wrap{max-width:920px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(135deg,#0f3d66 0%,#0369a1 45%,#0d9488 100%);color:#fff;padding:28px 0 66px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero::before{content:"";position:absolute;left:-60px;bottom:-120px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero .wrap{position:relative;z-index:1}
+.badge-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:600;letter-spacing:-.01em}
+.hero h1{margin:0 0 8px;font-size:clamp(24px,5.4vw,34px);line-height:1.25;letter-spacing:-.03em;font-weight:800}
+.hero p{margin:0;max-width:700px;font-size:15px;color:#e0f2fe;line-height:1.6}
+.tabbar{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 4px 18px -12px rgba(15,23,42,.3)}
+.tabbar .wrap{display:flex;gap:8px;padding:9px 16px;overflow-x:auto;scrollbar-width:none}
+.tabbar .wrap::-webkit-scrollbar{display:none}
+.tabbar a{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border-radius:999px;background:#f1f5f9;border:1px solid var(--line);color:var(--ink-2);font-weight:700;font-size:13.5px;text-decoration:none;white-space:nowrap}
+main{margin-top:-44px;position:relative;z-index:2;padding-bottom:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin-bottom:16px}
+.card h2{margin:0 0 4px;font-size:21px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.card .lead{margin:0 0 14px;color:var(--ink-2);font-size:14.5px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.kpi{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi b{display:block;font-size:18px;letter-spacing:-.02em;color:#0c4a6e}
+.kpi span{font-size:12.5px;color:var(--ink-3)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-size:13.5px;font-weight:700;color:var(--ink-2)}
+.field .hint{font-size:12px;color:var(--ink-3);line-height:1.45}
+.field input,.field select{min-height:var(--tap);border:1px solid var(--line-2);border-radius:12px;padding:10px 12px;background:#fff;width:100%;font-size:15.5px;font-weight:600}
+.field input:focus,.field select:focus{outline:3px solid #bae6fd;border-color:var(--sky-2)}
+.field input[type=number]{appearance:textfield}
+.check{display:flex;align-items:center;gap:8px;min-height:var(--tap);font-size:14.5px;font-weight:600;color:var(--ink-2)}
+.check input{width:20px;height:20px;min-height:0}
+.result{margin-top:16px;border-radius:16px;border:1px solid #bae6fd;background:linear-gradient(180deg,#f0f9ff,#ffffff);padding:16px}
+.result.bad{border-color:#fecaca;background:#fef2f2}
+.result h3{margin:0 0 8px;font-size:15px;color:#0c4a6e}
+.big{font-size:clamp(26px,7vw,38px);font-weight:800;letter-spacing:-.03em;color:#0c4a6e;line-height:1.2}
+.big small{font-size:15px;font-weight:700;color:var(--ink-2);margin-left:4px}
+.rows{margin:10px 0 0;border-top:1px dashed #bae6fd;padding-top:8px;display:grid;gap:5px}
+.row{display:flex;justify-content:space-between;gap:12px;font-size:14px}
+.row span{color:var(--ink-2)}
+.row b{font-variant-numeric:tabular-nums;text-align:right}
+.notes{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#fffbeb;border:1px solid #fde68a;color:#78350f;font-size:12.5px;line-height:1.55}
+.notes ul{margin:4px 0 0;padding-left:18px}
+table.ref{width:100%;border-collapse:collapse;margin:8px 0 0;font-size:13px}
+table.ref th,table.ref td{border:1px solid var(--line);padding:7px 8px;text-align:center}
+table.ref th{background:#f0f9ff;color:#0c4a6e;font-weight:700}
+table.ref td.l{text-align:left}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+details{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+details summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--ink-2)}
+details .dc{margin-top:8px;font-size:13px;color:var(--ink-2);line-height:1.65}
+details .dc ul{padding-left:18px;margin:4px 0}
+.src{margin:0;padding-left:18px;font-size:12.5px;color:var(--ink-3);line-height:1.7}
+.adnote{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 14px;border:1px dashed var(--line-2);border-radius:12px;background:#f8fafc;color:var(--ink-3);font-size:12.5px;margin-bottom:16px}
+footer{padding:8px 0 40px;text-align:center;font-size:12px;color:var(--ink-3);line-height:1.7}
+footer .row2{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:6px}
+footer a{color:var(--ink-2)}
+/* 데일리픽 스튜디오 디지털 키트 · 추천 도구 */
+.kit{margin:0 0 16px;border:1.5px solid #99f6e4;border-radius:16px;background:linear-gradient(135deg,#ecfdf5 0%,#f0f9ff 100%);padding:16px}
+.kit-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.kit-brand{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:800;color:#065f46;background:#d1fae5;border:1px solid #a7f3d0;border-radius:999px;padding:3px 10px}
+.kit-soon{font-size:11.5px;font-weight:700;color:#92400e;background:#fffbeb;border:1px solid #fde68a;border-radius:999px;padding:3px 9px}
+.kit h3{margin:0 0 6px;font-size:17px;letter-spacing:-.02em;line-height:1.35;color:var(--ink)}
+.kit p{margin:0 0 8px;font-size:13.5px;color:var(--ink-2);line-height:1.6}
+.kit ul{margin:0 0 12px;padding-left:18px;font-size:13px;color:var(--ink-2);line-height:1.65}
+.kit-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.kit-btn{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 16px;border-radius:12px;background:linear-gradient(135deg,#059669,#0d9488);color:#fff;font-weight:700;font-size:13.5px;text-decoration:none}
+.kit-btn:active{transform:translateY(1px)}
+.kit-note{margin:0;font-size:12px;color:var(--ink-3);line-height:1.5}
+.kit-more{display:inline-flex;align-items:center;min-height:42px;font-size:13px;font-weight:700;color:var(--sky);text-decoration:none}
+.rel{margin:0 0 16px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--shadow);padding:16px}
+.rel h3{margin:0 0 4px;font-size:16px;letter-spacing:-.02em}
+.rel .sub{margin:0 0 10px;font-size:12.5px;color:var(--ink-3)}
+.rel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.rel-card{display:flex;flex-direction:column;gap:2px;padding:11px 13px;border:1px solid var(--line);border-radius:13px;background:#f8fafc;text-decoration:none;color:var(--ink)}
+.rel-card b{font-size:13.5px;color:#0c4a6e;line-height:1.4}
+.rel-card span{font-size:12px;color:var(--ink-3);line-height:1.5}
+.rel-more{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;color:var(--sky);text-decoration:none}
+@media (max-width:560px){.rel-grid{grid-template-columns:1fr}}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+  .card{padding:16px}
+  .kpis{grid-template-columns:1fr 1fr}
+}
+@media print{
+  .tabbar,.adnote,.kit,.rel{display:none}
+  body{background:#fff}
+  .card{box-shadow:none;break-inside:avoid}
+}
+.hero{background:linear-gradient(135deg,#0f3d66 0%,#24476B 50%,#0f766e 100%)}
+.subhead{margin:16px 0 4px;font-size:16px;letter-spacing:-.01em}
+.pill{display:inline-block;font-size:11.5px;font-weight:800;border-radius:999px;padding:2px 8px;margin-left:4px}
+.pill.ok{color:#065f46;background:#d1fae5;border:1px solid #a7f3d0}
+.pill.no{color:#991b1b;background:#fee2e2;border:1px solid #fecaca}
+table.sched{width:100%;border-collapse:collapse;margin-top:8px;font-size:12.5px}
+table.sched th,table.sched td{border:1px solid var(--line);padding:5px 6px;text-align:center;font-variant-numeric:tabular-nums}
+table.sched th{background:#f0f9ff;color:#0c4a6e;font-weight:700}
+table.sched td.r{text-align:right}
+table.sched td.l{text-align:left}
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.mini{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#f8fafc}
+.mini h4{margin:0 0 4px;font-size:13.5px;color:#0c4a6e}
+.mini p{margin:0;font-size:12.5px;color:var(--ink-2);line-height:1.55}
+@media (max-width:560px){.two-col{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="badge-row">
+      <span class="badge">⏰ DailyPick Studio</span>
+      <span class="badge">2027 최저임금 10,700원</span>
+      <span class="badge">주휴수당·4대보험 2027</span>
+      <span class="badge">입력값은 이 기기에만 저장</span>
+    </div>
+    <h1>최저임금 · 주휴수당 · 알바 급여 계산기 (2027)</h1>
+    <p>2027년 1월 1일부터 시행되는 <b>최저임금 시간급 10,700원</b>(月 2,236,300원·209시간) 기준으로 <b>주휴수당·월 예상급여</b>를 계산하고, <b>최저임금 위반 여부·수습 90% 감액(9,630원)</b>, <b>연장·야간·휴일 수당(5인 이상/미만)</b>, <b>2027년 4대보험(국민연금 10%·건강보험 7.19%·장기요양 13.90%·고용보험 2.0%)</b>과 <b>사업주 총 인건비·두루누리 60%</b>, <b>프리랜서 원천징수 2.2%</b>까지 한 페이지에서 계산합니다.</p>
+  </div>
+</header>
+
+<nav class="tabbar" aria-label="계산기 바로가기">
+  <div class="wrap">
+    <a href="#calc" class="on">① 주휴수당·월급</a>
+    <a href="#minwage">② 최저임금 점검</a>
+    <a href="#extra">③ 연장·야간·휴일</a>
+    <a href="#ins">④ 4대보험·인건비</a>
+    <a href="#free">⑤ 프리랜서 비교</a>
+    <a href="#sources">⑥ 출처·FAQ</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <div class="adnote">
+    <span>📢 이 페이지는 광고 수익으로 무료 운영됩니다. (AdSense·텐핑 광고 영역)</span>
+    <a href="./">데일리픽 유틸리티 허브 →</a>
+  </div>
+
+  <!-- ① 주휴수당·월급 -->
+  <section class="card" id="calc" aria-labelledby="calcTitle">
+    <h2 id="calcTitle">① 주휴수당 · 알바 월 예상급여</h2>
+    <p class="lead">노란 칸만 바꾸면 바로 다시 계산됩니다. <b>1주 소정근로시간이 15시간 이상</b>이고 그 주 <b>소정근로일을 모두 출근(개근)</b>하면 하루치 유급휴일 임금인 <b>주휴수당</b>이 붙습니다. 주휴시간 = <b>(1주 소정근로시간 ÷ 40) × 8시간</b>(최대 8시간), 주휴수당 = 주휴시간 × 시급입니다.</p>
+
+    <div class="kpis" aria-hidden="true">
+      <div class="kpi"><b>10,700원</b><span>2027년 최저임금 시간급 (고용노동부 고시 제2026-60호)</span></div>
+      <div class="kpi"><b>2,236,300원</b><span>2027년 월 환산액 (주 40시간 · 월 209시간)</span></div>
+      <div class="kpi"><b>9,630원</b><span>수습 90% (1년 이상 계약 · 3개월 이내 · 단순노무 아님)</span></div>
+      <div class="kpi"><b>15시간</b><span>주휴수당 발생 기준 (4주 평균 주 소정근로시간)</span></div>
+    </div>
+
+    <h3 class="subhead">1) 근로 조건</h3>
+    <div class="grid">
+      <div class="field">
+        <label for="pt_hourly">시급 (원)</label>
+        <input id="pt_hourly" type="number" inputmode="numeric" min="0" step="10" value="10700">
+        <span class="hint">2027년 최저임금 10,700원. 계약 시급이 이보다 낮으면 최저임금 위반입니다.</span>
+      </div>
+      <div class="field">
+        <label for="pt_days">주 근무일수 (일)</label>
+        <input id="pt_days" type="number" inputmode="numeric" min="1" max="7" step="1" value="5">
+        <span class="hint">근로계약서에 정한 소정근로일 수.</span>
+      </div>
+      <div class="field">
+        <label for="pt_hours_day">1일 소정근로시간 (시간)</label>
+        <input id="pt_hours_day" type="number" inputmode="numeric" min="0" max="12" step="0.5" value="4">
+        <span class="hint">휴게시간을 뺀 실제 일하기로 정한 시간. 예: 5일 × 4시간 = 주 20시간.</span>
+      </div>
+      <div class="field">
+        <label for="pt_attended">그 주 소정근로일 개근 여부</label>
+        <select id="pt_attended">
+          <option value="yes" selected>개근 — 결근 없이 모두 출근 (지각·조퇴·연차는 개근)</option>
+          <option value="no">결근 있음 — 그 주 주휴수당 없음</option>
+        </select>
+        <span class="hint">하루라도 결근하면 그 주의 주휴수당은 발생하지 않습니다.</span>
+      </div>
+      <div class="field">
+        <label for="pt_probation">수습기간 최저임금 감액</label>
+        <select id="pt_probation">
+          <option value="no" selected>해당 없음 — 최저임금 전액(10,700원) 적용</option>
+          <option value="yes">수습 감액 대상 — 1년 이상 계약 · 수습 3개월 이내 · 단순노무 아님 (하한 9,630원)</option>
+        </select>
+        <span class="hint">세 조건을 모두 갖춰야 90%까지 감액할 수 있습니다. 단기 알바·단순노무는 감액 불가.</span>
+      </div>
+      <div class="field">
+        <label for="pt_week">기준 주</label>
+        <select id="pt_week">
+          <option value="normal" selected>보통 주 (주휴수당 지급)</option>
+          <option value="last">퇴사하는 주 — 근로관계가 주말까지 유지되면 지급</option>
+        </select>
+        <span class="hint">고용노동부 해석: 1주 7일째 되는 날까지 근로관계가 유지되면 퇴사 주에도 주휴수당이 발생합니다.</span>
+      </div>
+    </div>
+    <div class="grid" style="margin-top:12px">
+      <div class="field full">
+        <button type="button" id="pt_reset" style="min-height:46px;border:1px solid var(--line-2);border-radius:12px;background:#f8fafc;font-weight:700">예시값으로 되돌리기</button>
+      </div>
+    </div>
+
+    <div class="result" id="pt_result">
+      <h3>계산 결과 — 주휴수당과 월 예상급여(세전)</h3>
+      <div class="big" id="pt_big">-</div>
+      <div class="sub" id="pt_big_sub" style="font-size:13px;color:var(--ink-2);margin-top:2px">-</div>
+      <div class="rows">
+        <div class="row"><span>1주 소정근로시간 (소정근로일 × 1일 시간)</span><b id="pt_r_week">-</b></div>
+        <div class="row"><span>주휴 발생 여부 (주 15시간 이상 · 개근)</span><b id="pt_r_elig">-</b></div>
+        <div class="row"><span>주휴시간 = (주 소정 ÷ 40) × 8 (최대 8시간)</span><b id="pt_r_holh">-</b></div>
+        <div class="row"><span>주휴수당 (주휴시간 × 시급)</span><b id="pt_r_holpay">-</b></div>
+        <div class="row"><span>1주 근로급여 (주 소정 × 시급)</span><b id="pt_r_workpay">-</b></div>
+        <div class="row"><span>1주 총급여 (근로 + 주휴)</span><b id="pt_r_wktotal">-</b></div>
+        <div class="row"><span>월 환산 근로시간 (주 유급시간 × 4.345)</span><b id="pt_r_mhours">-</b></div>
+        <div class="row"><span>월 예상급여 (세전)</span><b id="pt_r_mpay">-</b></div>
+        <div class="row"><span>월 주휴수당 (참고)</span><b id="pt_r_mhol">-</b></div>
+        <div class="row"><span>연 예상급여 (세전)</span><b id="pt_r_ypay">-</b></div>
+        <div class="row"><span>최저임금 대비 (적용 하한 기준)</span><b id="pt_r_mincheck">-</b></div>
+      </div>
+      <div class="notes" id="pt_notes"></div>
+
+      <h3 style="margin:14px 0 4px;font-size:14px;color:#0c4a6e">주 소정근로시간별 주휴수당 · 월급표 (2027 최저임금 10,700원)</h3>
+      <div class="table-scroll">
+        <table class="sched">
+          <thead><tr><th>주 근무</th><th>주휴시간</th><th>주휴수당</th><th>월 기준시간</th><th>월 예상급여(세전)</th></tr></thead>
+          <tbody id="pt_table"></tbody>
+        </table>
+      </div>
+      <p style="font-size:11.5px;color:var(--ink-3);margin:6px 0 0">※ 주 5일 근무 기준(주 15·20·25·30·40시간 = 일 3·4·5·6·8시간). 월 기준시간은 주 유급시간 × 4.345(주 40시간은 고시 기준 209시간)이며 원 단위 반올림했습니다.</p>
+    </div>
+  </section>
+
+  <!-- ② 최저임금 점검 -->
+  <section class="card" id="minwage" aria-labelledby="mwTitle">
+    <h2 id="mwTitle">② 최저임금 점검 — 내 시급·월급은 적법한가?</h2>
+    <p class="lead">2027년 최저임금은 <b>시간급 10,700원</b>(일급 85,600원 · 주급 513,600원 · 월급 2,236,300원)입니다. 업종·규모 구분 없이 모든 사업장에 적용되고, 위반 시 <b>3년 이하 징역 또는 2천만원 이하 벌금</b>, 미지급 임금은 <b>3년 소멸시효</b>가 있습니다.</p>
+    <div class="grid">
+      <div class="field">
+        <label for="mw_hourly">내 시급 (원)</label>
+        <input id="mw_hourly" type="number" inputmode="numeric" min="0" step="10" value="10300">
+        <span class="hint">월급제라면 비워 두고 아래 월급을 입력하세요(월급 ÷ 209시간).</span>
+      </div>
+      <div class="field">
+        <label for="mw_monthly">월급제인 경우 월 급여 (원, 선택)</label>
+        <input id="mw_monthly" type="number" inputmode="numeric" min="0" step="10000" value="0">
+        <span class="hint">주 40시간·209시간 기준 월급이면 2,236,300원 이상이어야 적법합니다.</span>
+      </div>
+      <div class="field">
+        <label for="mw_probation">수습 감액 여부</label>
+        <select id="mw_probation">
+          <option value="no" selected>해당 없음 — 최저임금 10,700원</option>
+          <option value="yes">수습 감액 — 하한 9,630원 (1년 이상 계약·3개월 이내·단순노무 아님)</option>
+        </select>
+        <span class="hint">감액 조건을 못 갖추고 90%를 줬다면 차액을 청구할 수 있습니다.</span>
+      </div>
+      <div class="field">
+        <label for="mw_hours">주 소정근로시간 (월 부족액 계산용)</label>
+        <input id="mw_hours" type="number" inputmode="numeric" min="0" max="40" step="1" value="20">
+        <span class="hint">주휴시간 포함 월 기준시간 = (주 소정 + 주휴) × 4.345.</span>
+      </div>
+    </div>
+
+    <div class="result" id="mw_result">
+      <h3>점검 결과</h3>
+      <div class="big" id="mw_big">-</div>
+      <div class="sub" id="mw_big_sub" style="font-size:13px;color:var(--ink-2);margin-top:2px">-</div>
+      <div class="rows">
+        <div class="row"><span>비교 시급 (월급제면 월급 ÷ 209)</span><b id="mw_r_hourly">-</b></div>
+        <div class="row"><span>2027 최저임금 (적용 하한)</span><b id="mw_r_floor">-</b></div>
+        <div class="row"><span>시간당 차액</span><b id="mw_r_gap">-</b></div>
+        <div class="row"><span>월 환산 기준시간 (주휴 포함)</span><b id="mw_r_mhours">-</b></div>
+        <div class="row"><span>월 부족한 임금 (추정)</span><b id="mw_r_short">-</b></div>
+        <div class="row"><span>최저임금 기준 환산: 일급(8시간)</span><b id="mw_r_day">-</b></div>
+        <div class="row"><span>최저임금 기준 환산: 주급(40시간 + 주휴 8시간)</span><b id="mw_r_week">-</b></div>
+        <div class="row"><span>최저임금 기준 환산: 월급(209시간)</span><b id="mw_r_month">-</b></div>
+      </div>
+      <div class="notes" id="mw_notes"></div>
+    </div>
+  </section>
+
+  <!-- ③ 연장·야간·휴일 -->
+  <section class="card" id="extra" aria-labelledby="exTitle">
+    <h2 id="exTitle">③ 연장 · 야간 · 휴일 수당 (5인 이상 / 5인 미만)</h2>
+    <p class="lead"><b>5인 이상 사업장</b>은 연장·야간(22시~06시)·휴일근로에 <b>0.5배 가산</b>(휴일 8시간 초과는 2배)이 붙습니다. <b>5인 미만 사업장</b>은 가산수당 의무가 없어 실제로 일한 시간만큼(1배)만 지급합니다. 다만 <b>최저임금·주휴수당·퇴직금·산재보험</b>은 5인 미만에도 적용됩니다.</p>
+    <div class="grid">
+      <div class="field">
+        <label for="ot_size">사업장 규모</label>
+        <select id="ot_size">
+          <option value="5in" selected>5인 이상 — 가산수당(1.5배 / 2배) 적용</option>
+          <option value="under5">5인 미만 — 가산 없음 (1배), 연차·12시간 제한 미적용</option>
+        </select>
+        <span class="hint">상시근로자 5명 이상(근로자 수, 사장님 제외) 기준.</span>
+      </div>
+      <div class="field">
+        <label for="ot_hourly">통상시급 (원)</label>
+        <input id="ot_hourly" type="number" inputmode="numeric" min="0" step="10" value="10700">
+        <span class="hint">최저임금 이상의 시급. 수당은 통상시급을 기준으로 계산합니다.</span>
+      </div>
+      <div class="field">
+        <label for="ot_ext">연장근로 시간 (1주, 시간)</label>
+        <input id="ot_ext" type="number" inputmode="numeric" min="0" max="40" step="0.5" value="6">
+        <span class="hint">1일 8시간·1주 40시간을 초과한 시간. 5인 이상은 주 12시간 한도.</span>
+      </div>
+      <div class="field">
+        <label for="ot_night">야간근로 시간 (1주, 22시~06시, 연장과 겹치지 않는 시간)</label>
+        <input id="ot_night" type="number" inputmode="numeric" min="0" max="40" step="0.5" value="2">
+        <span class="hint">야간이 연장과 겹치면 2.0배(0.5 + 0.5 가산)입니다.</span>
+      </div>
+      <div class="field">
+        <label for="ot_hol8">휴일근로 — 8시간 이내 (1주, 시간)</label>
+        <input id="ot_hol8" type="number" inputmode="numeric" min="0" max="40" step="0.5" value="4">
+        <span class="hint">주휴일·법정공휴일 근로. 5인 이상 1.5배.</span>
+      </div>
+      <div class="field">
+        <label for="ot_holover">휴일근로 — 8시간 초과 (1주, 시간)</label>
+        <input id="ot_holover" type="number" inputmode="numeric" min="0" max="40" step="0.5" value="0">
+        <span class="hint">휴일 8시간을 넘긴 시간. 5인 이상 2.0배.</span>
+      </div>
+    </div>
+
+    <div class="result" id="ot_result">
+      <h3>수당 계산 결과</h3>
+      <div class="big" id="ot_big">-</div>
+      <div class="sub" id="ot_big_sub" style="font-size:13px;color:var(--ink-2);margin-top:2px">-</div>
+      <div class="table-scroll">
+        <table class="sched">
+          <thead><tr><th class="l">구분</th><th>시간(주)</th><th>배수</th><th>시급 기준</th><th>주 수당</th></tr></thead>
+          <tbody id="ot_body"></tbody>
+        </table>
+      </div>
+      <div class="rows" style="margin-top:8px">
+        <div class="row"><span>1주 수당 합계</span><b id="ot_r_week">-</b></div>
+        <div class="row"><span>월 환산 (× 4.345주)</span><b id="ot_r_month">-</b></div>
+        <div class="row"><span>주 소정근로(40시간) 급여와 합치면</span><b id="ot_r_total">-</b></div>
+      </div>
+      <div class="notes" id="ot_notes"></div>
+    </div>
+  </section>
+
+  <!-- ④ 4대보험·사업주 인건비 -->
+  <section class="card" id="ins" aria-labelledby="insTitle">
+    <h2 id="insTitle">④ 2027년 4대보험 · 실수령(공제 후) · 사업주 총 인건비</h2>
+    <p class="lead">2027년 1월부터 <b>국민연금 10%(근로자 5%)</b>, <b>고용보험 실업급여 2.0%(근로자 1.0%)</b>, <b>장기요양 13.90%</b>(건강보험료 대비)가 오르고 건강보험료율은 <b>7.19%</b>로 동결됩니다. 사업주는 여기에 <b>고용안정·직업능력개발 0.25%</b>와 업종별 <b>산재보험 0.56~3.56%</b>까지 부담합니다. <b>두루누리</b>는 2027년부터 지원율이 80%→<b>60%</b>로 낮아집니다.</p>
+
+    <div class="grid">
+      <div class="field">
+        <label for="ins_pay">월 보수월액 — 비과세(식대 등)를 뺀 세전 급여 (원)</label>
+        <input id="ins_pay" type="number" inputmode="numeric" min="0" step="10000" value="2236300">
+        <span class="hint">2027 최저임금 월 환산 2,236,300원(40시간)을 기본값으로 넣었습니다.</span>
+      </div>
+      <div class="field">
+        <label for="ins_weekly">주 소정근로시간 (시간)</label>
+        <input id="ins_weekly" type="number" inputmode="numeric" min="0" max="52" step="1" value="40">
+        <span class="hint">월 환산시간(주 × 4.345)이 60시간 미만이면 국민연금·건강보험 직장가입에서 빠집니다.</span>
+      </div>
+      <div class="field">
+        <label for="ins_long">같은 사업장에서 3개월 이상 계속 근무 중(예정)</label>
+        <select id="ins_long">
+          <option value="no" selected>아니오 — 3개월 미만 단기</option>
+          <option value="yes">예 — 3개월 이상 계속 근로</option>
+        </select>
+        <span class="hint">2027년부터 고용보험은 월 보수 80만원 이상이면 가입, 80만원 미만이어도 3개월 이상 계속 일하면 가입입니다.</span>
+      </div>
+      <div class="field">
+        <label for="ins_acc">산재보험 업종 (사업주 전액 부담)</label>
+        <select id="ins_acc">
+          <option value="0.86" selected>도소매·음식·숙박업 — 0.86% (0.8 + 출퇴근 0.06)</option>
+          <option value="0.66">전문·보건·교육·여가 서비스업 — 0.66%</option>
+          <option value="0.86">시설관리·사업지원 서비스업 — 0.86%</option>
+          <option value="0.86">기타의 각종사업 — 0.86%</option>
+          <option value="0.76">부동산·임대업 — 0.76%</option>
+          <option value="0.56">금융·보험업 — 0.56%</option>
+          <option value="0.96">출판·인쇄·제본업 — 0.96%</option>
+          <option value="0.96">통신업 — 0.96%</option>
+          <option value="1.66">식료품 제조업 — 1.66%</option>
+          <option value="1.36">기계기구·금속 제품 제조업 — 1.36%</option>
+          <option value="0.66">전기전자 제품 제조업 — 0.66%</option>
+          <option value="1.86">육상·수상 운수업 — 1.86%</option>
+          <option value="3.56">건설업 — 3.56%</option>
+        </select>
+        <span class="hint">2027년 평균 1.47% 동결(고시 제2026-88호). 사무직도 사업장의 주된 업종 요율을 적용합니다.</span>
+      </div>
+      <div class="field">
+        <label for="ins_size">사업장 규모 (고용안정·직업능력개발 요율, 사업주)</label>
+        <select id="ins_size">
+          <option value="0.25" selected>150인 미만 — 0.25%</option>
+          <option value="0.45">150인 이상 우선지원대상기업 — 0.45%</option>
+          <option value="0.65">150인 이상 1,000인 미만 — 0.65%</option>
+          <option value="0.85">1,000인 이상 · 국가·지자체 — 0.85%</option>
+        </select>
+        <span class="hint">10인 미만 소상공인은 모두 150인 미만(0.25%)입니다.</span>
+      </div>
+      <div class="field">
+        <label for="ins_duru">두루누리 사회보험료 지원 (2027년 60%)</label>
+        <select id="ins_duru">
+          <option value="no" selected>해당 없음 / 신청 안 함</option>
+          <option value="yes">해당 — 10인 미만 · 월 270만원 미만 · 최근 1년 신규가입</option>
+        </select>
+        <span class="hint">국민연금 각 69,000원·고용보험 근로자 13,800원·사업주 17,250원 한도(월 보수 230만원 기준). 최대 36개월.</span>
+      </div>
+    </div>
+
+    <div class="result" id="ins_result">
+      <h3>계산 결과 — 공제액과 총 인건비</h3>
+      <div class="big" id="ins_big">-</div>
+      <div class="sub" id="ins_big_sub" style="font-size:13px;color:var(--ink-2);margin-top:2px">-</div>
+      <div class="table-scroll">
+        <table class="sched">
+          <thead><tr><th class="l">보험</th><th>요율</th><th>근로자 공제</th><th>사업주 부담</th><th>가입 판정</th></tr></thead>
+          <tbody id="ins_body"></tbody>
+        </table>
+      </div>
+      <div class="rows" style="margin-top:8px">
+        <div class="row"><span>근로자 공제 합계 (4대보험)</span><b id="ins_r_emp">-</b></div>
+        <div class="row"><span>두루누리 지원 — 근로자 몫</span><b id="ins_r_demp">-</b></div>
+        <div class="row"><span>4대보험 후 수령액 (소득세·지방세 별도)</span><b id="ins_r_net">-</b></div>
+        <div class="row"><span>사업주 부담 합계 (4대보험)</span><b id="ins_r_er">-</b></div>
+        <div class="row"><span>두루누리 지원 — 사업주 몫</span><b id="ins_r_der">-</b></div>
+        <div class="row"><span>사업주 실부담 (지원 차감 후)</span><b id="ins_r_er_net">-</b></div>
+        <div class="row"><span>총 인건비 (급여 + 사업주 실부담)</span><b id="ins_r_total">-</b></div>
+        <div class="row"><span>급여 대비 사업주 부담률</span><b id="ins_r_rate">-</b></div>
+        <div class="row"><span>연간 총 인건비 (× 12)</span><b id="ins_r_year">-</b></div>
+      </div>
+      <div class="notes" id="ins_notes"></div>
+    </div>
+  </section>
+
+  <!-- ⑤ 프리랜서 비교 -->
+  <section class="card" id="free" aria-labelledby="frTitle">
+    <h2 id="frTitle">⑤ 알바(근로자) vs 프리랜서 — 2027년 원천징수 2.2%</h2>
+    <p class="lead">2027년 1월 1일 이후 지급분부터 일반 인적용역(강사·작가·디자이너·프로그래머·배달 라이더 등)의 사업소득 원천징수세율이 <b>3.3% → 2.2%</b>(소득세 2% + 지방소득세 0.2%)로 내려갑니다. 다만 <b>의료보건 용역·보험모집인·방문판매원·음료품 계약배달 판매원</b>은 3.3%가 그대로입니다. 프리랜서는 주휴수당·연차·퇴직금·최저임금이 적용되지 않고, 4대보험도 스스로 지역가입 등으로 부담합니다.</p>
+    <div class="grid">
+      <div class="field">
+        <label for="fr_fee">월 용역 대가 (세전, 원)</label>
+        <input id="fr_fee" type="number" inputmode="numeric" min="0" step="100000" value="3000000">
+        <span class="hint">프리랜서 계약으로 한 달에 지급받는 금액.</span>
+      </div>
+    </div>
+
+    <div class="result" id="fr_result">
+      <h3>비교 결과</h3>
+      <div class="big" id="fr_big">-</div>
+      <div class="sub" id="fr_big_sub" style="font-size:13px;color:var(--ink-2);margin-top:2px">-</div>
+      <div class="table-scroll">
+        <table class="sched">
+          <thead><tr><th class="l">구분</th><th>원천징수·공제</th><th>실수령(세전 기준)</th><th class="l">특징</th></tr></thead>
+          <tbody id="fr_body"></tbody>
+        </table>
+      </div>
+      <div class="notes" id="fr_notes"></div>
+    </div>
+  </section>
+
+  <!-- ⑥ 출처·FAQ -->
+  <section class="card" id="sources" aria-labelledby="srcTitle">
+    <h2 id="srcTitle">⑥ 계산 근거 · 출처 · 자주 묻는 질문</h2>
+
+    <details open>
+      <summary>이 계산기는 무엇을 기준으로 하나요? (2027년 1월 2일 기준)</summary>
+      <div class="dc">
+        <ul>
+          <li><b>최저임금</b> — 고용노동부 고시 제2026-60호(2026.8.5): 2027.1.1~12.31 시간급 10,700원, 일급 85,600원, 월 환산 2,236,300원(주 40시간·월 209시간). 2026년 10,320원에서 380원(3.7%) 인상.</li>
+          <li><b>주휴수당</b> — 근로기준법 제55조·시행령 제30조·제18조③: 4주 평균 주 소정근로시간 15시간 이상 + 소정근로일 개근 → 주휴수당 = (주 소정 ÷ 40) × 8 × 시급(최대 8시간).</li>
+          <li><b>수습 감액</b> — 최저임금법 제5조②·시행령: 1년 이상 근로계약 + 수습 시작 후 3개월 이내 + 단순노무가 아닐 것 → 최저임금의 90%(2027년 9,630원).</li>
+          <li><b>가산수당</b> — 근로기준법 제56조(5인 이상): 연장 1.5배, 야간 1.5배, 휴일 8시간 이내 1.5배·초과 2배. 5인 미만은 제56조 적용 제외(가산 없음).</li>
+          <li><b>2027년 4대보험</b> — 국민연금 10%(2026년 9.5%, 근로자·사업주 각 5%), 건강보험 7.19% 동결(각 3.595%), 장기요양 건강보험료의 13.90%(소득의 0.9994%), 고용보험 실업급여 2.0%(각 1.0%, 대통령령 제37053호 2027.1.1 시행), 고용안정·직업능력개발 0.25~0.85%(사업주), 산재보험 업종별(고시 제2026-88호, 평균 1.47%).</li>
+          <li><b>가입 기준</b> — 국민연금·건강보험: 월 소정근로시간 60시간 미만 단시간근로자 직장가입 제외(국민연금은 본인 희망·사업주 동의 시 가입). 고용보험: 2027.1.1부터 월 보수 80만원 이상이면 당연가입, 80만원 미만이어도 3개월 이상 계속 근로·일용근로자·보수 합산 신청자는 가입. 산재보험: 근로시간 기준 없이 적용.</li>
+          <li><b>두루누리</b> — 2027년 1월분부터 지원율 60%(2026년 80%). 10인 미만·월 보수 270만원 미만 신규가입자, 최대 36개월, 국민연금 각 월 69,000원 / 고용보험 근로자 13,800원·사업주 17,250원 한도.</li>
+          <li><b>프리랜서 원천징수</b> — 소득세법 제129조①3호·부칙 제16조(법률 제22151호, 2026.12.22 공포): 2027.1.1 이후 지급분부터 2%(지방소득세 포함 2.2%). 의료보건·보험모집인·방문판매원·음료 계약배달 판매원은 3.3%.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary>주휴수당은 얼마를 받나요? (예시)</summary>
+      <div class="dc">2027년 최저임금 10,700원 기준 · 주 5일 근무: 주 15시간(일 3시간) 32,100원 · 주 20시간(일 4시간) 42,800원 · 주 25시간 53,500원 · 주 30시간 64,200원 · 주 40시간 85,600원. 주 15시간 미만은 주휴수당이 없고, 하루라도 결근하면 그 주의 주휴수당은 없습니다. 지각·조퇴·연차 사용은 결근이 아닙니다.</div>
+    </details>
+
+    <details>
+      <summary>월급제인데 주휴수당을 따로 받나요?</summary>
+      <div class="dc">월급제는 보통 월급에 주휴수당이 이미 포함되어 있습니다. 주 40시간 기준 월 209시간 = (주 40시간 + 주휴 8시간) × 4.345주로, 2,236,300원 안에 주휴수당 8시간분이 들어 있습니다. 시급제라면 근로시간 급여와 별도로 주휴수당을 받아야 하고, 급여명세서에 주휴수당 항목이 있는지 확인하세요.</div>
+    </details>
+
+    <details>
+      <summary>수습 기간에는 최저임금보다 적게 줘도 되나요?</summary>
+      <div class="dc">세 조건을 모두 갖출 때만 최대 10% 감액(2027년 9,630원)이 가능합니다. ① 1년 이상의 근로계약 ② 수습 시작일부터 3개월 이내 ③ 단순노무 업무(청소·경비·배달·주방보조·단순 포장 등)가 아닐 것. 단기 아르바이트(1년 미만)나 단순노무는 감액할 수 없고, 감액하더라도 주휴수당·가산수당·4대보험은 그대로 적용됩니다.</div>
+    </details>
+
+    <details>
+      <summary>5인 미만 사업장은 무엇이 다른가요?</summary>
+      <div class="dc">5인 미만은 근로기준법 제56조(연장·야간·휴일 가산수당)와 제60조(연차유급휴가), 주 12시간 연장 제한 등이 적용되지 않습니다. 그러나 <b>최저임금·주휴수당·퇴직금(1년 이상, 주 15시간 이상)·산재보험·근로계약서·임금명세서</b>는 5인 미만에도 적용됩니다. 2027년 고용보험 가입 기준(월 보수 80만원)도 규모와 무관합니다.</div>
+    </details>
+
+    <details>
+      <summary>알바 4대보험은 언제 붙나요?</summary>
+      <div class="dc">보험마다 기준이 다릅니다. ① 국민연금·건강보험: 월 소정근로시간이 60시간(주 15시간) 이상이면 직장가입, 60시간 미만이면 직장가입에서 빠집니다(지역가입자 또는 가족 피부양자). ② 고용보험: 2027년 1월 1일부터 근무시간 대신 <b>월 보수 80만원 이상</b>이 기준이고, 80만원 미만이어도 같은 사업장에서 <b>3개월 이상 계속 근로</b>하면 가입됩니다. ③ 산재보험: 근로시간과 무관하게 첫날부터 적용(사업주 전액 부담).</div>
+    </details>
+
+    <details>
+      <summary>사업주 총 인건비는 얼마로 봐야 하나요?</summary>
+      <div class="dc">급여(세전)에 사업주 부담 4대보험을 더합니다. 2027년 최저임금 월 2,236,300원(주 40시간·음식점 0.86%·150인 미만) 기준으로 사업주 부담은 국민연금 5%(111,800원대) · 건강보험 3.595% · 장기요양 · 고용보험 1.0% + 고용안정 0.25% · 산재 0.86%로, 급여의 약 11% 수준(월 25만원 안팎)이 더해집니다. 위 ④ 계산기에서 업종·규모별로 정확히 계산할 수 있습니다.</div>
+    </details>
+
+    <details>
+      <summary>두루누리 지원은 어떻게 바뀌나요?</summary>
+      <div class="dc">2027년 1월분부터 지원율이 80%에서 60%로 낮아집니다(고용노동부고시 제2026-93호, 국민연금공단 안내). 대상은 10인 미만 사업장의 월 보수 270만원 미만 신규가입 근로자(직전 1년간 국민연금·고용보험 가입 이력 없음)와 그 사업주로, 최대 36개월입니다. 월 최대 지원액은 국민연금 각 69,000원, 고용보험 근로자 13,800원·사업주 17,250원(월 보수 230만원 기준 상한)입니다.</div>
+    </details>
+
+    <details>
+      <summary>프리랜서로 일하면 알바보다 손해인가요?</summary>
+      <div class="dc">월 300만원 기준으로는 프리랜서 원천징수가 2.2%(66,000원)로 알바 4대보험 공제(약 302,840원)보다 적어 통장에 들어오는 돈은 많습니다. 그러나 ① 주휴수당·연차·퇴직금이 없고 ② 국민연금·건강보험을 지역가입자로 스스로 부담하며 ③ 최저임금 보호를 받지 못하고 ④ 다음 해 5월 종합소득세 신고로 세금을 정산합니다. 실제 근로자(회사 지시·출퇴근·급여)라면 계약 이름과 무관하게 근로자로 인정될 수 있으니 계약서를 점검하세요.</div>
+    </details>
+
+    <h3 class="subhead">출처</h3>
+    <ol class="src">
+      <li>고용노동부 고시 제2026-60호 「2027년 적용 최저임금 고시」(2026.8.5) — 시간급 10,700원, 월 환산 2,236,300원</li>
+      <li>최저임금위원회 연도별 최저임금 결정현황(2027년 10,700원·3.7% 인상, 2026.7.14 의결)</li>
+      <li>근로기준법 제18조③·제55조·제56조, 근로기준법 시행령 제30조 — 주휴수당·가산수당·5인 미만 적용 제외</li>
+      <li>최저임금법 제5조②·제6조·제28조 — 수습 90% 감액 요건, 위반 시 벌칙</li>
+      <li>4대사회보험 정보연계센터(2027년 기준 모의계산) — 국민연금 10%·건강보험 7.19%·장기요양 13.90%·고용보험 2.0%</li>
+      <li>고용보험법 제10조·시행령 제3조(대통령령 제37052호, 2027.1.1 시행) — 고용보험 적용 기준 월 보수 80만원</li>
+      <li>국민연금법 시행령 제2조④ · 국민건강보험법 시행령 제9조 — 월 60시간 미만 단시간근로자 제외</li>
+      <li>고용노동부 고시 제2026-88호 「2027년도 사업종류별 산재보험료율」(2026.12.31) — 평균 1.47%, 출퇴근재해 0.06%</li>
+      <li>고용노동부고시 제2026-93호·국민연금공단 — 2027년 두루누리 지원율 60%, 월 최대 지원액</li>
+      <li>소득세법 제129조①3호·부칙 제16조(법률 제22151호) — 인적용역 원천징수 2%(지방세 포함 2.2%), 2027.1.1 지급분부터</li>
+    </ol>
+    <p style="font-size:12px;color:var(--ink-3);margin-top:8px">※ 이 페이지는 참고용 계산 도구이며 노무·세무 자문이 아닙니다. 실제 임금·보험료·세금은 근로계약, 사업장 업종·규모, 개인 요건에 따라 달라집니다. 기준일 2027-01-02.</p>
+  </section>
+
+  <!-- 데일리픽 스튜디오 디지털 키트 -->
+  <section class="kit" id="kit" aria-labelledby="kitTitle">
+    <div class="kit-top">
+      <span class="kit-brand">🧾 데일리픽 스튜디오 디지털 키트</span>
+      <span class="kit-soon">크몽 심사 제출 · 5,000원~</span>
+    </div>
+    <h3 id="kitTitle">2027 알바·소상공인 급여명세서·주휴수당·인건비 관리 키트 (신규) 외 인건비·세금 엑셀 키트</h3>
+    <p>직원 급여명세서와 주휴수당, 사업주 부담 인건비를 매달 엑셀로 정리하고 싶다면 데일리픽 스튜디오의 키트를 이어서 써 보세요. 이 계산기의 주휴수당·4대보험 계산을 엑셀에서 그대로 반복할 수 있습니다.</p>
+    <ul>
+      <li><b>2027 알바·소상공인 급여명세서·주휴수당·인건비 관리 키트</b> (5,000원) — 직원명부·주휴수당계산·급여명세서·인건비대장 엑셀 6시트 + 가이드북</li>
+      <li><b>프리랜서·1인 사업자 종합소득세·부가세·경비처리 장부 키트</b> (15,000원) — 자동 수식 260개 엑셀 8시트 + 14쪽 가이드북</li>
+      <li><b>부가가치세 신고·납부 정리 키트</b> (5,000원) — 매출매입장부·일반과세자·간이과세자 엑셀 6시트 + 가이드북</li>
+      <li><b>2027 연말정산 환급금 계산기 키트</b> (15,000원) — 엑셀 8시트 + 15쪽 가이드북</li>
+    </ul>
+    <div class="kit-row">
+      <a class="kit-btn" href="https://kmong.com/@%EB%A7%8C%EB%AC%BC%EB%B0%95%EC%82%AC%EC%A0%9C%EC%9E%90" target="_blank" rel="noopener noreferrer">크몽 프로필에서 확인하기 →</a>
+      <p class="kit-note">크몽 심사 승인 후 프로필에 상품이 공개됩니다.</p>
+    </div>
+  </section>
+
+  <section class="rel" aria-labelledby="relTitle">
+    <h3 id="relTitle">🧭 이런 계산기도 함께 써 보세요</h3>
+    <p class="sub">회원가입 없이 바로 쓰는 무료 도구예요.</p>
+    <div class="rel-grid">
+      <a class="rel-card" href="income-tax-calc.html"><b>2027 종합소득세 계산기 (2026년 귀속)</b><span>장부·단순·기준경비율 비교·노란우산·기장세액공제·중간예납</span></a>
+      <a class="rel-card" href="labor-calc.html"><b>퇴직금·실업급여·연차수당 3종 계산기</b><span>2027 최저임금 10,700원·구직급여 상하한 반영</span></a>
+      <a class="rel-card" href="salary-calc.html"><b>4대보험·실수령액·프리랜서 원천징수 계산기</b><span>2027 국민연금 10%·프리랜서 3.3%→2.2% 반영</span></a>
+      <a class="rel-card" href="health-dependent-calc.html"><b>건강보험 피부양자·임의계속가입 계산기 (2026~2027)</b><span>소득 2,000만·재산 5.4억·임의계속가입 50% 경감</span></a>
+      <a class="rel-card" href="year-end-tax-calc.html"><b>2027 연말정산 환급금 계산기 (2026년 귀속)</b><span>근로소득공제·카드·연금·월세·자녀세액공제 환급액</span></a>
+      <a class="rel-card" href="vat-calc.html"><b>부가가치세·간이과세자 세액 계산기 (2026~2027)</b><span>2026년 2기 신고 1/25·간이과세·가산세</span></a>
+      <a class="rel-card" href="national-pension-calc.html"><b>국민연금 예상 수령액·조기·연기 손익분기 계산기</b><span>A값 3,193,511원·가입기간별 수령액</span></a>
+      <a class="rel-card" href="./"><b>데일리픽 유틸리티 허브</b><span>무료 계산기·체크리스트 전체 목록</span></a>
+    </div>
+    <a class="rel-more" href="./">데일리픽 유틸리티 허브 전체 보기 →</a>
+  </section>
+
+  <!-- Tenping 소문박스 (반응형 768px) -->
+  <div style="margin:20px 0 0">
+    <tenping class="adsbytenping" style="width:100%;max-width:768px;margin:0px auto;display:block;" tenping-ad-display-type="1LawCE8FqKOhetXZhMopsQ%3d%3d" tenping-ad-client="6qhANWGChRRomp%2fFUcGTp%2ftl9F6tVxifhUp8IR0Wy8%2bxIX2KAnz%2by6kKuXkw5n6V"></tenping>
+    <script async src="//ads.tenping.kr/scripts/adsbytenping.min.js"></script>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row2">
+      <a href="./">데일리픽 유틸리티 허브</a>
+      <a href="labor-calc.html">퇴직금·실업급여 계산기</a>
+      <a href="salary-calc.html">4대보험·실수령액 계산기</a>
+      <a href="income-tax-calc.html">종합소득세 계산기</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </div>
+    <div>© 2027 데일리픽 스튜디오 (DailyPick Studio) · 기준일 2027-01-02 · 참고용이며 노무·세무 자문이 아닙니다</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var STORE_KEY = "dp_parttime_v1";
+  var MIN_WAGE_2027 = 10700, MIN_WAGE_PROBATION = 9630, MIN_WAGE_2026 = 10320;
+  var WEEKS_PER_MONTH = 4.345;
+
+  function $(id){ return document.getElementById(id); }
+  function num(id){ var el = $(id); var v = parseFloat(el ? el.value : ""); return isFinite(v) ? v : 0; }
+  function str(id){ var el = $(id); return el ? el.value : ""; }
+  function won(n){ return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function wonW(n){ return won(n) + "원"; }
+  function fl(n){ return Math.floor(n + 1e-9); }
+  function ro(n){ return Math.round(n + 1e-9); }
+  function pct(r){ return Math.round(r * 10000) / 100; }
+  function floor10(n){ return Math.floor((n + 1e-9) / 10) * 10; }
+  function r1(n){ return Math.round((n + 1e-9) * 10) / 10; }
+
+  /* ── 주휴수당·월급 ── */
+  function calcParttime(o){
+    var hourly = Math.max(0, +o.hourly || 0);
+    var days = Math.max(0, Math.floor(+o.days || 0));
+    var hd = Math.max(0, +o.hoursDay || 0);
+    var weeklyRaw = days * hd;
+    var weekly = Math.min(40, weeklyRaw);
+    var overtime = Math.max(0, weeklyRaw - 40);
+    var attended = (o.attended === "yes");
+    var eligibleHours = weekly >= 15;
+    var holidayHours = (eligibleHours && attended) ? Math.min(8, weekly * 8 / 40) : 0;
+    holidayHours = Math.round(holidayHours * 100) / 100;
+    var holidayPay = fl(holidayHours * hourly);
+    var workPay = fl(weekly * hourly);
+    var weekTotal = workPay + holidayPay;
+    var monthlyHours = (weekly >= 40) ? 209 : r1((weekly + holidayHours) * WEEKS_PER_MONTH);
+    var monthlyPay = ro(hourly * monthlyHours);
+    var monthlyHoliday = ro(holidayPay * WEEKS_PER_MONTH);
+    var minHourly = (o.probation === "yes") ? MIN_WAGE_PROBATION : MIN_WAGE_2027;
+    var okMin = hourly >= minHourly;
+    var shortHourly = Math.max(0, minHourly - hourly);
+    var monthlyShort = ro(shortHourly * monthlyHours);
+    return {
+      hourly: hourly, days: days, hoursDay: hd, weeklyRaw: weeklyRaw, weekly: weekly, overtime: overtime,
+      eligibleHours: eligibleHours, attended: attended, holidayHours: holidayHours, holidayPay: holidayPay,
+      workPay: workPay, weekTotal: weekTotal, monthlyHours: monthlyHours, monthlyPay: monthlyPay,
+      monthlyHoliday: monthlyHoliday, annual: monthlyPay * 12, minHourly: minHourly, okMin: okMin,
+      shortHourly: shortHourly, monthlyShort: monthlyShort
+    };
+  }
+
+  /* ── 최저임금 점검 ── */
+  function calcMinWage(o){
+    var monthly = Math.max(0, +o.monthly || 0);
+    var hourly = monthly > 0 ? monthly / 209 : Math.max(0, +o.hourly || 0);
+    var floorW = (o.probation === "yes") ? MIN_WAGE_PROBATION : MIN_WAGE_2027;
+    var ok = hourly >= floorW;
+    var gap = Math.max(0, floorW - hourly);
+    var wh = Math.max(0, Math.min(40, +o.weeklyHours || 0));
+    var hol = wh >= 15 ? Math.min(8, wh * 8 / 40) : 0;
+    var mh = wh >= 40 ? 209 : r1((wh + hol) * WEEKS_PER_MONTH);
+    return {
+      hourly: hourly, fromMonthly: monthly > 0, floorW: floorW, ok: ok, gap: gap,
+      shortHourly: gap, monthlyShort: ro(gap * mh), monthlyHours: mh,
+      day: floorW * 8, week: floorW * 48, month: floorW * 209
+    };
+  }
+
+  /* ── 연장·야간·휴일 수당 ── */
+  function calcExtra(o){
+    var h = Math.max(0, +o.hourly || 0);
+    var size5 = (o.size === "5in");
+    var ext = Math.max(0, +o.ext || 0), night = Math.max(0, +o.night || 0);
+    var hol8 = Math.max(0, +o.hol8 || 0), holOver = Math.max(0, +o.holover || 0);
+    var mExt = size5 ? 1.5 : 1.0, mNight = size5 ? 1.5 : 1.0, mH8 = size5 ? 1.5 : 1.0, mHO = size5 ? 2.0 : 1.0;
+    var aExt = fl(h * mExt * ext), aNight = fl(h * mNight * night), aH8 = fl(h * mH8 * hol8), aHO = fl(h * mHO * holOver);
+    var week = aExt + aNight + aH8 + aHO;
+    var rows = [
+      { n: "연장근로", t: ext, m: mExt, a: aExt },
+      { n: "야간근로 (22시~06시)", t: night, m: mNight, a: aNight },
+      { n: "휴일근로 8시간 이내", t: hol8, m: mH8, a: aH8 },
+      { n: "휴일근로 8시간 초과", t: holOver, m: mHO, a: aHO }
+    ];
+    var over12 = size5 && ext > 12;
+    var base40 = fl(40 * h);
+    return { hourly: h, size5: size5, rows: rows, week: week, month: ro(week * WEEKS_PER_MONTH),
+      base40: base40, withBase: base40 + week, over12: over12, ext: ext };
+  }
+
+  /* ── 2027 4대보험 ── */
+  function calcInsurance(o){
+    var pay = Math.max(0, +o.pay || 0);
+    var weekly = Math.max(0, +o.weekly || 0);
+    var mh = r1(weekly * WEEKS_PER_MONTH);
+    var long = (o.long === "yes");
+    var accRate = +o.accRate || 0.86;
+    var sizeRate = +o.sizeRate || 0.25;
+    var duru = (o.duru === "yes");
+
+    var pensionEligible = mh >= 60;
+    var healthEligible = mh >= 60;
+    var empEligible = (pay >= 800000) || long;
+    // 국민연금 기준소득월액: 1,000원 미만 절사, 41만~659만
+    var base = fl(pay / 1000) * 1000;
+    base = Math.max(410000, Math.min(6590000, base));
+    var pensionEmp = pensionEligible ? fl(base * 0.05) : 0;
+    var pensionEr = pensionEligible ? fl(base * 0.05) : 0;
+    var hbEmp = healthEligible ? fl(pay * 0.03595) : 0;
+    var hbEr = healthEligible ? fl(pay * 0.03595) : 0;
+    var ltcEmp = healthEligible ? floor10(hbEmp * 0.139) : 0;
+    var ltcEr = healthEligible ? floor10(hbEr * 0.139) : 0;
+    var empEmp = empEligible ? fl(pay * 0.01) : 0;
+    var empErUnemp = empEligible ? fl(pay * 0.01) : 0;
+    var empErStab = empEligible ? fl(pay * sizeRate / 100) : 0;
+    var accEr = fl(pay * accRate / 100);
+
+    var empTotal = pensionEmp + hbEmp + ltcEmp + empEmp;
+    var erTotal = pensionEr + hbEr + ltcEr + empErUnemp + empErStab + accEr;
+
+    // 두루누리 (2027 60%, 10인 미만·월 270만 미만·신규가입)
+    var dPension = 0, dEmpEmp = 0, dEmpEr = 0, duruOk = false;
+    if (duru && pay < 2700000 && pay > 0){
+      duruOk = true;
+      var dBase = Math.min(pay, 2300000);
+      if (pensionEligible){
+        dPension = Math.min(69000, fl(Math.min(base, 2300000) * 0.05 * 0.60));
+      }
+      if (empEligible){
+        dEmpEmp = Math.min(13800, fl(dBase * 0.01 * 0.60));
+        dEmpEr = Math.min(17250, fl(dBase * 0.0125 * 0.60));
+      }
+    }
+    var duruEmp = dPension + dEmpEmp;
+    var duruEr = dPension + dEmpEr;
+
+    return {
+      pay: pay, weekly: weekly, mh: mh, long: long, accRate: accRate, sizeRate: sizeRate,
+      pensionEligible: pensionEligible, healthEligible: healthEligible, empEligible: empEligible,
+      base: base,
+      pensionEmp: pensionEmp, pensionEr: pensionEr,
+      hbEmp: hbEmp, hbEr: hbEr, ltcEmp: ltcEmp, ltcEr: ltcEr,
+      empEmp: empEmp, empErUnemp: empErUnemp, empErStab: empErStab, accEr: accEr,
+      empTotal: empTotal, erTotal: erTotal,
+      duruOk: duruOk, duruEmp: duruEmp, duruEr: duruEr,
+      net: pay - (empTotal - duruEmp), erNet: erTotal - duruEr,
+      totalCost: pay + erTotal - duruEr,
+      ratePct: pay > 0 ? (erTotal - duruEr) / pay * 100 : 0
+    };
+  }
+
+  /* ── 프리랜서 원천징수 ── */
+  function calcFreelance(o){
+    var fee = Math.max(0, +o.fee || 0);
+    function wh(rate){ var tax = fl(fee * rate); var loc = fl(tax * 0.10); return { tax: tax, local: loc, total: tax + loc, net: fee - tax - loc }; }
+    var r22 = wh(0.02), r33 = wh(0.03);
+    var ins = calcInsurance({ pay: fee, weekly: 40, long: "yes", accRate: 0.86, sizeRate: 0.25, duru: "no" });
+    return { fee: fee, r22: r22, r33: r33, workerDed: ins.empTotal, workerNet: fee - ins.empTotal, ins: ins };
+  }
+
+  window.DPParttime = { MIN_WAGE_2027: MIN_WAGE_2027, MIN_WAGE_PROBATION: MIN_WAGE_PROBATION,
+    calcParttime: calcParttime, calcMinWage: calcMinWage, calcExtra: calcExtra, calcInsurance: calcInsurance, calcFreelance: calcFreelance };
+
+  var IDS = ["pt_hourly", "pt_days", "pt_hours_day", "pt_attended", "pt_probation", "pt_week",
+    "mw_hourly", "mw_monthly", "mw_probation", "mw_hours",
+    "ot_size", "ot_hourly", "ot_ext", "ot_night", "ot_hol8", "ot_holover",
+    "ins_pay", "ins_weekly", "ins_long", "ins_acc", "ins_size", "ins_duru",
+    "fr_fee"];
+  var DEFAULTS = {
+    "pt_hourly": "10700", "pt_days": "5", "pt_hours_day": "4", "pt_attended": "yes", "pt_probation": "no", "pt_week": "normal",
+    "mw_hourly": "10300", "mw_monthly": "0", "mw_probation": "no", "mw_hours": "20",
+    "ot_size": "5in", "ot_hourly": "10700", "ot_ext": "6", "ot_night": "2", "ot_hol8": "4", "ot_holover": "0",
+    "ins_pay": "2236300", "ins_weekly": "40", "ins_long": "no", "ins_acc": "0.86", "ins_size": "0.25", "ins_duru": "no",
+    "fr_fee": "3000000"
+  };
+
+  function setText(id, txt){ var el = $(id); if (el) el.textContent = txt; }
+
+  function renderMain(){
+    var r = calcParttime({ hourly: num("pt_hourly"), days: num("pt_days"), hoursDay: num("pt_hours_day"),
+      attended: str("pt_attended"), probation: str("pt_probation"), week: str("pt_week") });
+    if (r.eligibleHours && r.attended){
+      setText("pt_big", "주휴수당 " + wonW(r.holidayPay) + " · 월 예상급여 " + wonW(r.monthlyPay));
+      setText("pt_big_sub", "1주 총급여 " + wonW(r.weekTotal) + " (근로 " + wonW(r.workPay) + " + 주휴 " + wonW(r.holidayPay) + ") · 월 " + r.monthlyHours + "시간 기준");
+    } else if (!r.eligibleHours){
+      setText("pt_big", "주휴수당 0원 · 월 예상급여 " + wonW(r.monthlyPay));
+      setText("pt_big_sub", "1주 소정근로 " + r.weekly + "시간은 15시간 미만이라 주휴수당이 없습니다. 주 15시간만 넘겨도 월 " + wonW(ro(3 * r.hourly * WEEKS_PER_MONTH)) + " 안팎이 달라집니다.");
+    } else {
+      setText("pt_big", "주휴수당 0원 (이번 주 결근) · 월 예상급여 " + wonW(r.monthlyPay));
+      setText("pt_big_sub", "소정근로일을 모두 출근해야 그 주 주휴수당(" + wonW(fl(Math.min(8, r.weekly * 8 / 40) * r.hourly)) + ")이 발생합니다.");
+    }
+    setText("pt_r_week", r.weekly + "시간" + (r.overtime > 0 ? (" (소정 40시간 + 연장 " + r.overtime + "시간)") : "") + (r.weeklyRaw !== r.weekly ? "" : " · " + r.days + "일 × " + r.hoursDay + "시간"));
+    setText("pt_r_elig", r.eligibleHours ? (r.attended ? "발생 — 주 15시간 이상 · 개근" : "미발생 — 결근(또는 퇴사 주)") : "미발생 — 주 15시간 미만 (초단시간)");
+    setText("pt_r_holh", r.holidayHours + "시간 (" + r.weekly + " ÷ 40 × 8)");
+    setText("pt_r_holpay", wonW(r.holidayPay) + " (" + r.holidayHours + "시간 × " + won(r.hourly) + "원)");
+    setText("pt_r_workpay", wonW(r.workPay) + " (" + r.weekly + "시간 × " + won(r.hourly) + "원)");
+    setText("pt_r_wktotal", wonW(r.weekTotal));
+    setText("pt_r_mhours", r.monthlyHours + "시간" + (r.weekly >= 40 ? " (고시 209시간)" : " (주 유급 " + (r.weekly + r.holidayHours) + "시간 × 4.345)"));
+    setText("pt_r_mpay", wonW(r.monthlyPay));
+    setText("pt_r_mhol", wonW(r.monthlyHoliday) + " (주 " + won(r.holidayPay) + " × 4.345주)");
+    setText("pt_r_ypay", wonW(r.annual));
+    setText("pt_r_mincheck", r.okMin ? ("적합 — 시급 " + won(r.hourly) + "원 ≥ 하한 " + won(r.minHourly) + "원" + (str("pt_probation") === "yes" ? " (수습 90%)" : "")) : ("미달 — 하한 " + won(r.minHourly) + "원보다 " + won(r.shortHourly) + "원 낮음 · 월 " + wonW(r.monthlyShort) + " 부족"));
+
+    var notes = [];
+    if (r.eligibleHours && r.attended){
+      notes.push("주휴수당 = (1주 소정근로시간 ÷ 40) × 8 × 시급 = (" + r.weekly + " ÷ 40) × 8 × " + won(r.hourly) + " = " + r.holidayHours + "시간 × " + won(r.hourly) + " = " + wonW(r.holidayPay) + " (최대 8시간).");
+      notes.push("월 환산: 주 유급시간 " + (r.weekly + r.holidayHours) + "시간 × 4.345주 = " + r.monthlyHours + "시간 → 월 예상급여 " + wonW(r.monthlyPay) + " (세전). 주 40시간은 고시 기준 209시간을 적용합니다.");
+    } else if (!r.eligibleHours){
+      notes.push("1주 소정근로시간이 15시간 미만이면 근로기준법 제18조③에 따라 주휴일(제55조)과 연차(제60조)가 적용되지 않습니다. 다만 최저임금·산재보험·근로계약서는 적용됩니다. 4주 평균으로 판단하므로 주마다 다른 스케줄이면 4주 합계를 4로 나눈 값으로 확인하세요.");
+    } else {
+      notes.push("그 주 소정근로일을 하루라도 결근하면 주휴수당이 발생하지 않습니다. 지각·조퇴·외출이나 연차휴가 사용은 결근이 아닙니다. 퇴사하는 주는 1주 7일째까지 근로관계가 유지되면 발생합니다(고용노동부 해석).");
+    }
+    notes.push("수습 감액은 ① 1년 이상 근로계약 ② 수습 시작 후 3개월 이내 ③ 단순노무 업무가 아닐 때만 최저임금의 90%(2027년 " + won(MIN_WAGE_PROBATION) + "원)까지 가능합니다. 조건을 못 갖추면 전액 " + won(MIN_WAGE_2027) + "원 이상을 지급해야 합니다.");
+    if (r.okMin) notes.push("시급 " + won(r.hourly) + "원은 2027년 최저임금 " + won(MIN_WAGE_2027) + "원 이상입니다(2026년 최저임금은 " + won(MIN_WAGE_2026) + "원).");
+    else notes.push("시급이 최저임금보다 " + won(r.shortHourly) + "원 낮습니다. 부족분은 임금채권으로 3년 내 청구할 수 있고, 사업주는 최저임금법 위반(3년 이하 징역 또는 2천만원 이하 벌금)이 됩니다. 월 " + r.monthlyHours + "시간 기준 부족액은 " + wonW(r.monthlyShort) + "입니다.");
+    notes.push("주휴수당 포함 월급인지 확인하세요. 시급제라면 급여명세서에 '주휴수당' 항목이 따로 있어야 합니다.");
+    var nEl = $("pt_notes");
+    if (nEl) nEl.innerHTML = "<b>계산 참고</b><ul><li>" + notes.join("</li><li>") + "</li></ul>";
+
+    // 주 소정근로시간별 표 (주 5일 기준, 최저임금, 일반·개근)
+    var tb = $("pt_table");
+    if (tb){
+      var list = [3, 4, 5, 6, 8];
+      var html = "";
+      for (var i = 0; i < list.length; i++){
+        var hd = list[i], wk = hd * 5;
+        var hh = Math.min(8, wk * 8 / 40);
+        var hp = fl(hh * MIN_WAGE_2027);
+        var mh = wk >= 40 ? 209 : r1((wk + hh) * WEEKS_PER_MONTH);
+        html += "<tr><td>주 " + wk + "시간 (일 " + hd + "시간)</td><td>" + hh + "시간</td><td>" + won(hp) + "원</td><td>" + mh + "시간</td><td class=\"r\"><b>" + won(ro(MIN_WAGE_2027 * mh)) + "원</b></td></tr>";
+      }
+      tb.innerHTML = html;
+    }
+  }
+
+  function renderMinWage(){
+    var m = calcMinWage({ hourly: num("mw_hourly"), monthly: num("mw_monthly"), probation: str("mw_probation"), weeklyHours: num("mw_hours") });
+    if (m.ok){
+      setText("mw_big", "최저임금 이상 — 적합");
+      setText("mw_big_sub", "시급 환산 " + (Math.round(m.hourly * 100) / 100) + "원 ≥ 하한 " + won(m.floorW) + "원 (" + (m.fromMonthly ? "월급 ÷ 209" : "입력 시급") + ")");
+    } else {
+      setText("mw_big", "최저임금 미달 — 시급 " + won(m.gap) + "원 부족");
+      setText("mw_big_sub", "시급 환산 " + (Math.round(m.hourly * 100) / 100) + "원 < 하한 " + won(m.floorW) + "원 · 월 " + m.monthlyHours + "시간 기준 " + wonW(m.monthlyShort) + " 부족 추정");
+    }
+    setText("mw_r_hourly", (Math.round(m.hourly * 100) / 100) + "원" + (m.fromMonthly ? " (월 " + won(num("mw_monthly")) + " ÷ 209시간)" : ""));
+    setText("mw_r_floor", won(m.floorW) + "원" + (str("mw_probation") === "yes" ? " (수습 90%)" : " (2027년 최저임금)"));
+    setText("mw_r_gap", m.ok ? ("0원 (여유 " + won(m.hourly - m.floorW) + "원)") : ("− " + won(m.gap) + "원"));
+    setText("mw_r_mhours", m.monthlyHours + "시간 (주 " + num("mw_hours") + "시간 + 주휴)");
+    setText("mw_r_short", m.ok ? "0원" : wonW(m.monthlyShort));
+    setText("mw_r_day", won(m.day) + "원");
+    setText("mw_r_week", won(m.week) + "원");
+    setText("mw_r_month", won(m.month) + "원");
+
+    var notes = [];
+    notes.push("2027년 최저임금: 시간급 " + won(MIN_WAGE_2027) + "원 · 일급(8시간) " + won(MIN_WAGE_2027 * 8) + "원 · 주급(40시간 + 주휴 8시간) " + won(MIN_WAGE_2027 * 48) + "원 · 월급(209시간) " + won(MIN_WAGE_2027 * 209) + "원. 2026년 " + won(MIN_WAGE_2026) + "원보다 380원(3.7%) 올랐습니다.");
+    notes.push("최저임금 위반은 산입 임금(기본급·고정수당·매월 식대·교통비·정기상여) 합계로 판단합니다. 연장·야간·휴일 가산수당, 연차 미사용 수당, 1개월 초과 주기 상여금은 산입하지 않습니다.");
+    notes.push("미지급 임금은 임금채권 소멸시효 3년입니다. 급여명세서·근로계약서·이체 내역을 보관하세요. 위반 사업주는 3년 이하 징역 또는 2천만원 이하 벌금(최저임금법 제28조).");
+    var nEl = $("mw_notes");
+    if (nEl) nEl.innerHTML = "<b>점검 참고</b><ul><li>" + notes.join("</li><li>") + "</li></ul>";
+  }
+
+  function renderExtra(){
+    var e = calcExtra({ hourly: num("ot_hourly"), ext: num("ot_ext"), night: num("ot_night"),
+      hol8: num("ot_hol8"), holover: num("ot_holover"), size: str("ot_size") });
+    setText("ot_big", "1주 수당 " + wonW(e.week) + " · 월 환산 " + wonW(e.month));
+    setText("ot_big_sub", (e.size5 ? "5인 이상 — 가산수당 적용" : "5인 미만 — 가산 없음(1배)") + " · 통상시급 " + won(e.hourly) + "원");
+    var tb = $("ot_body");
+    if (tb){
+      var html = "";
+      for (var i = 0; i < e.rows.length; i++){
+        var r = e.rows[i];
+        html += "<tr><td class=\"l\">" + r.n + "</td><td>" + r.t + "시간</td><td>" + r.m + "배</td><td>" + won(fl(e.hourly * r.m)) + "원</td><td class=\"r\"><b>" + won(r.a) + "원</b></td></tr>";
+      }
+      tb.innerHTML = html;
+    }
+    setText("ot_r_week", wonW(e.week));
+    setText("ot_r_month", wonW(e.month) + " (× 4.345주)");
+    setText("ot_r_total", wonW(e.withBase + e.week) + " (소정 40시간 " + won(e.base40) + " + 수당 " + won(e.week) + ")");
+
+    var notes = [];
+    if (e.size5){
+      notes.push("5인 이상: 연장 1.5배(통상시급 × 150%), 야간(22시~06시) 1.5배, 휴일 8시간 이내 1.5배·8시간 초과 2.0배. 야간이 연장·휴일과 겹치면 0.5배씩 더해 최대 2.0배입니다.");
+      if (e.over12) notes.push("⚠ 5인 이상 사업장은 연장근로가 1주 12시간을 넘을 수 없습니다(근로기준법 제53조). 입력한 연장 " + e.ext + "시간은 12시간을 초과합니다.");
+      notes.push("주휴일 근로가 8시간을 넘으면 초과분은 2배이며, 12시간 연장 한도에는 포함하지 않습니다(휴일근로는 연장에 산입하지 않음).");
+    } else {
+      notes.push("5인 미만: 근로기준법 제56조(가산수당)가 적용되지 않아 연장·야간·휴일 모두 실제 근로시간 × 1배만 지급하면 됩니다. 연차유급휴가(제60조)와 주 12시간 연장 제한도 없습니다.");
+      notes.push("그래도 최저임금·주휴수당·퇴직금(1년 이상, 주 15시간 이상)·산재보험·가산금 없는 근로계약서 작성 의무는 5인 미만에도 적용됩니다.");
+    }
+    notes.push("수당은 통상시급(시간급 통상임금)을 기준으로 계산했습니다. 실제 통상임금은 기본급 + 고정수당을 월 소정근로시간(209시간 등)으로 나눠 정합니다.");
+    var nEl = $("ot_notes");
+    if (nEl) nEl.innerHTML = "<b>계산 참고</b><ul><li>" + notes.join("</li><li>") + "</li></ul>";
+  }
+
+  function renderInsurance(){
+    var r = calcInsurance({ pay: num("ins_pay"), weekly: num("ins_weekly"), long: str("ins_long"),
+      accRate: num("ins_acc"), sizeRate: num("ins_size"), duru: str("ins_duru") });
+    setText("ins_big", "총 인건비 " + wonW(r.totalCost) + " /월");
+    setText("ins_big_sub", "급여 " + wonW(r.pay) + " + 사업주 실부담 " + wonW(r.erNet) + " (급여의 " + (Math.round(r.ratePct * 10) / 10) + "%) · 근로자 공제 " + wonW(r.empTotal - r.duruEmp) + " → 수령 " + wonW(r.net));
+    var tb = $("ins_body");
+    if (tb){
+      var rows = [
+        ["국민연금", "10% (각 5%)", r.pensionEmp, r.pensionEr, r.pensionEligible ? "가입 (월 " + r.mh + "시간 ≥ 60)" : "제외 (월 " + r.mh + "시간 < 60)"],
+        ["건강보험", "7.19% (각 3.595%)", r.hbEmp, r.hbEr, r.healthEligible ? "직장가입" : "제외 (월 60시간 미만)"],
+        ["장기요양", "건보료 × 13.90%", r.ltcEmp, r.ltcEr, r.healthEligible ? "건강보험과 함께" : "제외"],
+        ["고용보험 (실업급여)", "2.0% (각 1.0%)", r.empEmp, r.empErUnemp, r.empEligible ? ((r.pay >= 800000) ? "가입 (월 보수 80만원 이상)" : "가입 (3개월 이상 계속)") : "제외 (월 보수 80만원 미만 · 3개월 미만)"],
+        ["고용안정·직업능력개발", r.sizeRate + "% (사업주)", 0, r.empErStab, r.empEligible ? "고용보험과 함께" : "제외"],
+        ["산재보험", r.accRate + "% (사업주)", 0, r.accEr, "항상 적용 (근로시간 무관)"]
+      ];
+      var html = "";
+      for (var i = 0; i < rows.length; i++){
+        var w = rows[i];
+        html += "<tr><td class=\"l\">" + w[0] + "</td><td>" + w[1] + "</td><td class=\"r\">" + (w[2] > 0 ? ("− " + won(w[2]) + "원") : "0원") + "</td><td class=\"r\">" + (w[3] > 0 ? (won(w[3]) + "원") : "0원") + "</td><td class=\"l\">" + w[4] + "</td></tr>";
+      }
+      tb.innerHTML = html;
+    }
+    setText("ins_r_emp", "− " + wonW(r.empTotal) + " (국민연금 " + won(r.pensionEmp) + " · 건강 " + won(r.hbEmp) + " · 장기요양 " + won(r.ltcEmp) + " · 고용 " + won(r.empEmp) + ")");
+    setText("ins_r_demp", r.duruOk ? ("+ " + wonW(r.duruEmp) + " (국민연금 " + won(Math.min(69000, r.pensionEmp > 0 ? fl(Math.min(r.base, 2300000) * 0.05 * 0.6) : 0)) + " · 고용 " + won(r.duruOk ? Math.min(13800, fl(Math.min(r.pay, 2300000) * 0.01 * 0.6)) : 0) + ")") : (str("ins_duru") === "yes" ? "대상 아님 (월 보수 270만원 이상)" : "해당 없음"));
+    setText("ins_r_net", wonW(r.net) + " (소득세·지방소득세는 별도 공제)");
+    setText("ins_r_er", wonW(r.erTotal) + " (국민연금 " + won(r.pensionEr) + " · 건강 " + won(r.hbEr) + " · 장기요양 " + won(r.ltcEr) + " · 고용 " + won(r.empErUnemp + r.empErStab) + " · 산재 " + won(r.accEr) + ")");
+    setText("ins_r_der", r.duruOk ? ("− " + wonW(r.duruEr)) : "0원");
+    setText("ins_r_er_net", wonW(r.erNet));
+    setText("ins_r_total", wonW(r.totalCost));
+    setText("ins_r_rate", (Math.round(r.ratePct * 10) / 10) + "%");
+    setText("ins_r_year", wonW(r.totalCost * 12));
+
+    var notes = [];
+    notes.push("2027년 요율: 국민연금 10%(근로자·사업주 각 5%), 건강보험 7.19%(각 3.595%), 장기요양 건강보험료의 13.90%, 고용보험 실업급여 2.0%(각 1.0%), 고용안정·직업능력개발 " + r.sizeRate + "%(사업주), 산재 " + r.accRate + "%(사업주).");
+    notes.push("국민연금 기준소득월액 = 월 보수 1,000원 미만 절사 후 41만~659만원 범위 → " + won(r.base) + "원 × 5% = " + won(r.pensionEmp) + "원 (근로자).");
+    notes.push("장기요양보험료 = 건강보험료(" + won(r.hbEmp) + "원) × 13.90% → 10원 미만 절사 " + won(r.ltcEmp) + "원.");
+    notes.push("가입 기준: 국민연금·건강보험은 월 소정근로시간 60시간 이상(현재 " + r.mh + "시간)이면 직장가입, 미만이면 제외(지역가입자 또는 피부양자). 고용보험은 2027.1.1부터 월 보수 80만원 이상이면 당연가입, 80만원 미만이어도 3개월 이상 계속 근로하면 가입. 산재보험은 항상 적용.");
+    if (r.duruOk) notes.push("두루누리 지원(2027년 60%): 국민연금 각 " + won(Math.min(69000, r.pensionEligible ? fl(Math.min(r.base, 2300000) * 0.05 * 0.6) : 0)) + "원, 고용보험 근로자 " + won(Math.min(13800, fl(Math.min(r.pay, 2300000) * 0.01 * 0.6))) + "원·사업주 " + won(Math.min(17250, fl(Math.min(r.pay, 2300000) * 0.0125 * 0.6))) + "원 한도. 요건: 10인 미만·월 보수 270만원 미만·직전 1년 신규가입·재산세 과세표준 6억 미만·종합소득 4,300만 미만, 최대 36개월.");
+    if (!r.pensionEligible || !r.healthEligible) notes.push("월 소정근로시간이 60시간 미만이라 국민연금·건강보험료를 공제하지 않았습니다. 4대보험에 가입되지 않아도 최저임금·주휴수당(주 15시간 이상)·산재보험은 적용됩니다.");
+    notes.push("실수령액에서 소득세·지방소득세(근로소득 간이세액표)는 빼지 않았습니다. 급여명세서의 소득세는 국세청 간이세액표로 계산합니다.");
+    var nEl = $("ins_notes");
+    if (nEl) nEl.innerHTML = "<b>계산 참고</b><ul><li>" + notes.join("</li><li>") + "</li></ul>";
+  }
+
+  function renderFreelance(){
+    var f = calcFreelance({ fee: num("fr_fee") });
+    setText("fr_big", "프리랜서 2.2% → 실수령 " + wonW(f.r22.net));
+    setText("fr_big_sub", "월 " + won(f.fee) + "원 기준 · 원천징수 " + wonW(f.r22.total) + " (소득세 " + won(f.r22.tax) + " + 지방 " + won(f.r22.local) + ") · 2026년 3.3%였다면 " + wonW(f.r33.net));
+    var tb = $("fr_body");
+    if (tb){
+      var rows = [
+        ["프리랜서 — 2027년 2.2% (일반 인적용역)", "− " + won(f.r22.total) + "원 (2% + 0.2%)", won(f.r22.net) + "원", "원천징수만 · 4대보험·주휴·연차 없음 · 5월 종합소득세"],
+        ["프리랜서 — 2026년 3.3% (또는 의료·보험·방문판매)", "− " + won(f.r33.total) + "원 (3% + 0.3%)", won(f.r33.net) + "원", "2026년 지급분·3.3% 유지 직종"],
+        ["알바(근로자) — 세전 같은 금액", "− " + won(f.workerDed) + "원 (4대보험)", won(f.workerNet) + "원", "주휴·연차·퇴직금·최저임금 적용 · 소득세 별도"]
+      ];
+      var html = "";
+      for (var i = 0; i < rows.length; i++){
+        html += "<tr><td class=\"l\">" + rows[i][0] + "</td><td>" + rows[i][1] + "</td><td><b>" + rows[i][2] + "</b></td><td class=\"l\">" + rows[i][3] + "</td></tr>";
+      }
+      tb.innerHTML = html;
+    }
+    var notes = [];
+    notes.push("프리랜서 2027년: 소득세 2% + 지방소득세 0.2% = 2.2%. 2026년 지급분은 3.3%(3% + 0.3%)였습니다. 2026년 12월에 일했어도 2027년 1월 이후 지급하면 2.2%입니다(지급일 기준).");
+    notes.push("원천징수는 미리 떼는 세금(기납부세액)입니다. 최종 세금은 다음 해 5월 종합소득세 신고에서 경비·공제를 반영해 정해지므로, 미리 덜 떼면 5월에 낼 세금이 늘거나 환급이 줄어듭니다.");
+    notes.push("의료보건 용역(의사·치과의사·한의사·약사·간호사·조산사·수의사 등), 보험모집인, 방문판매원, 음료품 계약배달 판매원은 3.3%가 그대로입니다.");
+    notes.push("프리랜서는 근로자가 아니므로 주휴수당·연차·퇴직금·최저임금이 적용되지 않고, 국민연금·건강보험을 지역가입자 등으로 스스로 부담합니다(위 표의 알바 공제액은 2027년 요율·월 60시간 이상·음식점 산재 0.86% 가정).");
+    notes.push("실제로는 회사가 시간·장소를 정하고 지시를 받으며 일했다면 계약 이름이 프리랜서여도 근로자로 인정될 수 있습니다(근로자성 판단). 계약서 내용과 실제 근무 형태를 확인하세요.");
+    var nEl = $("fr_notes");
+    if (nEl) nEl.innerHTML = "<b>비교 참고</b><ul><li>" + notes.join("</li><li>") + "</li></ul>";
+  }
+
+  function render(){ renderMain(); renderMinWage(); renderExtra(); renderInsurance(); renderFreelance(); save(); }
+
+  function save(){
+    try {
+      var saved = {};
+      for (var i = 0; i < IDS.length; i++){ var e = $(IDS[i]); if (e) saved[IDS[i]] = e.value; }
+      localStorage.setItem(STORE_KEY, JSON.stringify(saved));
+    } catch (err) {}
+  }
+  function loadSaved(){
+    try {
+      var raw = localStorage.getItem(STORE_KEY);
+      if (!raw) return false;
+      var saved = JSON.parse(raw);
+      for (var i = 0; i < IDS.length; i++){ var id = IDS[i]; if (saved[id] !== undefined && $(id)) $(id).value = saved[id]; }
+      return true;
+    } catch (err) { return false; }
+  }
+  function resetGroup(ids){
+    for (var i = 0; i < ids.length; i++){ if ($(ids[i])) $(ids[i]).value = DEFAULTS[ids[i]]; }
+    render();
+  }
+  function bind(){
+    for (var i = 0; i < IDS.length; i++){
+      var el = $(IDS[i]);
+      if (el && el.addEventListener){ el.addEventListener("input", render); el.addEventListener("change", render); }
+    }
+    var map = {
+      pt_reset: ["pt_hourly", "pt_days", "pt_hours_day", "pt_attended", "pt_probation", "pt_week"]
+    };
+    for (var key in map){
+      (function(k){ var b = $(k); if (b && b.addEventListener){ b.addEventListener("click", function(){ resetGroup(map[k]); }); } })(key);
+    }
+  }
+
+  loadSaved();
+  bind();
+  render();
+})();
+</script>
+</body>
+</html>
